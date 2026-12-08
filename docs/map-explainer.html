@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>헥스 지도 그리기 해설</title>
+<meta name="claude:search" content="전략 게임풍 헥스 지도(usaciv 한국판)가 데이터를 어떻게 담고 화면에 어떻게 그리는지 그림으로 설명하는 페이지. 칸 정보를 칸 번호 순서의 1차원 목록으로 저장하는 형식, 알베르스 정적(넓이 보존) 투영과 좌표계 변환(PROJ 문자열), 격자 시작점, 점 7개 다수결로 육지·시도·시군구를 정하는 방법, 해안선을 Chaikin으로 둥글리는 과정과 시도 경계선 그리기도 다룬다. 데이터 포맷 해설, 렌더링 파이프라인 도해.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday explainer for a developer: clear, a little playful, exact
+   IDEA a strategy-game manual spread: the map itself is the picture, the manual explains its parts
+   PICTURE a live toy hex map you build layer by layer, with its arrays shown under the hovered cell
+   COLOUR white ground, sea blue leads, map green supports, coral marks the selected cell; night = deep sea
+   TYPE IBM Plex Sans KR 700 titles + 400 text
+   LAYOUT laptop: title row, then map (wide) beside layer controls; phone: title, map, controls, strips */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1a22);--ink:light-dark(#14212b,#e6edf1);--mute:light-dark(#566673,#9fb0bb);--sea:light-dark(#1f5f8b,#5fa3d1);--sea2:light-dark(#e6f0f7,#132a38);--land:light-dark(#4f7a35,#8fbf6a);--hot:#e0523a;--rule:light-dark(#d5dde3,#26404f);--panel:light-dark(#f4f8fb,#11232e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:60px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans KR",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(30px,4.4vw,48px);line-height:1.08;letter-spacing:-.02em;margin:0 0 10px;text-wrap:balance}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.15;letter-spacing:-.02em;margin:0 0 12px;text-wrap:balance}
+h3{font-size:18px;margin:18px 0 6px}
+p{margin:0 0 12px;max-width:68ch}
+.lead{font-size:17px;color:var(--mute)}
+.top{background:var(--sea);color:#fff}
+.top .lead{color:#d9e9f4}
+.scroll{overflow-x:auto}
+nav.scroll{display:flex;gap:6px;flex-wrap:nowrap;margin-top:14px}
+nav a{flex:none;color:#fff;text-decoration:none;border:1px solid #ffffff55;border-radius:99px;padding:6px 12px;font-size:14px}
+nav a:hover{background:#ffffff22}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:20px;align-items:start}
+.fig{position:relative;min-height:440px;background:#0f2c42;border-radius:10px;overflow:hidden;touch-action:none;cursor:crosshair}
+.fig canvas{position:absolute;inset:0;width:100%;height:100%}
+.tag{position:absolute;left:10px;bottom:8px;font-size:13px;color:#cfe0ec;background:#0f2c42cc;padding:2px 8px;border-radius:6px;pointer-events:none}
+.ctl{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:14px 16px}
+.ctl h3{margin:0 0 8px;font-size:15px}
+.ctl label{display:flex;align-items:center;gap:10px;min-height:34px;font-size:15px;cursor:pointer}
+.ctl input[type=checkbox]{width:18px;height:18px;accent-color:var(--sea)}
+.ctl small{color:var(--mute);font-size:13px;margin-left:auto;white-space:nowrap}
+.seg{display:flex;gap:4px;flex-wrap:wrap;margin-bottom:12px}
+.seg button{font:inherit;font-size:14px;min-height:40px;padding:6px 12px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);border-radius:8px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--sea);border-color:var(--sea);color:#fff}
+input[type=range]{width:100%;accent-color:var(--sea);height:32px}
+.lod{font-size:14px;color:var(--mute);margin:2px 0 12px}
+.lod b{color:var(--ink)}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.strip{margin-top:16px}
+table{border-collapse:collapse;font-size:14px;width:100%}
+th,td{border-bottom:1px solid var(--rule);padding:6px 8px;text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+.arr td.on,.arr th.on{background:color-mix(in srgb,var(--hot) 18%,transparent);font-weight:700}
+.arr th{font-weight:600;color:var(--mute)}
+.codes th,.codes td{text-align:left}
+.codes td:nth-child(2){white-space:normal}
+.note{font-size:14px;color:var(--mute)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
+figure{margin:0}
+figcaption{font-size:14px;color:var(--mute);margin-top:6px}
+svg.dg{width:100%;height:auto;color:var(--ink);display:block}
+svg text{font-family:"IBM Plex Sans KR",system-ui,sans-serif}
+.alt{background:var(--sea2)}
+.chain{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.sw{flex:1 1 110px;border:1px solid var(--rule);border-radius:8px;overflow:hidden;background:var(--bg)}
+.sw i{display:block;height:54px}
+.sw span{display:block;padding:6px 8px;font-size:13px;line-height:1.35}
+code{font-family:ui-monospace,Consolas,monospace;font-size:.92em;background:var(--panel);padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}
+ol.steps{padding-left:20px;margin:0}
+ol.steps li{margin:0 0 8px}
+@media(max-width:900px){.stage{grid-template-columns:minmax(0,1fr)}.cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.fig{min-height:340px}table{font-size:13px}th,td{padding:5px 4px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="band top">
+  <div class="wrap">
+    <h1>한국 지도를 육각형 칸으로 나누고 그리는 방법</h1>
+    <p class="lead">이 지도(usaciv 한국판)가 어떤 데이터로 만들어지고 화면에 어떻게 그려지는지 그림으로 설명합니다.</p>
+    <nav class="scroll" aria-label="섹션">
+      <a href="#coords">1. 지도 펴기</a><a href="#origin">2. 첫 칸 위치</a><a href="#grid">3. 칸 번호</a><a href="#sample">4. 칸 판정</a><a href="#elev">5. 칸 고도</a><a href="#files">6. 저장 형식</a><a href="#color">7. 칸 색</a><a href="#shore">8. 해안선·경계선</a><a href="#frame">9. 그리는 순서</a>
+    </nav>
+  </div>
+</header>
+
+<section class="band" id="coords">
+  <div class="wrap">
+    <h2>먼저 둥근 지구 위의 한국을 평평한 종이에 편다</h2>
+    <p>원본 데이터(행정동 경계, 고도, 강)의 위치는 모두 위도·경도로 되어 있습니다. 그런데 위도·경도를 그대로 가로·세로로 쓰면 칸 크기가 지역마다 달라집니다. 경도 1도의 실제 거리가 제주에서는 93 km, 휴전선 근처에서는 88 km로 다르기 때문입니다. 그래서 위치를 네 단계에 걸쳐 바꿉니다.</p>
+    <div class="scroll">
+      <svg class="dg" viewBox="0 0 1000 200" role="img" aria-label="서울시청 좌표가 경위도에서 투영 km, 지도 단위, 칸 번호로 차례로 바뀌는 흐름" style="min-width:760px">
+        <defs><marker id="ahc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
+        <g fill="none" stroke="currentColor" stroke-width="1.5">
+          <rect x="10" y="40" width="200" height="110" rx="8"/><rect x="270" y="40" width="200" height="110" rx="8" stroke="#1f5f8b" stroke-width="2.5"/><rect x="530" y="40" width="200" height="110" rx="8"/><rect x="790" y="40" width="200" height="110" rx="8" stroke="#e0523a" stroke-width="2.5"/>
+          <path d="M210 95H266M470 95H526M730 95H786" marker-end="url(#ahc)"/>
+        </g>
+        <g fill="currentColor" text-anchor="middle">
+          <text x="110" y="68" font-size="15" font-weight="700">① 위도·경도</text><text x="110" y="90" font-size="12">원본 데이터 (EPSG:4326)</text><text x="110" y="120" font-size="14" font-family="ui-monospace,Consolas,monospace">126.978°E</text><text x="110" y="138" font-size="14" font-family="ui-monospace,Consolas,monospace">37.5665°N</text>
+          <text x="370" y="68" font-size="15" font-weight="700">② 평면 km</text><text x="370" y="90" font-size="12">지구를 종이에 편 좌표</text><text x="370" y="128" font-size="14" font-family="ui-monospace,Consolas,monospace">(−46.0, 174.4)</text>
+          <text x="630" y="68" font-size="15" font-weight="700">③ 지도 좌표</text><text x="630" y="90" font-size="12">km × 6.25, 왼쪽 위가 (0, 0)</text><text x="630" y="128" font-size="14" font-family="ui-monospace,Consolas,monospace">(1495.8, 931.3)</text>
+          <text x="890" y="68" font-size="15" font-weight="700">④ 칸 번호</text><text x="890" y="90" font-size="12">칸 반지름 25 = 4 km</text><text x="890" y="128" font-size="14" font-family="ui-monospace,Consolas,monospace">25행 34열 = 2609</text>
+          <text x="500" y="186" font-size="13">예: 서울시청. 화면에 보이는 픽셀 위치는 마지막에 확대·이동 상태에 맞춰 브라우저가 계산합니다.</text>
+        </g>
+      </svg>
+    </div>
+    <div class="cols" style="margin-top:20px">
+      <div>
+        <h3>② 어떻게 펴나: 알베르스 정적(正積) 투영</h3>
+        <p>둥근 지구를 종이에 펴면 모양·넓이·거리 중 무언가는 조금 틀어집니다. 이 지도는 <b>넓이를 보존하는</b> 정적(正積) 투영을 씁니다. 그래서 칸 하나가 어디서나 실제 41.6 km²가 되고, 인구 밀도 같은 값을 칸끼리 비교할 수 있습니다.</p><p>원리는 지구에 고깔(원뿔)을 씌운 뒤 펼치는 것입니다. 고깔은 북위 34°와 38°에서 지구에 닿고, 그 사이에 있는 한국은 모양도 거의 그대로 유지됩니다.</p>
+                <div class="scroll">
+          <table>
+            <thead><tr><th>위도</th><th>33°</th><th>34°</th><th>36°</th><th>38°</th><th>39°</th></tr></thead>
+            <tbody><tr><td>동서 길이 배율</td><td>1.0007</td><td><b>1.0000</b></td><td>0.9994</td><td><b>1.0000</b></td><td>1.0008</td></tr></tbody>
+          </table>
+        </div>
+        <p class="note">동서 방향 길이 배율입니다. 남북 방향 배율은 그 역수라 넓이 배율은 어디서나 1이고, 한국 안에서 모양 왜곡은 0.08% 이내입니다.</p>
+        <p>계산은 <code>kr/build.py</code>의 <code>KoreaAlbers</code>가 하고, 한국용으로 정의한 투영이며 PROJ 표기로는 아래와 같습니다.</p>
+        <p><code>+proj=aea +lat_1=34 +lat_2=38 +lat_0=36 +lon_0=127.5 +R=6371008.8 +units=km</code></p>
+        <p class="note">참고: 한국 공식 평면 좌표계 UTM-K(EPSG:5179)는 각도를 보존하는 횡메르카토르 투영입니다. 원본 usaciv도 미국 지도에 알베르스 투영을 씁니다.</p>
+      </div>
+      <figure>
+        <svg class="dg" viewBox="0 0 520 300" role="img" aria-label="왼쪽은 투영 km 좌표로 원점이 가운데이고 y가 위로 증가한다. 오른쪽은 지도 단위로 원점이 왼쪽 위이고 y가 아래로 증가한다">
+          <defs><marker id="ahd" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
+          <g fill="none" stroke="currentColor" stroke-width="1.4">
+            <rect x="12" y="34" width="230" height="230" rx="4" stroke-opacity=".4"/>
+            <path d="M127 254V48" marker-end="url(#ahd)"/><path d="M22 149H232" marker-end="url(#ahd)"/>
+            <rect x="278" y="34" width="230" height="230" rx="4" stroke-opacity=".4"/>
+            <path d="M282 38H500" marker-end="url(#ahd)"/><path d="M282 38V256" marker-end="url(#ahd)"/>
+            <rect x="300" y="68" width="186" height="170" stroke="#1f5f8b" stroke-dasharray="5 4"/>
+          </g>
+          <circle cx="127" cy="149" r="5" fill="#1f5f8b"/><circle cx="119" cy="117" r="5" fill="#e0523a"/>
+          <circle cx="282" cy="38" r="5" fill="#1f5f8b"/><circle cx="360" cy="86" r="5" fill="#e0523a"/>
+          <g fill="currentColor" font-size="12">
+            <text x="127" y="24" text-anchor="middle" font-size="14" font-weight="700">② 평면 km</text>
+            <text x="236" y="140" text-anchor="end">x 동쪽 +</text><text x="134" y="58">y 북쪽 +</text>
+            <text x="132" y="168">원점 (0, 0)</text><text x="132" y="184">= 127.5°E 36°N</text>
+            <text x="70" y="108" fill="#e0523a">서울 (−46, 174)</text>
+            <text x="393" y="24" text-anchor="middle" font-size="14" font-weight="700">③ 지도 좌표</text>
+            <text x="500" y="54" text-anchor="end">X 오른쪽 +</text><text x="288" y="256">Y 아래 +</text>
+            <text x="368" y="90" fill="#e0523a">서울 (1496, 931)</text>
+            <text x="393" y="228" text-anchor="middle" fill="#1f5f8b">한국 땅 범위 (+ 사방 여백 200)</text>
+          </g>
+          <text x="260" y="290" font-size="12" fill="currentColor" text-anchor="middle">X = (x − 가장 서쪽 x)·6.25 + 200  ·  Y = (가장 북쪽 y − y)·6.25 + 200   (x, y는 km)</text>
+        </svg>
+        <figcaption>화면 그림은 왼쪽 위가 (0, 0)이고 아래로 갈수록 숫자가 커집니다. 그래서 km 좌표를 6.25배 하고 위아래를 뒤집습니다.</figcaption>
+      </figure>
+    </div>
+    <div class="scroll" style="margin-top:14px">
+      <table>
+        <thead><tr><th>지점</th><th>① 위도·경도</th><th>② 평면 km</th><th>③ 지도 좌표</th></tr></thead>
+        <tbody>
+          <tr><td>평면 km의 (0, 0)</td><td>127.5°E, 36°N</td><td>(0, 0)</td><td>(1783.3, 2021.2)</td></tr>
+          <tr><td>서울시청</td><td>126.98°E, 37.57°N</td><td>(−46.0, 174.4)</td><td>(1495.8, 931.3) → 2609번 칸</td></tr>
+          <tr><td>독도</td><td>131.87°E, 37.24°N</td><td>(386.1, 146.7)</td><td>(4196.6, 1104.3)</td></tr>
+          <tr><td>마라도</td><td>126.27°E, 33.12°N</td><td>(−114.9, −319.9)</td><td>(1065.1, 4020.7)</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="origin">
+  <div class="wrap cols">
+    <figure>
+      <svg class="dg" viewBox="0 0 520 340" role="img" aria-label="지도 사각형의 왼쪽 위 모서리에 0번 칸의 중심이 있고, 그 안쪽 200단위 여백 안에 한국 땅 범위가 있다">
+        <defs><clipPath id="mapclip"><rect x="60" y="40" width="400" height="260"/></clipPath></defs>
+        <rect x="60" y="40" width="400" height="260" fill="#1f5f8b22" stroke="currentColor" stroke-opacity=".6"/>
+        <rect x="100" y="80" width="320" height="180" fill="none" stroke="#4f7a35" stroke-width="2" stroke-dasharray="6 4"/>
+        <g clip-path="url(#mapclip)" id="origin-hexes"></g>
+        <circle cx="60" cy="40" r="5" fill="#e0523a"/>
+        <g fill="currentColor" font-size="12">
+          <text x="66" y="30" fill="#e0523a" font-weight="700">(0, 0) = 0번 칸 중심 · 124.21°E 38.86°N (바다)</text>
+          <text x="260" y="176" text-anchor="middle" fill="#4f7a35" font-weight="700">행정동 경계가 닿는 범위</text>
+          <text x="260" y="196" text-anchor="middle" fill="#4f7a35">가장 서쪽 x −253.3 km (서해 5도)</text><text x="260" y="214" text-anchor="middle" fill="#4f7a35">가장 북쪽 y 291.4 km (강원 고성)</text>
+          <text x="104" y="292">↕ 여백 200 (32 km)</text>
+          <text x="460" y="318" text-anchor="end">(4400.1, 4224.2) · 131.97°E 32.74°N</text>
+        </g>
+      </svg>
+      <figcaption>빨간 점이 0번 칸의 한가운데입니다. 초록 점선 안이 한국 땅이 있는 범위입니다.</figcaption>
+    </figure>
+    <div>
+      <h2>첫 칸은 한국 땅을 다 담는 사각형의 왼쪽 위 모서리에 놓는다</h2>
+      <ol class="steps">
+        <li>한국 행정동 경계 전체를 평면에 펴고, 가장 서쪽 끝(서해 5도)과 가장 북쪽 끝(강원 고성)으로 시작점을, 동쪽·남쪽 끝까지 포함해 지도 크기를 정합니다.</li>
+        <li>거기서 사방으로 32 km씩 여유를 더한 사각형을 지도로 정합니다. 이 사각형의 왼쪽 위 모서리가 지도 좌표 (0, 0)입니다.</li>
+        <li><b>0번 칸의 한가운데를 (0, 0)에 놓고</b>, 오른쪽으로 43.3씩, 아래로 37.5씩 간격을 두고 칸을 깝니다. 홀수 줄은 반 칸 오른쪽으로 밀어 벌집 모양을 만듭니다.</li>
+        <li>사각형(가로 4,400 × 세로 4,224)을 끝까지 덮도록 깔면 가로 <b>103칸</b>, 세로 <b>114칸</b>이 됩니다.</li>
+      </ol>
+      <p>시작점은 경계 데이터의 범위로 정해지므로, 경계 데이터가 바뀌면 시작점과 칸 번호가 함께 바뀝니다. 가장자리 칸은 한국 땅에서 32 km 떨어져 있어 바다이거나 이웃 나라 땅(북한·일본)입니다.</p>
+      <p class="note">코드: 원본 usaciv의 <code>pipeline/core/hexgrid.py</code>를 그대로 씁니다.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="grid">
+  <div class="wrap cols">
+    <figure>
+      <svg class="dg" id="hexdg" viewBox="0 0 520 330" role="img" aria-label="홀수 행이 반 칸 오른쪽으로 밀린 pointy-top 헥스 격자. 칸 번호는 행×열수+열이고, 가운데 칸의 여섯 이웃에 방향 번호 0부터 5가 붙어 있다"></svg>
+      <figcaption>칸 번호 = 행 × (한 줄의 칸 수) + 열. 이 그림은 한 줄에 6칸입니다. 홀수 줄은 반 칸 오른쪽으로 밀려 있습니다. 파란 동그라미 0–5는 가운데 칸의 이웃 6개에 붙인 방향 번호입니다(0 동쪽부터 시계 방향: 1 남동, 2 남서, 3 서, 4 북서, 5 북동).</figcaption>
+    </figure>
+    <div>
+      <h2>칸 번호만 알면 그 칸이 어디 있는지 계산된다</h2>
+      <p>칸 배치는 설정 한 줄로 정해집니다: 칸 반지름 25, 가로 103칸, 세로 114칸(<code>grid: {radius: 25, cols: 103, rows: 114}</code>). 그래서 칸은 모두 103 × 114 = 11,742개이고, 반지름 25는 실제 4 km입니다.</p>
+      <p>칸 위치(x, y)는 칸 번호에서 계산합니다. 칸 번호를 103으로 나눈 몫이 행, 나머지가 열입니다.</p>
+      <p><code>가로 위치 = 43.3 × (열 + 홀수 줄이면 0.5)</code><br><code>세로 위치 = 37.5 × 행</code></p><p>예: 2609번 → 2609 ÷ 103 = 25 나머지 34 → 25행 34열 → 위치 (1493.9, 937.5).</p>
+      <p>같은 규칙으로 반대 계산도 합니다. 마우스가 가리키는 위치에서 칸 번호를 구하고, 어떤 칸의 이웃 6칸 번호를 구합니다. 홀수 줄이 반 칸 밀려 있어서 이웃을 찾는 규칙만 짝수 줄과 홀수 줄이 조금 다릅니다(<code>hex.js</code>).</p>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="sample">
+  <div class="wrap">
+    <h2>칸마다 7곳의 주소를 확인해 육지인지, 어느 시도인지 정한다</h2>
+    <p>칸 하나는 실제 41.6 km²라서 여러 구에 걸치기도 하고 바다에 반쯤 걸치기도 합니다. 그런데 칸에는 시도 하나, 시군구 하나만 적을 수 있습니다. 그래서 칸 안에서 7곳을 골라 각 위치가 어느 동네인지 행정동 경계 지도에서 찾아보고(STRtree로 검색, 아래 설명), 그 결과로 정합니다. 이 계산은 지도를 만들 때 미리 해 두고(<code>kr/build.py</code>), 화면에서는 결과만 읽습니다.</p>
+    <div class="cols">
+      <figure>
+        <svg class="dg" viewBox="0 0 520 420" role="img" aria-label="2609번 칸에 찍은 점 7개. 중심은 중구 회현동이고 주변 6점은 중구, 용산구 두 곳, 마포구, 서대문구, 종로구에 떨어진다" id="sampledg"></svg>
+        <figcaption>2609번 칸(서울 도심)의 실제 결과입니다. 가운데 1곳과, 가운데에서 각 꼭짓점 쪽으로 약 2.4 km 간 6곳을 확인합니다.</figcaption>
+      </figure>
+      <div>
+        <div class="scroll">
+          <table>
+            <thead><tr><th>위치</th><th>경도, 위도</th><th>들어간 행정동</th></tr></thead>
+            <tbody>
+              <tr><td>① 가운데</td><td>126.975, 37.558</td><td style="text-align:left">중구 회현동</td></tr>
+              <tr><td>② 오른쪽 위</td><td>126.998, 37.568</td><td style="text-align:left">중구 을지로동</td></tr>
+              <tr><td>③ 오른쪽 아래</td><td>126.998, 37.547</td><td style="text-align:left">용산구 한남동</td></tr>
+              <tr><td>④ 아래</td><td>126.975, 37.536</td><td style="text-align:left">용산구 한강로동</td></tr>
+              <tr><td>⑤ 왼쪽 아래</td><td>126.951, 37.547</td><td style="text-align:left">마포구 아현동</td></tr>
+              <tr><td>⑥ 왼쪽 위</td><td>126.951, 37.568</td><td style="text-align:left">서대문구 충현동</td></tr>
+              <tr><td>⑦ 위</td><td>126.974, 37.579</td><td style="text-align:left">종로구 청운효자동</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>이 결과로 세 가지를 정합니다</h3>
+        <ol class="steps">
+          <li><b>육지인가?</b> 7곳 중 4곳 이상이 땅이면 육지입니다. 이 칸은 7곳 모두 땅이라 육지입니다.</li>
+          <li><b>어느 시도인가?</b> 땅인 곳들 중 가장 많이 나온 시도입니다. 바다인 곳은 세지 않고, 동점이면 가운데 위치의 시도로 합니다. 이 칸은 7곳 모두 서울입니다.</li>
+          <li><b>어느 시군구인가?</b> 가운데 위치의 시군구를 씁니다. 이 칸은 가운데가 중구라 중구입니다. 용산구도 2곳이지만 가운데 위치가 우선합니다. (가운데가 바다이거나 다른 시도면, 같은 시도에서 가장 많이 나온 시군구)</li>
+        </ol>
+      </div>
+    </div>
+    <h3>주소는 어떻게 찾나: 동 경계 다각형 + STRtree</h3>
+    <p>행정동 경계 파일(<code>admdong.geojson</code>)에는 전국 행정동 3,559개가 동마다 <b>경계선 꼭짓점 목록</b>으로 들어 있습니다. 예를 들어 중구 회현동은 꼭짓점 60개를 이은 다각형입니다. 7곳 각각이 어느 동의 다각형 안에 들어가는지 찾으면 그게 주소입니다.</p>
+    <div class="cols">
+      <figure>
+        <svg class="dg" viewBox="0 0 520 250" role="img" aria-label="점에서 오른쪽으로 선을 그었을 때 경계를 한 번 건너면 안, 두 번 건너면 밖">
+          <defs><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
+          <path d="M120 40 L300 30 L360 110 L320 200 L170 210 L100 140 Z" fill="#4f7a3522" stroke="#4f7a35" stroke-width="2"/>
+          <text x="230" y="60" font-size="13" text-anchor="middle" fill="#4f7a35" font-weight="700">회현동 (꼭짓점 60개)</text>
+          <circle cx="220" cy="110" r="6" fill="#e0523a"/><path d="M226 110H500" stroke="currentColor" stroke-dasharray="5 4" marker-end="url(#ahr)"/>
+          <circle cx="358" cy="110" r="5" fill="none" stroke="currentColor" stroke-width="2"/>
+          <text x="420" y="100" font-size="12" text-anchor="middle" fill="currentColor">1번 건넘 → 안</text>
+          <circle cx="40" cy="170" r="6" fill="#1f5f8b"/><path d="M46 170H500" stroke="currentColor" stroke-dasharray="5 4" marker-end="url(#ahr)"/>
+          <circle cx="130" cy="170" r="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="337" cy="170" r="5" fill="none" stroke="currentColor" stroke-width="2"/>
+          <text x="420" y="162" font-size="12" text-anchor="middle" fill="currentColor">2번 건넘 → 밖</text>
+          <text x="260" y="240" font-size="12" text-anchor="middle" fill="currentColor">점에서 한쪽으로 선을 그어 경계를 홀수 번 건너면 다각형 안</text>
+        </svg>
+        <figcaption>안/밖 판정(반직선 방식). ① 가운데 점(126.975, 37.558)은 회현동 다각형 안에 있습니다.</figcaption>
+      </figure>
+      <div>
+        <p>점은 칸 11,742개 × 7곳 = 약 8만 2천 개입니다. 점마다 동 3,559개를 전부 비교하면 느리므로 <b>STRtree</b>(R-tree의 한 종류)로 두 단계에 나눠 찾습니다.</p>
+        <ol class="steps">
+          <li><b>사각형으로 거르기:</b> 동마다 자기를 감싸는 사각형을 만들어 STRtree에 넣어 둡니다. 점이 들어가는 사각형을 가진 동만 후보로 뽑습니다.</li>
+          <li><b>정밀 판정:</b> 후보 동에 대해서만 위 그림의 안/밖 판정을 합니다.</li>
+        </ol>
+        <p>STR(Sort-Tile-Recursive)은 모든 사각형을 미리 정렬해 한 번에 꽉 찬 트리를 만드는 방식입니다. 만든 뒤에는 추가·삭제를 못 하지만 검색이 빠릅니다. 행정동은 빌드 중에 바뀌지 않으니 잘 맞습니다.</p>
+        <p class="note">코드(<code>kr/build.py</code>): 파이썬 도형 라이브러리 shapely의 <code>shapely.STRtree</code>(내부는 GEOS 구현). 행정동·외국 땅·호수마다 트리를 하나씩 만들고 <code>tree.query(점들, predicate="within")</code> 한 번으로 8만 개 점을 처리합니다. 실제로는 동 경계와 점을 모두 평면 지도 좌표로 바꾼 뒤 판정합니다.</p>
+      </div>
+    </div>
+    <h3>다른 칸의 예</h3>
+    <div class="scroll"><svg class="dg" viewBox="0 0 960 230" role="img" aria-label="세 칸의 점 투표 예시: 서울 4대 경기 3이면 서울, 바다 2개는 빼고 인천 3대 경기 2면 인천, 서울 3대 경기 3 동점이면 중심점이 서울이라 서울" style="min-width:720px" id="votedg"></svg></div>
+    <h3>예외</h3>
+    <ul>
+      <li><b>갯벌·만:</b> 행정동 경계가 갯벌이나 바다 일부까지 포함하는 곳이 있습니다. 그래서 가운데 위치가 바다이고, 칸의 평균 고도가 0 m 이하이거나 고도 표본 절반 이상이 해수면 아래면, 땅이 4곳이어도 물로 둡니다.</li>
+      <li><b>휴전선:</b> 남한 경계 데이터와 북한 경계 데이터가 딱 맞물리지 않아 사이에 빈 띠가 생깁니다. 해수면보다 높고 주변이 땅으로 둘러싸인 칸은 이웃과 같은 땅으로 메웁니다.</li>
+      <li><b>독도:</b> 너무 작아서(0.19 km²) 7곳에 걸리지 않으므로 좌표로 지정한 육지 칸(경북 울릉군)입니다.</li>
+      <li><b>물 칸 종류:</b> 호수, 연안(육지 바로 옆이거나 수심 200 m보다 얕은 바다), 대양(나머지) 세 가지로 나눕니다.</li>
+    </ul>
+    <p class="note">그래서 경계는 칸 크기(4 km) 단위로만 정확합니다. 실제 경계와 2–4 km쯤 어긋날 수 있고, 칸보다 작은 섬·반도·만은 사라지거나 뭉개집니다. 사용한 데이터: 행정동 경계 SGIS(vuski/admdongkor), 외국 땅·호수 Natural Earth, 고도 ETOPO 2022.</p>
+  </div>
+</section>
+
+<section class="band" id="elev">
+  <div class="wrap">
+    <h2>칸 고도(elev)는 칸 안 고도 표본 약 240개의 평균이다</h2>
+    <div class="cols">
+      <figure>
+        <svg class="dg" id="elevdg" viewBox="0 0 520 470" role="img" aria-label="2609번 칸 안에 떨어진 고도 표본 244개를 높이에 따라 색칠한 그림. 평균 55 m, 최고 227 m"></svg>
+        <figcaption>2609번 칸(서울 중구)에 떨어진 ETOPO 2022 표본 244개. 색이 진할수록 높습니다. 왼쪽 위 최고점은 인왕산 동쪽 사면, 오른쪽 아래 진한 무리는 남산입니다.</figcaption>
+      </figure>
+      <div>
+        <h3>정하는 순서 (<code>kr/build.py</code> <code>build_world</code>)</h3>
+        <ol class="steps">
+          <li><b>표본:</b> ETOPO 2022 15초 격자(약 450 m 간격)의 고도 값을 씁니다. 격자점마다 위치를 지도 좌표로 바꾸고, 그 점이 떨어지는 칸에 배정합니다. 칸 하나에 약 240개가 들어갑니다.</li>
+          <li><b>육지 칸:</b> −100 m 이상인 표본의 평균을 반올림한 값이 <code>elev</code>, 가장 높은 표본이 <code>elev_max</code>입니다. −100 m 미만 표본은 해안 칸에 섞인 바다 바닥이라 계산에서 뺍니다.</li>
+          <li><b>물 칸:</b> 해수면 아래 표본의 평균, 즉 수심이 <code>elev</code>입니다(음수). 호수 칸은 전체 표본 평균을 0 이하로 맞춘 값입니다.</li>
+          <li><b>독도:</b> 해수면 위 표본의 평균을 씁니다.</li>
+        </ol>
+        <h3>2609번 칸</h3>
+        <div class="scroll">
+          <table>
+            <thead><tr><th>값</th><th>계산</th><th>결과</th></tr></thead>
+            <tbody>
+              <tr><td>표본 수</td><td style="text-align:left">칸에 떨어진 ETOPO 격자점</td><td>244개</td></tr>
+              <tr><td><code>elev</code></td><td style="text-align:left">244개 평균 54.96 m → 반올림</td><td><b>55</b></td></tr>
+              <tr><td><code>elev_max</code></td><td style="text-align:left">가장 높은 표본 227.48 m → 반올림</td><td><b>227</b></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">같은 표본으로 기복(<code>relief</code>)도 정합니다. 표본의 표준편차가 45 m 이상이면 언덕, 120 m 이상이면 산입니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="files">
+  <div class="wrap">
+    <h2>칸 정보는 "칸 번호 순서로 늘어선 목록" 여러 개로 저장한다</h2>
+    <p>칸은 114줄 × 103칸으로 배치되고, 파일에는 0번 줄의 103칸, 1번 줄의 103칸… 순서로 <b>이어 붙인 1차원 목록</b>(길이 11,742)으로 저장됩니다. 목록의 n번째 값이 n번 칸의 값이고, 행·열은 칸 번호를 103으로 나눠 구합니다(3번 섹션).</p>
+    <figure style="margin:14px 0 18px">
+      <div class="scroll"><svg class="dg" viewBox="0 0 980 230" role="img" aria-label="세 줄 네 칸의 격자를 줄 순서대로 한 줄로 이어 붙이면 0번부터 11번까지의 1차원 목록이 된다" style="min-width:720px" id="flatdg"></svg></div>
+      <figcaption>예: 한 줄에 4칸인 작은 격자. 실제 지도는 한 줄에 103칸, 114줄입니다.</figcaption>
+    </figure>
+    <p>이런 목록이 항목마다 하나씩 있습니다: 시도 목록(<code>owner</code>), 시군구 목록, 고도 목록, 땅 종류 목록… 모두 길이가 같아서, 같은 자리의 값끼리 같은 칸의 정보입니다. 도시 파일(cities.json)은 "서울은 2609번 칸"처럼 칸 번호로 위치를 적고, 렌즈 파일(lenses.json, 렌즈는 인구 밀도처럼 칸마다 숫자를 색으로 보여 주는 보기)도 같은 길이의 목록을 가집니다.</p>
+    <h3>world.json의 실제 구조</h3>
+    <div class="cols">
+      <pre style="margin:0;padding:14px 16px;background:var(--panel);border:1px solid var(--rule);border-radius:8px;overflow-x:auto;font:13.5px/1.6 ui-monospace,Consolas,monospace">{
+  "grid":     {"radius": 25, "cols": 103, "rows": 114},
+  "owner":    [ … 11,742개 … ],
+  "county":   [ … 11,742개 … ],
+  "elev":     [ … 11,742개 … ],
+  "elev_max": [ … 11,742개 … ],
+  "water":    [ … 11,742개 … ],
+  "relief":   [ … 11,742개 … ],
+  "cover":    [ … 11,742개 … ],
+  "pct": { "forest": [ … 11,742개 … ], "crop": […], … 7개 },
+  "tables": {…}, "states": [16개], "counties": [256개], "rivers": [91개]
+}</pre>
+      <div>
+        <p>world.json은 항목 이름(owner, county, elev…)을 키로, 길이 11,742의 1차원 목록을 값으로 가진 객체입니다.</p>
+        <p>"칸 11,742개 × 항목 14개(owner~cover 7개 + pct 7개)" 표를 항목(세로 줄)별로 나눠 저장한 형태이고, 2609번 칸 정보는 각 목록의 2609번째 값입니다.</p>
+        <p><code>world["owner"][2609]</code> = 0 (서울), <code>world["county"][2609]</code> = 1 (중구), <code>world["elev"][2609]</code> = 55 m</p>
+        <p class="note">지도 위치(줄·칸)는 칸 번호 하나로, 정보 종류는 JSON 키 이름으로 구분합니다(항목별 저장, 이른바 컬럼형 저장). 화면은 렌즈를 칠할 때처럼 한 항목을 통째로 읽습니다. 나머지 키: <code>grid</code>는 칸 배치 설정, <code>tables</code>는 숫자의 이름·색, <code>states</code>·<code>counties</code>는 시도 16개·시군구 256개 목록, <code>rivers</code>는 강 91개의 선 좌표입니다.</p>
+      </div>
+    </div>
+    <p style="margin-top:16px">아래는 실제 한국 데이터의 2609번 칸 주변입니다.</p>
+    <div class="scroll">
+      <svg class="dg" viewBox="0 0 980 380" role="img" aria-label="world.json 배열들과 lenses.json 값 배열이 칸 번호 열로 정렬되어 있고, cities.json의 서울 레코드가 cell 2609로 그 열을 가리킨다" style="min-width:760px" id="filedg"></svg>
+    </div>
+    <h3>목록에 든 숫자의 뜻</h3>
+    <div class="scroll">
+      <table class="codes">
+        <thead><tr><th>목록</th><th>숫자의 뜻</th><th>이름·색이 적힌 곳</th></tr></thead>
+        <tbody>
+          <tr><td>owner</td><td style="text-align:left;white-space:normal">0 이상 = <code>states</code> 순서의 시도, −1 = 물, −2 = 외국 땅</td><td style="text-align:left">states</td></tr>
+          <tr><td>county</td><td style="text-align:left;white-space:normal"><code>counties</code> 순서의 시군구</td><td style="text-align:left">counties</td></tr>
+          <tr><td>water</td><td style="text-align:left;white-space:normal">0 육지, 1 대양, 2 연안, 3 호수</td><td style="text-align:left">tables.water</td></tr>
+          <tr><td>relief</td><td style="text-align:left;white-space:normal">0 평지, 1 언덕, 2 산, 3 고산</td><td style="text-align:left">tables.relief</td></tr>
+          <tr><td>cover</td><td style="text-align:left;white-space:normal">1 활엽수림, 2 침엽·상록수림, 3 혼효림, 7 농경지, 9 시가지 …</td><td style="text-align:left">tables.cover</td></tr>
+          <tr><td>elev, elev_max</td><td style="text-align:left;white-space:normal">평균·최고 고도 m (바다는 음수)</td><td style="text-align:left">—</td></tr>
+          <tr><td>pct.forest … developed</td><td style="text-align:left;white-space:normal">칸 안 피복 비율 0–100, 7개 배열</td><td style="text-align:left">—</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note" style="margin-top:10px">숫자의 이름과 색은 같은 파일의 표(tables)에 따로 적혀 있습니다. 그래서 다른 나라 지도도 코드를 거의 안 고치고 데이터만 바꿔 만들 수 있습니다. 도시·시도 파일에는 인구, 산업별 종사자 수, 게임식 산출(식량·생산·금·과학·문화) 같은 통계가 들어 있습니다.</p>
+  </div>
+</section>
+
+<section class="band" id="color">
+  <div class="wrap">
+    <div>
+      <h2>칸 색은 다섯 단계를 거쳐 정한다</h2>
+      <p>지도를 처음 열 때 모든 칸의 색을 한 번 계산해 둡니다(<code>prepareWorld</code>).</p>
+      <ol class="steps">
+        <li>땅 종류의 기본색 (숲은 초록, 논밭은 노랑, 시가지는 회색)</li>
+        <li>칸 안 땅 종류 비율(pct)로 평균한 색을 30% 섞음 (숲이 섞인 논밭은 조금 더 푸르게)</li>
+        <li>높은 곳일수록(300 m 이상) 흙빛을 섞음</li>
+        <li>산은 갈색, 아주 높은 산은 회색, 언덕은 조금 어둡게</li>
+        <li>칸마다 약간의 얼룩 + 그늘 (이웃 칸과의 높이 차로 "북서쪽에서 빛이 비친다"고 보고 계산)</li>
+      </ol>
+      <p>위 다섯 단계는 육지 칸의 색입니다. 물 칸은 깊을수록 어둡게, 외국 땅은 흐리고 어둡게 칠합니다.</p>
+      <p>렌즈(예: 인구 밀도)를 켜면 땅 색 대신 숫자를 색으로 바꿉니다. 값이 낮으면 어두운 색, 높으면 밝은 색으로 6색 사이를 이어 칠하고, 그늘만 다시 살짝 입힙니다. 어느 쪽이든 결과는 "칸 번호별 색 목록" 하나이고, 그리는 단계는 이 목록만 봅니다.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="shore">
+  <div class="wrap">
+    <h2>해안선은 칸 테두리를 이은 뒤 모서리를 둥글게 깎아 만든다</h2>
+    <p>해안선은 칸의 땅/물 구분(<code>water</code>)으로 화면에서 만듭니다(<code>render/art/water.js</code>). 아래 그림은 실제 코드와 같은 방식을 작은 지도에 돌린 결과입니다.</p>
+    <div class="scroll"><svg class="dg" viewBox="0 0 990 300" role="img" aria-label="세 단계: 1 물 칸과 육지 칸 사이 변을 이은 계단 고리, 2 변 중점에서 시작해 Chaikin을 세 번 적용한 곡선, 3 곡선으로 색 영역을 다시 자르고 물 쪽에 여러 겹 선을 그은 결과" style="min-width:760px" id="shoredg"></svg></div>
+    <div class="cols" style="margin-top:14px">
+      <ol class="steps">
+        <li><b>테두리 찾기:</b> 물 칸과 땅 칸이 맞닿은 변을 모두 찾습니다.</li>
+        <li><b>잇기:</b> 변의 끝과 다음 변의 시작을 이어 한 바퀴 도는 선을 만듭니다. 본토, 섬, 호수마다 하나씩 생깁니다. 이때는 육각형 모양 그대로라 계단처럼 울퉁불퉁합니다.</li>
+        <li><b>둥글게 깎기:</b> 각 변의 가운데 점(그림 ②의 검은 점)을 이은 뒤, 모서리를 잘라 내는 작업(Chaikin 방식)을 3번 반복합니다. 매끈한 곡선이 됩니다.</li>
+      </ol>
+      <ol class="steps" start="4">
+        <li><b>색 맞추기:</b> 칸 색은 여전히 육각형이라 곡선과 어긋난 틈이 생깁니다. 곡선 안쪽은 땅색, 바깥쪽은 물색으로 덧칠해 메웁니다.</li>
+        <li><b>물가 꾸미기:</b> 곡선을 따라 바다 쪽에 연한 청록 띠(얕은 바다), 흰 거품, 또렷한 물가선을 겹쳐 긋습니다. 확대하면 점선 파도도 더합니다.</li>
+        <li class="note">칸 반지름이 화면에서 4 px보다 작으면 4단계(색 맞추기)를 건너뛰고, 칸 테두리를 따라 옅은 해안선을 한 줄 더 긋습니다.</li>
+      </ol>
+    </div>
+    <h3 style="margin-top:22px">시도 경계와 국경은 육각형 테두리를 따라 긋는다</h3>
+    <div class="cols">
+      <figure>
+        <svg class="dg" viewBox="0 0 480 260" role="img" aria-label="두 시도의 칸 사이 변은 육각형 변 그대로 짙은 선으로 긋고, 각 시도 칸 가장자리에 안쪽 16% 폭의 시도색 띠를 칠한다" id="borderdg"></svg>
+        <figcaption>옆 칸과 시도가 다르면 그 변에 짙은 선을 긋고, 칸 안쪽 가장자리를 시도 색 띠로 칠합니다. 실제 띠는 더 가늘고, 그림은 잘 보이게 넓혔습니다.</figcaption>
+      </figure>
+      <div class="scroll">
+        <table>
+          <thead><tr><th></th><th>해안선</th><th>시도선·국경</th><th>시군구</th></tr></thead>
+          <tbody>
+            <tr><td>어떻게 정하나</td><td>7곳 다수결</td><td>7곳 다수결</td><td>가운데 위치 기준</td></tr>
+            <tr><td>선 모양</td><td>둥근 곡선</td><td>육각형 테두리 그대로</td><td>선 없음</td></tr>
+            <tr><td>추가 표현</td><td>청록 띠·거품·파도</td><td>시도 색 띠, 국경은 더 굵게</td><td>마우스를 올리면 이름 표시</td></tr>
+            <tr><td>코드</td><td>water.js</td><td>world.js prepareWorld(선분 준비), render/map.js(그리기)</td><td>—</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="frame">
+  <div class="wrap">
+    <h2>무거운 그림은 한 번 그려 저장하고, 매번은 가벼운 것만 새로 그린다</h2>
+    <div class="scroll">
+      <svg class="dg" viewBox="0 0 1000 190" role="img" aria-label="JSON 로드에서 prepareWorld, applyLens, drawStatic 캐시를 거쳐 매 프레임 캐시 붙이기와 오버레이, 배너로 이어지는 흐름" style="min-width:760px">
+        <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
+        <g fill="none" stroke="currentColor" stroke-width="1.5">
+          <rect x="10" y="50" width="150" height="76" rx="8"/><rect x="210" y="50" width="170" height="76" rx="8"/><rect x="430" y="50" width="160" height="76" rx="8"/>
+          <rect x="640" y="50" width="160" height="76" rx="8" stroke="#1f5f8b" stroke-width="2.5"/><rect x="850" y="50" width="140" height="76" rx="8" stroke="#e0523a" stroke-width="2.5"/>
+          <path d="M160 88H206M380 88H426M590 88H636M800 88H846" marker-end="url(#ah)"/>
+        </g>
+        <g fill="currentColor" font-size="15" text-anchor="middle">
+          <text x="85" y="84" font-weight="700">데이터 읽기</text><text x="85" y="106" font-size="12">world·cities·lenses…</text>
+          <text x="295" y="84" font-weight="700">미리 계산</text><text x="295" y="106" font-size="12">그늘·경계선·칸 색 (prepareWorld)</text>
+          <text x="510" y="84" font-weight="700">렌즈 색 적용</text><text x="510" y="106" font-size="12">(applyLens)</text>
+          <text x="720" y="84" font-weight="700">지도 전체 그리기</text><text x="720" y="106" font-size="12">보이지 않는 곳에 저장 (drawStatic)</text>
+          <text x="920" y="84" font-weight="700">화면에 표시</text><text x="920" y="106" font-size="12">저장 그림 + 이름표</text>
+          <text x="295" y="34" font-size="12">처음 1번</text><text x="510" y="34" font-size="12">렌즈를 바꿀 때</text><text x="720" y="34" font-size="12">저장 범위를 벗어날 때 등</text><text x="920" y="34" font-size="12">바뀔 때마다 매 프레임</text>
+          <text x="500" y="168" font-size="13">나무·건물 같은 작은 그림 조각도 한 번 그려 두고 도장처럼 찍어 씁니다</text>
+        </g>
+      </svg>
+    </div>
+    <div class="cols" style="margin-top:22px">
+      <figure>
+        <svg class="dg" viewBox="0 0 520 280" role="img" aria-label="캐시 캔버스는 화면보다 사방으로 여백만큼 크다. 팬은 캐시를 옮겨 붙이고, 화면이 캐시 밖으로 나가면 진행 방향으로 더 넓게 다시 렌더한다">
+          <defs><marker id="ah2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
+          <rect x="20" y="20" width="480" height="240" rx="6" fill="#1f5f8b22" stroke="#1f5f8b" stroke-dasharray="7 5" stroke-width="2"/>
+          <rect x="120" y="70" width="280" height="140" rx="4" fill="none" stroke="#e0523a" stroke-width="3"/>
+          <g fill="currentColor" font-size="14" text-anchor="middle">
+            <text x="260" y="46" font-weight="700">저장해 둔 그림 = 화면보다 사방으로 더 크게</text>
+            <text x="260" y="136" font-weight="700">지금 화면</text>
+            <text x="260" y="158" font-size="12">끌어서 이동: 저장 그림을 옮기기만</text>
+            <text x="260" y="244" font-size="12">확대 중: 저장 그림을 늘려 쓰고, 멈추면 새로 그림</text>
+          </g>
+          <path d="M404 140H470" stroke="currentColor" stroke-width="1.5" marker-end="url(#ah2)"/>
+          <text x="438" y="130" font-size="11" fill="currentColor" text-anchor="middle">벗어나면 새로</text>
+        </svg>
+        <figcaption>렌즈, 화면 크기, 선택한 도시, 켜 둔 그림 층 중 하나라도 바뀌면 새로 그립니다.</figcaption>
+      </figure>
+      <div>
+        <h3>지도를 칠하는 순서 (render/map.js)</h3>
+        <ol class="steps">
+          <li>물 칸 칠하기, 물결 무늬</li>
+          <li>땅 칸 칠하기 (칸 사이 틈이 안 보이게 살짝 크게)</li>
+          <li>칸 테두리 선 (어느 정도 확대했을 때만)</li>
+          <li>나무·밭·산 그림 (뒤쪽부터 앞쪽으로)</li>
+          <li>둥근 해안선, 강(하류로 갈수록 굵게), 시도 경계선·국경선</li>
+          <li>도시 (인구가 많을수록 큰 건물, 수도는 궁궐)</li>
+          <li>지도 가장자리 안개</li>
+          <li>자원 아이콘, 시도 이름 (큰 시도부터, 겹치면 생략)</li>
+        </ol>
+        <p>얼마나 자세히 그릴지는 화면에서 칸이 몇 픽셀로 보이는지로 정합니다. 칸 반지름 10/22/44 px를 경계로 네 단계(멀리·중간·가까이·아주 가까이)를 나누고, 단계가 오를수록 간단한 그림 → 모든 그림 → 건물·밭 이랑을 더합니다. 지형 그림(7 px부터)과 칸 테두리(11 px부터)처럼 자기 기준을 따로 쓰는 그림도 있습니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+{
+const COLS = 18, ROWS = 15, R = 25, SQ = Math.sqrt(3), HW = SQ * R, HH = 1.5 * R, N = COLS * ROWS;
+const MW = HW * (COLS + 0.5), MH = HH * (ROWS - 1) + 2 * R;
+const cx = (i) => HW * ((i % COLS) + 0.5 * (((i / COLS) | 0) & 1)) + HW / 2;
+const cy = (i) => HH * ((i / COLS) | 0) + R;
+const NB = [[[1, 0], [0, 1], [-1, 1], [-1, 0], [-1, -1], [0, -1]], [[1, 0], [1, 1], [0, 1], [-1, 0], [0, -1], [1, -1]]];
+const nb = (i, d) => { const c = i % COLS, r = (i / COLS) | 0, [dc, dr] = NB[r & 1][d], nc = c + dc, nr = r + dr; return nc < 0 || nr < 0 || nc >= COLS || nr >= ROWS ? -1 : nr * COLS + nc; };
+const CORN = [0, 1, 2, 3, 4, 5].map((k) => { const a = ((60 * k - 30) * Math.PI) / 180; return [R * Math.cos(a), R * Math.sin(a)]; });
+const hash = (i, s = 0) => { let h = (i * 374761393 + s * 668265263) | 0; h = Math.imul(h ^ (h >>> 13), 1274126177); return ((h ^ (h >>> 16)) >>> 0) / 4294967296; };
+function cellAt(x, y) {
+  x -= HW / 2; y -= R;
+  const q = ((SQ / 3) * x - y / 3) / R, r = ((2 / 3) * y) / R;
+  let rx = Math.round(q), rz = Math.round(r); const ry = Math.round(-q - r);
+  const dx = Math.abs(rx - q), dy = Math.abs(ry + q + r), dz = Math.abs(rz - r);
+  if (dx > dy && dx > dz) rx = -ry - rz; else if (dy <= dz) rz = -rx - ry;
+  const row = rz, col = rx + ((row - (row & 1)) >> 1);
+  return col < 0 || row < 0 || col >= COLS || row >= ROWS ? -1 : row * COLS + col;
+}
+const mix = (a, b, t) => a.map((v, k) => v + (b[k] - v) * t);
+const shade = (c, k) => (k >= 0 ? mix(c, [255, 255, 255], k) : mix(c, [0, 0, 0], -k));
+const css = (c) => `rgb(${c.map((v) => Math.round(Math.max(0, Math.min(255, v)))).join(",")})`;
+const hex2 = (h) => [1, 3, 5].map((k) => parseInt(h.slice(k, k + 2), 16));
+
+
+// 2D grid → 1D list
+{
+  const g = document.getElementById("flatdg"), C = 4, Rw = 3, r = 24, w = Math.sqrt(3) * r, h = 1.5 * r, out = [];
+  const COL = ["#1f5f8b", "#4f7a35", "#d08a1e"];
+  const K = [0, 1, 2, 3, 4, 5].map((k) => { const a = ((60 * k - 30) * Math.PI) / 180; return [r * Math.cos(a), r * Math.sin(a)]; });
+  out.push(`<defs><marker id="ahf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>`);
+  out.push(`<text x="20" y="22" font-size="14" font-weight="700" fill="currentColor">칸 배치</text>`);
+  for (let row = 0; row < Rw; row++) {
+    out.push(`<text x="20" y="${70 + h * row + 4}" font-size="12" fill="currentColor">${row}번 줄</text>`);
+    for (let col = 0; col < C; col++) {
+      const x = 90 + w * (col + 0.5 * (row & 1)), y = 70 + h * row, i = row * C + col;
+      out.push(`<polygon points="${K.map(([a, b]) => `${(x + a).toFixed(1)},${(y + b).toFixed(1)}`).join(" ")}" fill="${COL[row]}" fill-opacity=".25" stroke="${COL[row]}"/>`);
+      out.push(`<text x="${x}" y="${y + 5}" font-size="14" text-anchor="middle" fill="currentColor">${i}</text>`);
+    }
+  }
+  out.push(`<path d="M300 110H370" stroke="currentColor" stroke-width="1.6" marker-end="url(#ahf)"/><text x="335" y="98" font-size="12" text-anchor="middle" fill="currentColor">줄 순서대로</text><text x="335" y="132" font-size="12" text-anchor="middle" fill="currentColor">이어 붙임</text>`);
+  out.push(`<text x="390" y="22" font-size="14" font-weight="700" fill="currentColor">파일에 저장된 모양 (1차원 목록)</text>`);
+  const bw = 46;
+  for (let i = 0; i < C * Rw; i++) {
+    const x = 390 + i * bw, row = (i / C) | 0;
+    out.push(`<rect x="${x}" y="88" width="${bw - 4}" height="40" rx="4" fill="${COL[row]}" fill-opacity=".25" stroke="${COL[row]}"/><text x="${x + bw / 2 - 2}" y="113" font-size="14" text-anchor="middle" fill="currentColor">${i}</text>`);
+  }
+  for (let row = 0; row < Rw; row++) out.push(`<text x="${390 + (row * C + C / 2) * bw - 2}" y="150" font-size="12" text-anchor="middle" fill="${COL[row]}">${row}번 줄</text>`);
+  out.push(`<text x="390" y="188" font-size="13" fill="currentColor" font-family="ui-monospace,Consolas,monospace">"owner": [ 값0, 값1, 값2, … 값11741 ]</text>`);
+  out.push(`<text x="390" y="212" font-size="12" fill="currentColor" opacity=".75">6번 칸 → 6 ÷ 4 = 1 나머지 2 → 1번 줄의 2번 칸 (번호는 0부터)</text>`);
+  g.innerHTML = out.join("");
+}
+
+
+// elevation samples of hex 2609
+{
+  const P = [[-1.1,24.0,14],[1.2,24.1,15],[-5.6,21.1,13],[-3.3,21.1,14],[-1.0,21.1,18],[1.3,21.2,17],[3.6,21.2,18],[5.8,21.2,27],[-10.2,18.2,14],[-7.9,18.2,12],[-5.6,18.2,13],[-3.3,18.2,13],[-1.0,18.2,19],[1.3,18.3,27],[3.6,18.3,26],[5.9,18.3,46],[8.2,18.3,40],[10.5,18.3,38],[-14.8,15.3,25],[-12.5,15.3,36],[-10.2,15.3,26],[-7.9,15.3,14],[-5.6,15.3,15],[-3.3,15.3,14],[-1.0,15.4,14],[1.3,15.4,20],[3.6,15.4,23],[5.9,15.4,35],[8.2,15.4,60],[10.5,15.4,70],[12.8,15.4,66],[15.1,15.4,30],[-19.4,12.4,6],[-17.1,12.4,9],[-14.8,12.4,13],[-12.5,12.4,28],[-10.2,12.4,38],[-7.9,12.4,21],[-5.6,12.4,27],[-3.3,12.4,17],[-1.0,12.5,15],[1.3,12.5,23],[3.6,12.5,37],[5.9,12.5,38],[8.2,12.5,49],[10.5,12.5,81],[12.8,12.5,89],[15.1,12.5,46],[17.4,12.6,53],[19.7,12.6,74],[-21.6,9.4,12],[-19.3,9.5,11],[-17.0,9.5,13],[-14.7,9.5,11],[-12.5,9.5,11],[-10.2,9.5,34],[-7.9,9.5,43],[-5.6,9.5,41],[-3.3,9.5,26],[-1.0,9.6,19],[1.3,9.6,22],[3.6,9.6,47],[5.9,9.6,76],[8.2,9.6,73],[10.5,9.6,127],[12.8,9.6,139],[15.1,9.6,68],[17.4,9.7,104],[19.7,9.7,99],[-21.6,6.5,18],[-19.3,6.6,16],[-17.0,6.6,15],[-14.7,6.6,27],[-12.4,6.6,24],[-10.1,6.6,20],[-7.8,6.6,48],[-5.6,6.6,62],[-3.3,6.7,34],[-1.0,6.7,29],[1.3,6.7,33],[3.6,6.7,51],[5.9,6.7,123],[8.2,6.7,158],[10.5,6.7,212],[12.8,6.7,174],[15.1,6.7,89],[17.4,6.8,85],[19.7,6.8,99],[-21.6,3.7,19],[-19.3,3.7,42],[-17.0,3.7,46],[-14.7,3.7,42],[-12.4,3.7,47],[-10.1,3.7,23],[-7.8,3.7,45],[-5.5,3.7,56],[-3.2,3.8,32],[-0.9,3.8,30],[1.3,3.8,55],[3.6,3.8,97],[5.9,3.8,176],[8.2,3.8,206],[10.5,3.8,144],[12.8,3.8,111],[15.1,3.9,87],[17.4,3.9,66],[19.7,3.9,54],[-21.6,0.8,20],[-19.3,0.8,33],[-17.0,0.8,46],[-14.7,0.8,61],[-12.4,0.8,53],[-10.1,0.8,33],[-7.8,0.8,52],[-5.5,0.8,61],[-3.2,0.9,32],[-0.9,0.9,33],[1.4,0.9,58],[3.7,0.9,71],[6.0,0.9,93],[8.2,0.9,112],[10.5,0.9,72],[12.8,0.9,81],[15.1,1.0,69],[17.4,1.0,54],[19.7,1.0,38],[-21.6,-2.1,29],[-19.3,-2.1,31],[-17.0,-2.1,38],[-14.7,-2.1,65],[-12.4,-2.1,66],[-10.1,-2.1,44],[-7.8,-2.1,62],[-5.5,-2.1,43],[-3.2,-2.0,34],[-0.9,-2.0,36],[1.4,-2.0,38],[3.7,-2.0,37],[6.0,-2.0,45],[8.3,-2.0,49],[10.6,-2.0,40],[12.9,-2.0,44],[15.1,-1.9,46],[17.4,-1.9,35],[19.7,-1.9,39],[-21.6,-5.0,50],[-19.3,-5.0,52],[-17.0,-5.0,56],[-14.7,-5.0,79],[-12.4,-5.0,75],[-10.1,-5.0,75],[-7.8,-5.0,73],[-5.5,-4.9,44],[-3.2,-4.9,37],[-0.9,-4.9,38],[1.4,-4.9,32],[3.7,-4.9,32],[6.0,-4.9,34],[8.3,-4.9,32],[10.6,-4.9,30],[12.9,-4.9,29],[15.2,-4.8,28],[17.5,-4.8,24],[19.8,-4.8,29],[-21.5,-7.9,54],[-19.2,-7.9,79],[-16.9,-7.9,104],[-14.7,-7.9,94],[-12.4,-7.9,138],[-10.1,-7.9,126],[-7.8,-7.9,58],[-5.5,-7.8,45],[-3.2,-7.8,47],[-0.9,-7.8,38],[1.4,-7.8,32],[3.7,-7.8,29],[6.0,-7.8,28],[8.3,-7.8,26],[10.6,-7.8,25],[12.9,-7.7,25],[15.2,-7.7,23],[17.5,-7.7,23],[19.8,-7.7,22],[-21.5,-10.8,42],[-19.2,-10.8,76],[-16.9,-10.8,156],[-14.6,-10.8,153],[-12.3,-10.8,136],[-10.0,-10.8,68],[-7.8,-10.8,55],[-5.5,-10.7,68],[-3.2,-10.7,50],[-0.9,-10.7,36],[1.4,-10.7,31],[3.7,-10.7,31],[6.0,-10.7,30],[8.3,-10.7,30],[10.6,-10.7,31],[12.9,-10.6,28],[15.2,-10.6,24],[17.5,-10.6,28],[19.8,-10.6,30],[-19.2,-13.7,92],[-16.9,-13.7,207],[-14.6,-13.7,201],[-12.3,-13.7,111],[-10.0,-13.7,87],[-7.7,-13.6,109],[-5.4,-13.6,90],[-3.1,-13.6,48],[-0.9,-13.6,38],[1.4,-13.6,35],[3.7,-13.6,36],[6.0,-13.6,35],[8.3,-13.6,34],[10.6,-13.6,39],[12.9,-13.5,31],[15.2,-13.5,28],[17.5,-13.5,45],[19.8,-13.5,69],[-12.3,-16.6,84],[-10.0,-16.6,185],[-7.7,-16.5,159],[-5.4,-16.5,79],[-3.1,-16.5,47],[-0.8,-16.5,42],[1.5,-16.5,42],[3.8,-16.5,46],[6.0,-16.5,47],[8.3,-16.5,51],[10.6,-16.4,49],[12.9,-16.4,38],[-7.7,-19.4,227],[-5.4,-19.4,131],[-3.1,-19.4,57],[-0.8,-19.4,55],[1.5,-19.4,71],[3.8,-19.4,61],[6.1,-19.4,70],[8.4,-19.4,75],[-3.1,-22.3,82],[-0.8,-22.3,130],[1.5,-22.3,140],[3.8,-22.3,83]];
+  const g = document.getElementById("elevdg"), k = 7.2, cx = 260, cy = 220, R = 25 * k, out = [];
+  const K = [0, 1, 2, 3, 4, 5].map((q) => { const a = ((60 * q - 30) * Math.PI) / 180; return [R * Math.cos(a), R * Math.sin(a)]; });
+  const stops = [[233, 241, 214], [168, 196, 120], [98, 140, 72], [125, 98, 64], [92, 60, 40]];
+  const col = (z) => { const t = Math.max(0, Math.min(1, z / 230)) * (stops.length - 1), i = Math.min(stops.length - 2, Math.floor(t)), f = t - i; return `rgb(${stops[i].map((v, j) => Math.round(v + (stops[i + 1][j] - v) * f)).join(",")})`; };
+  out.push(`<polygon points="${K.map(([a, b]) => `${cx + a},${cy + b}`).join(" ")}" fill="none" stroke="currentColor" stroke-width="2"/>`);
+  for (const [x, y, z] of P) out.push(`<circle cx="${(cx + x * k).toFixed(1)}" cy="${(cy + y * k).toFixed(1)}" r="5.2" fill="${col(z)}" stroke="#000" stroke-opacity=".25"/>`);
+  const top = P.reduce((m, p) => (p[2] > m[2] ? p : m));
+  const tx = cx + top[0] * k, ty = cy + top[1] * k;
+  out.push(`<circle cx="${tx}" cy="${ty}" r="10" fill="none" stroke="#e0523a" stroke-width="2.5"/><path d="M${tx - 9} ${ty - 6}L120 62" stroke="#e0523a" stroke-width="1.5"/><text x="116" y="56" font-size="12" fill="#e0523a" font-weight="700" text-anchor="end">인왕산 사면 227 m</text><text x="116" y="72" font-size="12" fill="#e0523a" text-anchor="end">→ elev_max</text>`);
+  out.push(`<path d="M${cx + 13 * k} ${cy + 3 * k}L470 300" stroke="currentColor" stroke-opacity=".6" stroke-width="1.2"/><text x="474" y="304" font-size="12" fill="currentColor">남산</text>`);
+  out.push(`<text x="${cx}" y="22" font-size="14" font-weight="700" text-anchor="middle" fill="currentColor">표본 244개 · 평균 55 m → elev</text>`);
+  [0, 50, 100, 150, 200].forEach((z, j) => { const x = 130 + j * 56; out.push(`<rect x="${x}" y="436" width="56" height="12" fill="${col(z + 25)}"/><text x="${x}" y="464" font-size="11" fill="currentColor">${z}</text>`); });
+  out.push(`<text x="410" y="464" font-size="11" fill="currentColor">m</text>`);
+  g.innerHTML = out.join("");
+}
+
+// ---- static diagrams ----
+{
+  const g = document.getElementById("hexdg"), r = 34, w = SQ * r, h = 1.5 * r, C = 6, Rw = 4, base = 100, sel = 2 * 100 + 2;
+  const id = (row, col) => row * base + col, out = [];
+  const nbr = new Map(); NB[0].forEach(([dc, dr], d) => nbr.set(id(2 + dr, 2 + dc), d));
+  for (let row = 0; row < Rw; row++) for (let col = 0; col < C; col++) {
+    const x = 50 + w * (col + 0.5 * (row & 1)), y = 50 + h * row, k = id(row, col);
+    const pts = CORN.map(([a, b]) => `${(x + (a * r) / R).toFixed(1)},${(y + (b * r) / R).toFixed(1)}`).join(" ");
+    const isSel = k === sel, isN = nbr.has(k);
+    out.push(`<polygon points="${pts}" fill="${isSel ? "#e0523a" : isN ? "#1f5f8b33" : (row & 1) ? "#4f7a3522" : "none"}" stroke="currentColor" stroke-opacity=".55"/>`);
+    out.push(`<text x="${x}" y="${y - 3}" font-size="12" text-anchor="middle" fill="${isSel ? "#fff" : "currentColor"}">${row * C + col}</text>`);
+    out.push(`<text x="${x}" y="${y + 12}" font-size="10" text-anchor="middle" fill="${isSel ? "#fff" : "currentColor"}" opacity=".7">(${row},${col})</text>`);
+    if (isN) out.push(`<circle cx="${x + 15}" cy="${y - 15}" r="8" fill="#1f5f8b"/><text x="${x + 15}" y="${y - 11}" font-size="11" fill="#fff" text-anchor="middle">${nbr.get(k)}</text>`);
+  }
+  out.push(`<text x="10" y="${50 + h * 1 + 4}" font-size="11" fill="currentColor">홀수행</text><text x="10" y="${50 + h * 3 + 4}" font-size="11" fill="currentColor">홀수행</text>`);
+  out.push(`<text x="260" y="${50 + h * 3 + 52}" font-size="12" text-anchor="middle" fill="currentColor">괄호 안은 (행, 열). 칸 번호 = 행 × 6 + 열</text>`);
+  g.innerHTML = out.join("");
+}
+{
+  const g = document.getElementById("filedg"), idx = [2605, 2606, 2607, 2608, 2609, 2610, 2611, 2612, 2613];
+  const rows = [["owner", [4, 4, 0, 0, 0, 0, 0, 8, 8]], ["county", [84, 83, 15, 13, 1, 3, 24, 127, 122]], ["water", [0, 0, 0, 0, 0, 0, 0, 0, 0]], ["relief", [0, 0, 0, 0, 0, 0, 0, 0, 2]], ["cover", [9, 9, 9, 9, 9, 9, 9, 9, 1]], ["elev", [23, 37, 16, 19, 55, 22, 45, 37, 189]], ["pct.forest", [30, 31, 12, 20, 24, 10, 41, 38, 89]]];
+  const x0 = 170, cw = 66, y0 = 62, rh = 30, out = [];
+  out.push(`<text x="20" y="28" font-size="14" font-weight="700" fill="currentColor">world.json</text>`);
+  out.push(`<rect x="${x0 + 4 * cw}" y="${y0 - 6}" width="${cw}" height="${rh * 9 + 28}" fill="#e0523a22" stroke="#e0523a" stroke-width="2" rx="4"/>`);
+  idx.forEach((k, c) => out.push(`<text x="${x0 + c * cw + cw / 2}" y="${y0 + 12}" font-size="12" text-anchor="middle" fill="currentColor" opacity=".7">i=${k}</text>`));
+  rows.forEach(([name, vals], r) => {
+    const y = y0 + 22 + r * rh;
+    out.push(`<text x="${x0 - 12}" y="${y + 19}" font-size="13" text-anchor="end" fill="currentColor">${name}</text>`);
+    vals.forEach((v, c) => out.push(`<rect x="${x0 + c * cw + 2}" y="${y + 2}" width="${cw - 4}" height="${rh - 4}" fill="none" stroke="currentColor" stroke-opacity=".3" rx="3"/><text x="${x0 + c * cw + cw / 2}" y="${y + 19}" font-size="13" text-anchor="middle" fill="currentColor">${v}</text>`));
+  });
+  const ly = y0 + 22 + 7 * rh + 18, dens = [5332, 6063, 12376, 16502, 11255, 18970, 15806, 3221, 1589];
+  out.push(`<text x="20" y="${ly - 4}" font-size="14" font-weight="700" fill="currentColor">lenses.json</text><text x="${x0 - 12}" y="${ly + 19}" font-size="13" text-anchor="end" fill="currentColor">density.values</text>`);
+  dens.forEach((v, c) => out.push(`<rect x="${x0 + c * cw + 2}" y="${ly + 2}" width="${cw - 4}" height="${rh - 4}" fill="#1f5f8b22" stroke="#1f5f8b" rx="3"/><text x="${x0 + c * cw + cw / 2}" y="${ly + 19}" font-size="13" text-anchor="middle" fill="currentColor">${v}</text>`));
+  const bx = x0 + 9 * cw + 30;
+  out.push(`<rect x="${bx}" y="${y0 + 30}" width="180" height="150" rx="8" fill="none" stroke="currentColor" stroke-opacity=".6"/>`);
+  ["cities.json", '{ "id": "11",', '  "name": "서울",', '  "cell": 2609,', '  "footprint": […],', '  "yields": {…} }'].forEach((t, k) => out.push(`<text x="${bx + 12}" y="${y0 + 54 + k * 22}" font-size="${k ? 13 : 14}" font-weight="${k ? 400 : 700}" fill="${k === 3 ? "#e0523a" : "currentColor"}" font-family="ui-monospace,Consolas,monospace">${t}</text>`));
+  out.push(`<defs><marker id="ah3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#e0523a"/></marker></defs>`);
+  out.push(`<path d="M${bx} ${y0 + 116} H${bx - 16} V${y0 - 26} H${x0 + 4.5 * cw} V${y0 - 9}" fill="none" stroke="#e0523a" stroke-width="2" marker-end="url(#ah3)"/>`);
+  out.push(`<text x="${x0 + 6.6 * cw}" y="${y0 - 31}" font-size="12" fill="#e0523a" text-anchor="middle">"cell": 2609 = 이 세로줄</text>`);
+  out.push(`<text x="${x0 + 4.5 * cw}" y="${ly + rh + 22}" font-size="12" text-anchor="middle" fill="currentColor">칸 2609 = 25행 34열, 서울특별시(owner 0) 중구</text>`);
+  g.innerHTML = out.join("");
+}
+
+}
+</script>
+<script>
+{
+const SQ = Math.sqrt(3);
+const corners = (r) => [0, 1, 2, 3, 4, 5].map((k) => { const a = ((60 * k - 30) * Math.PI) / 180; return [r * Math.cos(a), r * Math.sin(a)]; });
+const poly = (x, y, r, attrs) => `<polygon points="${corners(r).map(([a, b]) => `${(x + a).toFixed(1)},${(y + b).toFixed(1)}`).join(" ")}" ${attrs}/>`;
+const NBR = [[[1, 0], [0, 1], [-1, 1], [-1, 0], [-1, -1], [0, -1]], [[1, 0], [1, 1], [0, 1], [-1, 0], [0, -1], [1, -1]]];
+
+// origin: first hexes at the map corner
+{
+  const r = 14, w = SQ * r, h = 1.5 * r, out = [];
+  for (let row = 0; row < 3; row++) for (let col = 0; col < 5; col++) {
+    const x = 60 + w * (col + 0.5 * (row & 1)), y = 40 + h * row, i = row * 103 + col;
+    out.push(poly(x, y, r, `fill="${i === 0 ? "#e0523a55" : "none"}" stroke="currentColor" stroke-opacity=".45"`));
+    if (row === 0 && col < 3) out.push(`<text x="${x}" y="${y + 4}" font-size="9" text-anchor="middle" fill="currentColor">${i}</text>`);
+  }
+  document.getElementById("origin-hexes").innerHTML = out.join("");
+}
+
+// sample points of hex 2609
+{
+  const R = 180, cx = 260, cy = 200, out = [];
+  const GU = { 중구: "#e0523a", 종로구: "#1f5f8b", 용산구: "#4f7a35", 마포구: "#8a4fa0", 서대문구: "#d08a1e" };
+  const pts = [["①", "중구", "회현동"], ["②", "중구", "을지로동"], ["③", "용산구", "한남동"], ["④", "용산구", "한강로동"], ["⑤", "마포구", "아현동"], ["⑥", "서대문구", "충현동"], ["⑦", "종로구", "청운효자동"]];
+  out.push(poly(cx, cy, R, `fill="#1f5f8b14" stroke="currentColor" stroke-width="2"`));
+  const K = corners(R);
+  K.forEach(([a, b]) => out.push(`<line x1="${cx}" y1="${cy}" x2="${cx + a}" y2="${cy + b}" stroke="currentColor" stroke-opacity=".18" stroke-dasharray="3 4"/>`));
+  pts.forEach(([n, gu, dong], k) => {
+    const [a, b] = k ? K[k - 1].map((v) => v * 0.6) : [0, 0], x = cx + a, y = cy + b;
+    out.push(`<circle cx="${x}" cy="${y}" r="${k ? 9 : 12}" fill="${GU[gu]}" stroke="#fff" stroke-width="2"/>`);
+    const below = k === 3 || k === 4 || k === 2, up = k === 6 || k === 1 || k === 5;
+    const ty = k === 0 ? y + 30 : y + (b > 0 ? 28 : -26);
+    out.push(`<text x="${x}" y="${ty}" font-size="13" text-anchor="middle" fill="currentColor"><tspan font-weight="700">${n} ${gu}</tspan></text>`);
+    out.push(`<text x="${x}" y="${ty + 15}" font-size="11" text-anchor="middle" fill="currentColor" opacity=".75">${dong}</text>`);
+  });
+  out.push(`<text x="${cx}" y="410" font-size="13" text-anchor="middle" fill="currentColor">결과: 육지 · 서울(7/7) · 시군구 = 가운데 위치의 중구</text>`);
+  document.getElementById("sampledg").innerHTML = out.join("");
+}
+
+// voting examples
+{
+  const C = { 서울: "#e0523a", 경기: "#1f5f8b", 인천: "#4f7a35", 바다: "#9fb0bb" };
+  const ex = [
+    ["서울·경기 경계", ["서울", "경기", "경기", "서울", "서울", "서울", "경기"], "서울 4곳 : 경기 3곳 → 서울"],
+    ["해안", ["인천", "바다", "경기", "인천", "경기", "인천", "바다"], "바다 2곳은 빼고, 인천 3 : 경기 2 → 인천"],
+    ["동점", ["서울", "서울", "경기", "바다", "경기", "경기", "서울"], "서울 3 : 경기 3 동점 → 가운데가 서울이라 서울"],
+  ];
+  const R = 62, out = [];
+  ex.forEach(([title, v, res], e) => {
+    const cx = 160 + e * 320, cy = 110, K = corners(R);
+    out.push(`<text x="${cx}" y="20" font-size="14" font-weight="700" text-anchor="middle" fill="currentColor">${title}</text>`);
+    out.push(poly(cx, cy, R, `fill="none" stroke="currentColor" stroke-opacity=".5"`));
+    v.forEach((s, k) => {
+      const [a, b] = k ? K[k - 1].map((q) => q * 0.6) : [0, 0];
+      out.push(`<circle cx="${cx + a}" cy="${cy + b}" r="${k ? 13 : 15}" fill="${C[s]}" ${k ? "" : 'stroke="currentColor" stroke-width="2"'}/>`);
+      out.push(`<text x="${cx + a}" y="${cy + b + 4}" font-size="10" text-anchor="middle" fill="#fff">${s}</text>`);
+    });
+    out.push(`<text x="${cx}" y="205" font-size="13" text-anchor="middle" fill="currentColor">${res}</text>`);
+  });
+  out.push(`<text x="480" y="226" font-size="11" text-anchor="middle" fill="currentColor" opacity=".7">테두리가 굵은 동그라미 = 가운데 위치</text>`);
+  document.getElementById("votedg").innerHTML = out.join("");
+}
+
+// shoreline: run the real steps on a toy grid
+{
+  const r = 15, COLS = 10, ROWS = 9, w = SQ * r, h = 1.5 * r;
+  const LAND = new Set(["1,3", "1,4", "1,5", "2,2", "2,3", "2,4", "2,5", "3,2", "3,3", "3,4", "3,5", "3,6", "4,3", "4,4", "4,5", "4,6", "5,3", "5,4", "6,4", "6,5", "6,7", "5,7"]);
+  const land = (row, col) => LAND.has(`${row},${col}`);
+  const K = corners(r);
+  const cxy = (row, col) => [20 + w * (col + 0.5 * (row & 1)), 25 + h * row];
+  const edges = [], out = new Map(), key = (x, y) => `${Math.round(x * 16)},${Math.round(y * 16)}`;
+  for (let row = 0; row < ROWS; row++) for (let col = 0; col < COLS; col++) {
+    if (land(row, col)) continue;
+    const [x, y] = cxy(row, col);
+    for (let d = 0; d < 6; d++) {
+      const [dc, dr] = NBR[row & 1][d], nr = row + dr, nc = col + dc;
+      if (nr < 0 || nc < 0 || nr >= ROWS || nc >= COLS || !land(nr, nc)) continue;
+      const a = K[d], b = K[(d + 1) % 6];
+      out.set(key(x + a[0], y + a[1]), edges.length);
+      edges.push([x + a[0], y + a[1], x + b[0], y + b[1]]);
+    }
+  }
+  const used = new Set(), loops = [];
+  for (let e0 = 0; e0 < edges.length; e0++) {
+    if (used.has(e0)) continue;
+    const es = [];
+    for (let e = e0; e != null && !used.has(e); e = out.get(key(edges[e][2], edges[e][3]))) { used.add(e); es.push(e); }
+    if (es.length < 3) continue;
+    const stair = es.map((e) => [edges[e][0], edges[e][1]]);
+    let pts = es.map((e) => [(edges[e][0] + edges[e][2]) / 2, (edges[e][1] + edges[e][3]) / 2]);
+    for (let it = 0; it < 3; it++) {
+      const n = [];
+      pts.forEach((p, k) => { const q = pts[(k + 1) % pts.length]; n.push([0.75 * p[0] + 0.25 * q[0], 0.75 * p[1] + 0.25 * q[1]], [0.25 * p[0] + 0.75 * q[0], 0.25 * p[1] + 0.75 * q[1]]); });
+      pts = n;
+    }
+    loops.push({ stair, smooth: pts });
+  }
+  const pathOf = (pts) => "M" + pts.map((p) => p.map((v) => v.toFixed(1)).join(" ")).join("L") + "Z";
+  const panelW = 330, g = [];
+  const cells = (dx, faint) => {
+    const s = [];
+    for (let row = 0; row < ROWS; row++) for (let col = 0; col < COLS; col++) {
+      const [x, y] = cxy(row, col);
+      s.push(poly(x + dx, y, r, `fill="${land(row, col) ? "#6f9a4a" : "#2d6d97"}" fill-opacity="${faint ? 0.35 : 1}" stroke="#fff" stroke-opacity=".25"`));
+    }
+    return s.join("");
+  };
+  const stairD = loops.map((L) => pathOf(L.stair)).join(""), smoothD = loops.map((L) => pathOf(L.smooth)).join("");
+  const W = w * (COLS + 0.5) + 20, H = h * (ROWS - 1) + 2 * r + 10;
+  g.push(`<defs><clipPath id="clipWater"><path clip-rule="evenodd" d="M0 0H${W}V${H}H0Z${smoothD}"/></clipPath></defs>`);
+  // panel 1
+  g.push(`<g>${cells(0, false)}<path d="${stairD}" fill="none" stroke="#e0523a" stroke-width="2.5" stroke-linejoin="round"/></g>`);
+  // panel 2
+  g.push(`<g transform="translate(${panelW} 0)">${cells(0, true)}<path d="${stairD}" fill="none" stroke="currentColor" stroke-opacity=".4" stroke-dasharray="3 3"/><path d="${smoothD}" fill="none" stroke="#e0523a" stroke-width="2.5"/>`);
+  loops.forEach((L) => L.stair.forEach((p, k) => { const q = L.stair[(k + 1) % L.stair.length]; g.push(`<circle cx="${((p[0] + q[0]) / 2).toFixed(1)}" cy="${((p[1] + q[1]) / 2).toFixed(1)}" r="2" fill="currentColor"/>`); }));
+  g.push(`</g>`);
+  // panel 3
+  g.push(`<g transform="translate(${2 * panelW} 0)"><rect x="0" y="0" width="${W}" height="${H}" fill="#2d6d97"/><path d="${smoothD}" fill="#6f9a4a" fill-rule="evenodd"/>`);
+  g.push(`<g clip-path="url(#clipWater)" fill="none" stroke-linejoin="round" stroke-linecap="round">`);
+  [[r * 1.3, "rgba(70,170,180,.25)"], [r * 0.85, "rgba(80,185,190,.3)"], [r * 0.48, "rgba(110,205,205,.35)"], [r * 0.22, "rgba(225,245,248,.5)"], [r * 0.075 * 2, "rgba(242,252,252,.95)"]].forEach(([wd, st]) => g.push(`<path d="${smoothD}" stroke="${st}" stroke-width="${wd.toFixed(1)}"/>`));
+  g.push(`</g></g>`);
+  const labels = ["① 물과 땅 사이 변을 이음 (계단 모양)", "② 변 가운데 점들로 모서리 깎기 3번", "③ 곡선 따라 색 맞추고 물가 꾸미기"];
+  labels.forEach((t, k) => g.push(`<text x="${k * panelW + W / 2}" y="${H + 22}" font-size="13" text-anchor="middle" fill="currentColor">${t}</text>`));
+  const svg = document.getElementById("shoredg");
+  svg.setAttribute("viewBox", `0 0 ${2 * panelW + W} ${H + 32}`);
+  svg.innerHTML = g.join("");
+}
+
+// borders: straight edges + inset bands
+{
+  const r = 22, COLS = 9, ROWS = 6, w = SQ * r, h = 1.5 * r, K = corners(r), INSET = 0.3;
+  const owner = (row, col) => (col + (row & 1) * 0.5 + (row > 2 ? 1 : 0) < 4.6 ? 0 : 1);
+  const COL = ["#e09a20", "#3f7fd0"], TINT = ["#a9b06a", "#86ab86"], g = [];
+  const cxy = (row, col) => [30 + w * (col + 0.5 * (row & 1)), 30 + h * row];
+  for (let row = 0; row < ROWS; row++) for (let col = 0; col < COLS; col++) { const [x, y] = cxy(row, col); g.push(poly(x, y, r, `fill="${TINT[owner(row, col)]}" stroke="#000" stroke-opacity=".12"`)); }
+  const lines = [];
+  for (let row = 0; row < ROWS; row++) for (let col = 0; col < COLS; col++) {
+    const [x, y] = cxy(row, col), o = owner(row, col);
+    for (let d = 0; d < 6; d++) {
+      const [dc, dr] = NBR[row & 1][d], nr = row + dr, nc = col + dc;
+      if (nr < 0 || nc < 0 || nr >= ROWS || nc >= COLS || owner(nr, nc) === o) continue;
+      const a = K[d], b = K[(d + 1) % 6], f = 1 - INSET;
+      g.push(`<polygon points="${x + a[0]},${y + a[1]} ${x + b[0]},${y + b[1]} ${x + b[0] * f},${y + b[1] * f} ${x + a[0] * f},${y + a[1] * f}" fill="${COL[o]}"/>`);
+      lines.push(`<line x1="${x + a[0]}" y1="${y + a[1]}" x2="${x + b[0]}" y2="${y + b[1]}" stroke="#1a1208" stroke-width="2.4" stroke-linecap="round"/>`);
+    }
+  }
+  g.push(...lines);
+  g.push(`<text x="70" y="250" font-size="13" fill="currentColor">시도 A</text><text x="300" y="250" font-size="13" fill="currentColor">시도 B</text>`);
+  document.getElementById("borderdg").innerHTML = g.join("");
+}
+}
+</script>
+</body>
+</html>

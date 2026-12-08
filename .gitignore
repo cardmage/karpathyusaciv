@@ -1,0 +1,6 @@
+.venv/
+data/raw/
+src_dl/
+__pycache__/
+data/build/
+data/interim/

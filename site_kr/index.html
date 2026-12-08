@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>대한민국 · usaciv 한국판</title>
+  <meta name="description" content="실제 대한민국을 4X 전략 게임 지도처럼 그렸습니다. 헥스 지형, 산출이 있는 도시, 렌즈와 자원을 모두 공공 데이터로 만들었습니다.">
+  <meta name="theme-color" content="#131e2a">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='31' fill='%23120d06'/%3E%3Ccircle cx='32' cy='32' r='29' fill='%23c9a45c'/%3E%3Ccircle cx='32' cy='32' r='24' fill='%232a4d8f'/%3E%3Cpath fill='%23f8f0d8' d='M32 14l4.9 11.3 12.2 1.1-9.3 8.1 2.8 12-10.6-6.4-10.6 6.4 2.8-12-9.3-8.1 12.2-1.1z'/%3E%3C/svg%3E">
+  <!-- Social cards. Crawlers need absolute URLs: if you host your own copy, change https://karpathy.ai/usaciv/ to its address
+       (og:url, og:image, twitter:image, canonical). og-image.png is a 1200x630 render of the home view. -->
+  <link rel="canonical" href="https://karpathy.ai/usaciv/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="usaciv">
+  <meta property="og:title" content="전략 게임 지도로 본 대한민국">
+  <meta property="og:description" content="실제 대한민국을 4X 전략 게임 지도처럼 그렸습니다. 헥스 지형, 도시, 렌즈와 자원을 모두 공공 데이터(통계청 SGIS, NOAA ETOPO, ESA WorldCover, OpenStreetMap, GeoNames 등)로 만들었습니다.">
+  <meta property="og:url" content="https://karpathy.ai/usaciv/">
+  <meta property="og:image" content="https://karpathy.ai/usaciv/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="도시 깃발이 있는 대한민국 헥스 지도, 전략 게임 스타일">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="전략 게임 지도로 본 대한민국">
+  <meta name="twitter:description" content="실제 대한민국을 공공 데이터로 그린 4X 전략 게임 지도입니다.">
+  <meta name="twitter:image" content="https://karpathy.ai/usaciv/og-image.png">
+  <meta name="twitter:image:alt" content="도시 깃발이 있는 대한민국 헥스 지도, 전략 게임 스타일">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="topbar">
+    <div class="brand" title="대한민국"><span class="brand-emblem" aria-hidden="true">★</span><span class="brand-text">대한민국</span></div>
+    <div id="yields" class="yields" aria-label="전국 산출"></div>
+    <div class="spacer"></div>
+    <div class="search" role="search">
+      <span class="search-ic" aria-hidden="true"></span>
+      <input id="search-input" type="search" placeholder="도시·시도 검색" autocomplete="off" spellcheck="false"
+        role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results" aria-label="도시와 시도 검색 (/ 또는 Ctrl K)">
+      <kbd class="search-kbd" aria-hidden="true">/</kbd>
+    </div>
+    <div id="turn" class="turn"></div>
+    <div class="tb-buttons">
+      <button id="btn-share" class="btn" aria-haspopup="dialog" aria-expanded="false" aria-label="이 화면 공유" title="공유: 링크 복사 또는 이미지 내려받기"></button>
+      <button id="btn-help" class="btn btn-icon" aria-label="키보드·마우스 도움말" title="도움말 (?)"></button>
+      <button id="btn-pedia" class="btn" aria-label="연감 열기" title="모든 수치의 뜻과 출처"></button>
+    </div>
+  </header>
+
+  <canvas id="map" role="img" aria-label="대한민국 헥스 지도"></canvas>
+
+  <div id="tooltip" class="tooltip" hidden></div>
+  <aside id="city-panel" class="panel" hidden role="region" aria-label="상세 정보"></aside>
+
+  <div id="lens-area">
+    <div id="lens-picker" class="panel lens-picker" hidden role="dialog" aria-label="렌즈 선택"></div>
+    <div id="legend" class="panel legend" hidden role="group" aria-label="렌즈 범례"></div>
+    <div id="lens-dock" class="panel lens-dock" role="toolbar" aria-label="지도 렌즈">
+      <button id="btn-res" class="lens-btn res-toggle" aria-pressed="true" aria-label="타일 위 자원 (R)" title="타일 위 자원 보이기/숨기기 (R)" hidden></button>
+      <div id="lens-quick" class="lens-quick"></div>
+      <button id="btn-lenses" class="lens-btn lens-more" aria-haspopup="dialog" aria-expanded="false" aria-controls="lens-picker"></button>
+    </div>
+  </div>
+
+  <div id="minimap-wrap" class="panel"><canvas id="minimap" aria-label="미니맵: 클릭하면 그곳으로 이동" role="img"></canvas></div>
+  <button id="btn-minimap" class="panel minimap-toggle" aria-pressed="false" aria-controls="minimap-wrap" aria-label="미니맵 보기"></button>
+
+  <div id="search-results" class="panel search-results" role="listbox" aria-label="검색 결과" hidden></div>
+  <div id="share-pop" class="panel share-pop" role="dialog" aria-label="공유" hidden></div>
+  <div id="yield-report" class="panel yield-report" role="dialog" aria-label="전국 보고서" tabindex="-1" hidden></div>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <div id="announce" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+  <div id="pedia" class="modal" hidden>
+    <div class="modal-card panel" role="dialog" aria-modal="true" aria-label="연감">
+      <button class="close icon-btn" data-close aria-label="연감 닫기">✕</button>
+      <nav id="pedia-nav" aria-label="연감 페이지"></nav>
+      <article id="pedia-body"></article>
+    </div>
+  </div>
+
+  <div id="help" class="modal" hidden>
+    <div class="help-card panel" role="dialog" aria-modal="true" aria-labelledby="help-title"></div>
+  </div>
+
+  <div id="loading">땅을 측량하는 중…</div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

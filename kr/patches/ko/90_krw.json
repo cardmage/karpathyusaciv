@@ -1,0 +1,15 @@
+[
+ {"file": "js/format.js", "old": "export const money = (n) => (n == null ? \"–\" : \"$\" + compact(n));\nexport const dollars = (n) => (n == null ? \"–\" : \"$\" + Math.round(n).toLocaleString(\"en-US\"));",
+  "new": "// Korean build: amounts are won. 575조 원 / 3.2억 원 / 5,370만 원.\nexport function won(n) {\n  if (n == null || Number.isNaN(n)) return \"–\";\n  const a = Math.abs(n);\n  if (a >= 1e12) return (n / 1e12).toFixed(a >= 1e14 ? 0 : 1).replace(/\\.0$/, \"\") + \"조 원\";\n  if (a >= 1e8) return (n / 1e8).toFixed(a >= 1e10 ? 0 : 1).replace(/\\.0$/, \"\") + \"억 원\";\n  if (a >= 1e4) return Math.round(n / 1e4).toLocaleString(\"ko-KR\") + \"만 원\";\n  return Math.round(n).toLocaleString(\"ko-KR\") + \"원\";\n}\nexport const money = (n) => (n == null ? \"–\" : won(n));\nexport const dollars = (n) => (n == null ? \"–\" : won(n));"},
+ {"file": "js/ext/cityView/fmt.js", "old": "export const money = (n) => (n == null ? \"–\" : \"$\" + compact(n));",
+  "new": "import { money } from \"../../format.js\";\nexport { money };"},
+ {"file": "js/ext/advisors/core/fmt.js", "old": "    case \"usd\": return a >= 1e4 ? `$${count3(v)}` : dollars(v);", "new": "    case \"usd\": return money(v);"},
+ {"file": "js/ui/lenses.js", "old": "import { compact, esc } from \"../format.js\";", "new": "import { compact, esc, won } from \"../format.js\";"},
+ {"file": "js/ui/lenses.js", "old": "    case \"usd\": return \"$\" + compact(v);", "new": "    case \"usd\": return won(v);"},
+ {"file": "js/ext/layers/tips.js", "old": "조 달러`", "new": "조 원`"},
+ {"file": "js/ext/layers/tips.js", "old": "억 달러`", "new": "억 원`"},
+ {"file": "js/ext/layers/tips.js", "old": "만 달러`", "new": "만 원`"},
+ {"file": "js/ext/layers/tips.js", "old": "  return `${int(n)}달러`;", "new": "  return `${int(n)}원`;"},
+ {"file": "js/ext/cityView/screen.js", "old": "(v) => (v == null ? \"–\" : \"$\" + int(v))", "new": "(v) => (v == null ? \"–\" : int(v) + \"원\")"},
+ {"file": "js/ui/yieldReport.js", "old": "`${n.gdp_year}년, 경상 달러`", "new": "`${n.gdp_year}년, 명목 원화`"}
+]

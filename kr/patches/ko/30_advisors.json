@@ -1,0 +1,3112 @@
+[
+ {
+  "file": "js/ext/advisors/index.js",
+  "old": "name: \"Energy & Resources\", role: \"Minister of Power\"",
+  "new": "name: \"에너지·자원\", role: \"전력 장관\""
+ },
+ {
+  "file": "js/ext/advisors/index.js",
+  "old": "blurb: \"Where the power comes from, and what lies underground.\"",
+  "new": "blurb: \"전력은 어디서 오고, 땅속에는 무엇이 묻혀 있는지 살핍니다.\""
+ },
+ {
+  "file": "js/ext/advisors/index.js",
+  "old": "name: \"Economy\", role: \"Treasurer\"",
+  "new": "name: \"경제\", role: \"재무관\""
+ },
+ {
+  "file": "js/ext/advisors/index.js",
+  "old": "blurb: \"Who makes what: GDP by industry and the metros that lead it.\"",
+  "new": "blurb: \"누가 무엇을 만드는가: 산업별 GDP와 이를 이끄는 도시권.\""
+ },
+ {
+  "file": "js/ext/advisors/index.js",
+  "old": "name: \"People\", role: \"Keeper of the Census\"",
+  "new": "name: \"사람\", role: \"인구조사관\""
+ },
+ {
+  "file": "js/ext/advisors/index.js",
+  "old": "blurb: \"Where people live, where they are moving, how old and how new.\"",
+  "new": "blurb: \"사람들이 어디에 살고 어디로 옮겨 가는지, 나이와 이주 배경을 살핍니다.\""
+ },
+ {
+  "file": "js/ext/advisors/index.js",
+  "old": "name: \"Prosperity & Housing\", role: \"Steward of the Hearth\"",
+  "new": "name: \"번영·주거\", role: \"살림 관리관\""
+ },
+ {
+  "file": "js/ext/advisors/index.js",
+  "old": "blurb: \"Incomes, home prices, rents and who is being left behind.\"",
+  "new": "blurb: \"소득, 집값, 임대료, 그리고 뒤처지는 이들.\""
+ },
+ {
+  "file": "js/ext/advisors/index.js",
+  "old": "name: \"Knowledge\", role: \"Royal Scholar\"",
+  "new": "name: \"지식\", role: \"왕실 학자\""
+ },
+ {
+  "file": "js/ext/advisors/index.js",
+  "old": "blurb: \"Degrees, broadband and the science workforce.\"",
+  "new": "blurb: \"학위, 초고속 인터넷, 과학기술 인력.\""
+ },
+ {
+  "file": "js/ext/advisors/index.js",
+  "old": "name: \"Land\", role: \"Surveyor General\"",
+  "new": "name: \"국토\", role: \"측량 총감\""
+ },
+ {
+  "file": "js/ext/advisors/index.js",
+  "old": "blurb: \"Forest, farmland, desert and city: what covers the country.\"",
+  "new": "blurb: \"숲, 농경지, 황무지, 도시: 국토를 덮고 있는 것.\""
+ },
+ {
+  "file": "js/ext/advisors/index.js",
+  "old": "name: \"Military\", role: \"General\"",
+  "new": "name: \"군사\", role: \"장군\""
+ },
+ {
+  "file": "js/ext/advisors/index.js",
+  "old": "blurb: \"Bases and ranges, troops and defense dollars by state, and where veterans live.\"",
+  "new": "blurb: \"기지와 훈련장, 시도별 병력과 국방비, 그리고 제대군인이 사는 곳.\""
+ },
+ {
+  "file": "js/ext/advisors/index.js",
+  "old": "name: \"Commerce\", role: \"Master of Trade\"",
+  "new": "name: \"교역\", role: \"교역 대신\""
+ },
+ {
+  "file": "js/ext/advisors/index.js",
+  "old": "blurb: \"The great freight routes between metros, and the busiest ports and airports.\"",
+  "new": "blurb: \"도시권 사이의 큰 화물 경로와 가장 붐비는 항만·공항.\""
+ },
+ {
+  "file": "js/ext/advisors/index.js",
+  "old": "name: \"Culture\", role: \"Keeper of Wonders\"",
+  "new": "name: \"문화\", role: \"불가사의 관리인\""
+ },
+ {
+  "file": "js/ext/advisors/index.js",
+  "old": "blurb: \"Wonders of the land, faith and wellbeing, and the disasters places endure.\"",
+  "new": "blurb: \"국토의 불가사의, 신앙과 건강, 그리고 지역이 견뎌 온 재난.\""
+ },
+ {
+  "file": "js/ext/advisors/index.js",
+  "old": "name: \"Explorer\", role: \"Cartographer\"",
+  "new": "name: \"탐색기\", role: \"지도 제작자\""
+ },
+ {
+  "file": "js/ext/advisors/index.js",
+  "old": "blurb: \"Slice and dice every number: any level, any columns, any chart.\"",
+  "new": "blurb: \"모든 숫자를 마음대로: 어떤 단위든, 어떤 열이든, 어떤 차트든.\""
+ },
+ {
+  "file": "js/ext/advisors/index.js",
+  "old": "label: \"Wealth and work\"",
+  "new": "label: \"부와 일\""
+ },
+ {
+  "file": "js/ext/advisors/index.js",
+  "old": "label: \"People and land\"",
+  "new": "label: \"사람과 국토\""
+ },
+ {
+  "file": "js/ext/advisors/index.js",
+  "old": "label: \"Defense\"",
+  "new": "label: \"국방\""
+ },
+ {
+  "file": "js/ext/advisors/index.js",
+  "old": "label: \"Your own questions\"",
+  "new": "label: \"나만의 질문\""
+ },
+ {
+  "file": "js/ext/advisors/index.js",
+  "old": "label: \"Advisors\", title: \"Advisors: explore the data behind the map\"",
+  "new": "label: \"고문단\", title: \"고문단: 지도 뒤의 데이터를 살펴봅니다\""
+ },
+ {
+  "file": "js/ext/advisors/index.js",
+  "old": "<span class=\"lbl\">Advisors</span>",
+  "new": "<span class=\"lbl\">고문단</span>"
+ },
+ {
+  "file": "js/ext/advisors/index.js",
+  "old": "{ width: dockW(), label: \"Advisors\" }",
+  "new": "{ width: dockW(), label: \"고문단\" }"
+ },
+ {
+  "file": "js/ext/advisors/index.js",
+  "old": "title=\"All advisors\">",
+  "new": "title=\"모든 고문\">"
+ },
+ {
+  "file": "js/ext/advisors/index.js",
+  "old": "<span>Council</span>",
+  "new": "<span>위원회</span>"
+ },
+ {
+  "file": "js/ext/advisors/index.js",
+  "old": "aria-label=\"Advisors\">${ADVISORS",
+  "new": "aria-label=\"고문단\">${ADVISORS"
+ },
+ {
+  "file": "js/ext/advisors/index.js",
+  "old": "aria-label=\"Close the advisors (Esc)\" title=\"Close (Esc)\"",
+  "new": "aria-label=\"고문단 닫기 (Esc)\" title=\"닫기 (Esc)\""
+ },
+ {
+  "file": "js/ext/advisors/index.js",
+  "old": "The ${esc(adv.role.toLowerCase())} is gathering the figures…",
+  "new": "${esc(adv.role)}이(가) 자료를 모으고 있습니다…"
+ },
+ {
+  "file": "js/ext/advisors/index.js",
+  "old": "This advisor could not load (${esc(err.message || err)}).",
+  "new": "이 고문을 불러오지 못했습니다 (${esc(err.message || err)})."
+ },
+ {
+  "file": "js/ext/advisors/index.js",
+  "old": "Something went wrong drawing this advisor.",
+  "new": "이 고문을 그리는 중 문제가 생겼습니다."
+ },
+ {
+  "file": "js/ext/advisors/index.js",
+  "old": "<div class=\"adv-kind\">Your council</div><h2>Advisors</h2>",
+  "new": "<div class=\"adv-kind\">나의 위원회</div><h2>고문단</h2>"
+ },
+ {
+  "file": "js/ext/advisors/index.js",
+  "old": "<p>Each advisor opens a dashboard on one part of the real economy. Hover anything to see it on the map; hover the map to find it in the charts; click to drill in.</p>",
+  "new": "<p>고문마다 실제 경제의 한 부분을 보여 주는 대시보드를 엽니다. 항목에 마우스를 올리면 지도에 표시되고, 지도에 마우스를 올리면 차트에서 찾아 주며, 클릭하면 자세히 들어갑니다.</p>"
+ },
+ {
+  "file": "js/ext/advisors/index.js",
+  "old": "All figures are public data: Census ACS and population estimates, BEA GDP, BLS QCEW, EIA and MSHA site lists, USGS land cover, DoD installation and spending files, FHWA freight flows, USACE and FAA traffic, NPS visits, NSF research spending, the U.S. Religion Census, CDC PLACES, FEMA and NOAA. Each dashboard lists its sources and caveats at the bottom.",
+  "new": "모든 수치는 공개 데이터입니다. 각 대시보드 하단에 출처와 유의 사항을 적어 두었습니다."
+ },
+ {
+  "file": "js/ext/advisors/core/charts.js",
+  "old": "<p class=\"adv-empty\">No data.</p>",
+  "new": "<p class=\"adv-empty\">데이터가 없습니다.</p>",
+  "all": true
+ },
+ {
+  "file": "js/ext/advisors/core/charts.js",
+  "old": "esc(opts.label || \"Histogram\")",
+  "new": "esc(opts.label || \"히스토그램\")"
+ },
+ {
+  "file": "js/ext/advisors/core/fmt.js",
+  "old": "case \"minutes\": return `${v.toFixed(1)} min`;",
+  "new": "case \"minutes\": return `${v.toFixed(1)}분`;"
+ },
+ {
+  "file": "js/ext/advisors/core/fmt.js",
+  "old": "case \"years\": return `${v.toFixed(1)} yrs`;",
+  "new": "case \"years\": return `${v.toFixed(1)}세`;"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "forest: \"Forest\", crop: \"Cropland\", pasture: \"Pasture & hay\", grass: \"Grassland\", shrub: \"Scrub & desert\", wetland: \"Wetland\", developed: \"Built-up\",",
+  "new": "forest: \"숲\", crop: \"경작지\", pasture: \"목초지\", grass: \"초지\", shrub: \"관목·황무지\", wetland: \"습지\", developed: \"시가지\","
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "group: o.group || \"Economy\", derived",
+  "new": "group: o.group || \"경제\", derived"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "F(\"population\", \"Population\", \"int\", { unit: \"people\", source: src, group: \"People\", description: `Residents (${vintage}, B01003).`, lens: \"density\" })",
+  "new": "F(\"population\", \"인구\", \"int\", { unit: \"명\", source: src, group: \"사람\", description: `거주 인구 (${vintage}, B01003).`, lens: \"density\" })"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "F(\"growth\", \"Growth\", \"signed\", { unit: \"population change\", higher_is: \"neutral\", source: \"pep_population\", group: \"People\", description: `Population change ${(nat.growth_years || []).join(\"–\")} (Census population estimates, same borders both years).` })",
+  "new": "F(\"growth\", \"인구 증감\", \"signed\", { unit: \"인구 변화\", higher_is: \"neutral\", source: \"pep_population\", group: \"사람\", description: `${(nat.growth_years || []).join(\"–\")} 인구 변화 (인구 추계, 두 해 모두 같은 경계 기준).` })"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "F(\"gdp\", \"GDP\", \"money\", { unit: \"$ per year\", source: \"bea_gdp\", description: `${nation.gdp_vintage || \"BEA\"}: GDP in current dollars, counted where the work is done.` })",
+  "new": "F(\"gdp\", \"GDP\", \"money\", { unit: \"연간 $\", source: \"bea_gdp\", description: `${nation.gdp_vintage || \"BEA\"}: 경상 가격 GDP, 일이 이뤄지는 곳 기준.` })"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "F(\"gdp_pc\", \"GDP per person\", \"usd\", { unit: \"$ per resident\", higher_is: \"good\", source: \"bea_gdp\", description: \"GDP ÷ residents (BEA GDP year ÷ ACS population year).\" })",
+  "new": "F(\"gdp_pc\", \"1인당 GDP\", \"usd\", { unit: \"주민 1인당 $\", higher_is: \"good\", source: \"bea_gdp\", description: \"GDP ÷ 거주 인구 (GDP 기준 연도 ÷ 인구 기준 연도).\" })"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "F(\"median_income\", \"Income\", \"usd\", { unit: \"median household income\", higher_is: \"good\", source: src, group: \"Prosperity\", description: `Median household income (${vintage}).`, lens: \"income\" })",
+  "new": "F(\"median_income\", \"소득\", \"usd\", { unit: \"가구 소득 중앙값\", higher_is: \"good\", source: src, group: \"번영\", description: `가구 소득 중앙값 (${vintage}).`, lens: \"income\" })"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "F(\"median_rent\", \"Rent\", \"usd\", { unit: \"median gross rent / month\", source: src, group: \"Prosperity\", description: `Median gross rent per month (${vintage}).` })",
+  "new": "F(\"median_rent\", \"임대료\", \"usd\", { unit: \"월 총임대료 중앙값\", source: src, group: \"번영\", description: `월 총임대료 중앙값 (${vintage}).` })"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "F(\"home_value\", \"Home value\", \"usd\", { unit: \"median home value\", source: src, group: \"Prosperity\", description: `Median value of owner-occupied homes (${vintage}).`, lens: \"home\" })",
+  "new": "F(\"home_value\", \"집값\", \"usd\", { unit: \"주택 가격 중앙값\", source: src, group: \"번영\", description: `자가 주택 가격 중앙값 (${vintage}).`, lens: \"home\" })"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "F(\"affordability\", \"Home value ÷ income\", \"ratio\", { unit: \"years of income\", higher_is: \"bad\", group: \"Prosperity\", description: \"Median home value ÷ median household income: how many years of income a typical home costs.\", derived: true })",
+  "new": "F(\"affordability\", \"집값 ÷ 소득\", \"ratio\", { unit: \"소득 연수\", higher_is: \"bad\", group: \"번영\", description: \"주택 가격 중앙값 ÷ 가구 소득 중앙값: 보통 집 한 채가 몇 년 치 소득인지 나타냅니다.\", derived: true })"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "F(\"rent_burden\", \"Rent ÷ income\", \"pct\", { unit: \"median rent × 12 ÷ median income\", higher_is: \"bad\", source: src, group: \"Prosperity\", description: \"Median rent × 12 ÷ median household income (a ratio of medians, not the share of renters who are burdened).\" })",
+  "new": "F(\"rent_burden\", \"임대료 ÷ 소득\", \"pct\", { unit: \"임대료 중앙값 × 12 ÷ 소득 중앙값\", higher_is: \"bad\", source: src, group: \"번영\", description: \"임대료 중앙값 × 12 ÷ 가구 소득 중앙값 (중앙값끼리의 비율이며, 부담을 느끼는 임차 가구의 비율이 아닙니다).\" })"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "F(\"unemployment\", \"Unemployment\", \"pct\", { unit: \"unemployed ÷ labour force\", higher_is: \"bad\", source: src, group: \"Prosperity\", description: `Unemployed ÷ civilian labour force (${vintage}, B23025).` })",
+  "new": "F(\"unemployment\", \"실업률\", \"pct\", { unit: \"실업자 ÷ 경제활동인구\", higher_is: \"bad\", source: src, group: \"번영\", description: `실업자 ÷ 민간 경제활동인구 (${vintage}, B23025).` })"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "F(\"employed\", \"Employed\", \"int\", { unit: \"employed residents\", source: src, description: `Employed residents, where they live (${vintage}).` })",
+  "new": "F(\"employed\", \"취업자\", \"int\", { unit: \"취업한 주민\", source: src, description: `취업한 주민, 사는 곳 기준 (${vintage}).` })"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "F(`y_${y.key}`, `${y.label} workers`, \"int\", { unit: \"workers\", source: src, group: \"Yields\", description: y.description })",
+  "new": "F(`y_${y.key}`, `${y.label} 종사자`, \"int\", { unit: \"종사자\", source: src, group: \"산출\", description: y.description })"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "description: k === \"density\" ? `Residents ÷ land area, summed over member counties (${countyVintage}).`",
+  "new": "description: k === \"density\" ? `거주 인구 ÷ 육지 면적, 소속 시군구 합계 기준 (${countyVintage}).`"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": ": `${f.description} Rolled up from counties as a population-weighted mean${approx ? \" (an approximation: not the area's own figure)\" : \"\"}",
+  "new": ": `${f.description} 시군구 값을 인구 가중 평균으로 합산했습니다${approx ? \" (근삿값: 지역 자체의 수치가 아님)\" : \"\"}"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "description: `${fn.description} Summed over member counties (${countyVintage}).`",
+  "new": "description: `${fn.description} 소속 시군구 합계 (${countyVintage}).`"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "description: `${fp.description} Summed counts over member counties ÷ their summed base populations (${countyVintage}).`",
+  "new": "description: `${fp.description} 소속 시군구 인원 합계 ÷ 기준 인구 합계 (${countyVintage}).`"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "{ unit: \"share of land\", source: \"nlcd\", group: \"Land\", description: `Share of the land in ${LAND_LABEL[k].toLowerCase()} (NLCD, mean over the area's hexes).`",
+  "new": "{ unit: \"토지 비율\", source: \"nlcd\", group: \"국토\", description: `${LAND_LABEL[k]}이(가) 차지하는 토지 비율 (토지 피복, 지역 헥스 평균).`"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "F(\"energy_mw\", \"Mapped power\", \"mw\", { unit: \"MW of mapped sites\", source: \"eia_860m\", group: \"Energy\", description: \"Capacity of the power sites mapped as resources (each type above its size threshold): not the total generating capacity.\" })",
+  "new": "F(\"energy_mw\", \"지도상 발전 용량\", \"mw\", { unit: \"지도에 표시된 발전소 MW\", source: \"eia_860m\", group: \"에너지\", description: \"자원으로 지도에 표시된 발전소의 설비 용량입니다 (유형별 규모 기준 이상만). 전체 발전 설비 용량이 아닙니다.\" })"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "id: \"states\", label: \"States\", noun: \"state\",",
+  "new": "id: \"states\", label: \"시도\", noun: \"시도\","
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "fields: [F(\"name\", \"State\", \"text\", { group: \"Name\" }), ...econFields(\"acs_1yr\"), ...rollupFields(), F(\"land_km2\", \"Land area\", \"km2\", { unit: \"km²\", source: \"census_gazetteer\", group: \"Land\", derived: true }), ...landFields, energyField]",
+  "new": "fields: [F(\"name\", \"시도\", \"text\", { group: \"이름\" }), ...econFields(\"acs_1yr\"), ...rollupFields(), F(\"land_km2\", \"육지 면적\", \"km2\", { unit: \"km²\", source: \"census_gazetteer\", group: \"국토\", derived: true }), ...landFields, energyField]"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "kind: c.metro === false ? \"Micro\" : \"Metro\",",
+  "new": "kind: c.metro === false ? \"소도시권\" : \"도시권\","
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "id: \"metros\", label: \"Metros\", noun: \"metro\",",
+  "new": "id: \"metros\", label: \"도시권\", noun: \"도시권\","
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "fields: [F(\"name\", \"Metro\", \"text\", { group: \"Name\" }), F(\"states\", \"States\", \"text\", { group: \"Name\" }), F(\"kind\", \"Type\", \"text\", { group: \"Name\", description: \"Metropolitan (50,000+ urban core) or micropolitan area (OMB).\" }), ...econFields(\"acs_1yr\"), ...rollupFields(), F(\"land_km2\", \"Land area\", \"km2\", { unit: \"km²\", source: \"census_gazetteer\", group: \"Land\", derived: true }), energyField]",
+  "new": "fields: [F(\"name\", \"도시권\", \"text\", { group: \"이름\" }), F(\"states\", \"시도\", \"text\", { group: \"이름\" }), F(\"kind\", \"유형\", \"text\", { group: \"이름\", description: \"도시권(도심 인구 5만 명 이상) 또는 소도시권.\" }), ...econFields(\"acs_1yr\"), ...rollupFields(), F(\"land_km2\", \"육지 면적\", \"km2\", { unit: \"km²\", source: \"census_gazetteer\", group: \"국토\", derived: true }), energyField]"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "F(f.key, f.key === \"name\" ? \"County\" : f.label,",
+  "new": "F(f.key, f.key === \"name\" ? \"시군구\" : f.label,"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "fields.splice(2, 0, F(\"metro\", \"Metro\", \"text\", { group: \"Name\", description: \"The metro or micro area the county belongs to (OMB), if it is on the map.\" }));",
+  "new": "fields.splice(2, 0, F(\"metro\", \"도시권\", \"text\", { group: \"이름\", description: \"시군구가 속한 도시권 또는 소도시권 (지도에 있는 경우).\" }));"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "id: \"counties\", label: \"Counties\", noun: \"county\",",
+  "new": "id: \"counties\", label: \"시군구\", noun: \"시군구\","
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "return \"People\";\n  if ([\"income\"",
+  "new": "return \"사람\";\n  if ([\"income\""
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "return \"Prosperity\";\n  if ([\"bachelors\"",
+  "new": "return \"번영\";\n  if ([\"bachelors\""
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "return \"Knowledge\";\n  if ([\"commute\"",
+  "new": "return \"지식\";\n  if ([\"commute\""
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "return \"Daily life\";",
+  "new": "return \"일상\";"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "return \"Land\";\n  if ([\"name\"",
+  "new": "return \"국토\";\n  if ([\"name\""
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "return \"Name\";\n  if ([\"faith\"",
+  "new": "return \"이름\";\n  if ([\"faith\""
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "return \"Faith\";",
+  "new": "return \"신앙\";"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "return \"Wellbeing\";",
+  "new": "return \"건강\";"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "return \"Hazards\";",
+  "new": "return \"재해\";"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "return \"Military\";\n  return \"Other\";",
+  "new": "return \"군사\";\n  return \"기타\";"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "group: o.group || \"Other\", derived",
+  "new": "group: o.group || \"기타\", derived"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "F4(\"mil_active\", \"Active-duty troops\", \"int\", { unit: \"people, by duty state\", source: src.personnel, group: \"Military\", description: `Active-duty personnel of all services incl. Coast Guard, by duty state (${v.personnel || \"DMDC\"}). Excludes most deployed and temporary-duty personnel.` })",
+  "new": "F4(\"mil_active\", \"현역 병력\", \"int\", { unit: \"명, 근무 시도 기준\", source: src.personnel, group: \"군사\", description: `해안경비대를 포함한 전 군의 현역 인원, 근무 시도 기준 (${v.personnel || \"DMDC\"}). 해외 파병·임시 근무 인원 대부분은 빠져 있습니다.` })"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "F4(\"mil_guard_reserve\", \"Guard & Reserve\", \"int\", { unit: \"people\", source: src.personnel, group: \"Military\", description: `National Guard and Reserve members by state (${v.personnel || \"DMDC\"}).` })",
+  "new": "F4(\"mil_guard_reserve\", \"방위군·예비군\", \"int\", { unit: \"명\", source: src.personnel, group: \"군사\", description: `시도별 방위군·예비군 인원 (${v.personnel || \"DMDC\"}).` })"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "F4(\"mil_civilian\", \"DoD civilians\", \"int\", { unit: \"people\", source: src.personnel, group: \"Military\", description: `Civilian Defense Department employees by duty state (${v.personnel || \"DMDC\"}).` })",
+  "new": "F4(\"mil_civilian\", \"국방부 민간인\", \"int\", { unit: \"명\", source: src.personnel, group: \"군사\", description: `국방부 민간인 직원, 근무 시도 기준 (${v.personnel || \"DMDC\"}).` })"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "F4(\"def_spending\", \"Defense spending\", \"money\", { unit: \"$ per year\", source: src.spending, group: \"Military\", description: `Defense contracts, grants and payroll in the state (${v.spending || \"OLDCC\"}). Contracts follow the place of performance, not where bases are.` })",
+  "new": "F4(\"def_spending\", \"국방 지출\", \"money\", { unit: \"연간 $\", source: src.spending, group: \"군사\", description: `시도 안의 국방 계약·보조금·급여 (${v.spending || \"OLDCC\"}). 계약은 기지 위치가 아니라 이행 장소 기준입니다.` })"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "F4(\"def_per_resident\", \"Defense $ per resident\", \"usd\", { unit: \"$ per resident\", source: src.spending, group: \"Military\", description: `Defense spending ÷ residents, as published by OLDCC (${v.spending || \"OLDCC\"}).` })",
+  "new": "F4(\"def_per_resident\", \"주민 1인당 국방비\", \"usd\", { unit: \"주민 1인당 $\", source: src.spending, group: \"군사\", description: `국방 지출 ÷ 거주 인구, OLDCC 발표 기준 (${v.spending || \"OLDCC\"}).` })"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "F4(\"def_pct_gdp\", \"Defense share of GDP\", \"pct\", { unit: \"of state GDP\", source: src.spending, group: \"Military\", description: `Defense spending ÷ state GDP, as published by OLDCC (${v.spending || \"OLDCC\"}).` })",
+  "new": "F4(\"def_pct_gdp\", \"GDP 대비 국방비\", \"pct\", { unit: \"시도 GDP 대비\", source: src.spending, group: \"군사\", description: `국방 지출 ÷ 시도 GDP, OLDCC 발표 기준 (${v.spending || \"OLDCC\"}).` })"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "F4(\"installations\", \"Installations\", \"int\", { unit: \"MIRTA sites\", source: \"mirta\", group: \"Military\", description: `Active, semi-active and caretaker DoD installations in the state (${v.installations || \"MIRTA\"}), by the state MIRTA files them under. Sizes are not comparable: a site can be an office or a training range.` })",
+  "new": "F4(\"installations\", \"군 시설\", \"int\", { unit: \"MIRTA 시설 수\", source: \"mirta\", group: \"군사\", description: `시도 안의 운영·준운영·관리 상태 국방 시설 (${v.installations || \"MIRTA\"}), MIRTA가 분류한 시도 기준. 규모는 비교할 수 없습니다: 사무실일 수도, 훈련장일 수도 있습니다.` })"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "F4(\"encampment\", \"Garrison\", \"text\", { source: \"mirta\", group: \"Military\", description: `Fortress or garrison when the metro passes the Encampment rule; blank otherwise. ${mil.rules?.encampment || mil.rule || \"\"}` })",
+  "new": "F4(\"encampment\", \"주둔지\", \"text\", { source: \"mirta\", group: \"군사\", description: `도시권이 주둔 규칙을 충족하면 요새 또는 주둔지, 아니면 빈칸입니다. ${mil.rules?.encampment || mil.rule || \"\"}` })"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "F4(\"installations\", \"Installations\", \"int\", { unit: \"MIRTA sites\", source: \"mirta\", group: \"Military\", description: `DoD installations (MIRTA) whose point lies in the metro's member counties (${v.installations || \"MIRTA\"}). Sizes are not comparable.` })",
+  "new": "F4(\"installations\", \"군 시설\", \"int\", { unit: \"MIRTA 시설 수\", source: \"mirta\", group: \"군사\", description: `위치가 도시권 소속 시군구 안에 있는 국방 시설 (MIRTA) (${v.installations || \"MIRTA\"}). 규모는 비교할 수 없습니다.` })"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "(c.tier === \"fortress\" ? \"Fortress\" : \"Garrison\") + (c.naval ? \" (naval)\" : \"\")",
+  "new": "(c.tier === \"fortress\" ? \"요새\" : \"주둔지\") + (c.naval ? \" (해군)\" : \"\")"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "const lb = (x) => (x?.lower_bound ? \" (at least)\" : \"\");",
+  "new": "const lb = (x) => (x?.lower_bound ? \" (최소)\" : \"\");"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "F4(\"city_type\", \"City type\", \"text\", { source: \"bls_qcew\", group: \"Districts\", description: `The city's badge: named after its strongest district, by its speciality when one is at least 3× the national share of jobs (${vint}). Blank: no district passes (a diversified economy).` })",
+  "new": "F4(\"city_type\", \"도시 유형\", \"text\", { source: \"bls_qcew\", group: \"지구\", description: `도시의 배지: 가장 강한 지구의 이름을 따르며, 어떤 특화 분야의 일자리 비율이 전국의 3배 이상이면 그 분야로 부릅니다 (${vint}). 빈칸: 기준을 넘는 지구가 없음 (다변화된 경제).` })"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "F4(\"districts\", \"Districts\", \"text\", { source: \"bls_qcew\", group: \"Districts\", description: `Industry districts the metro qualifies for, strongest first. ${d.rule?.text || \"\"}` })",
+  "new": "F4(\"districts\", \"지구\", \"text\", { source: \"bls_qcew\", group: \"지구\", description: `도시권이 자격을 갖춘 산업 지구, 강한 순. ${d.rule?.text || \"\"}` })"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "F4(\"n_districts\", \"Number of districts\", \"int\", { source: \"bls_qcew\", group: \"Districts\", description: \"How many districts pass the rule (up to 5).\" })",
+  "new": "F4(\"n_districts\", \"지구 수\", \"int\", { source: \"bls_qcew\", group: \"지구\", description: \"기준을 통과한 지구 수 (최대 5개).\" })"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "F4(\"qcew_jobs\", \"Jobs (QCEW)\", \"int\", { unit: \"covered jobs, where the employer is\", source: \"bls_qcew\", group: \"Districts\", description: `Annual average covered jobs, all ownerships, summed over member counties (${vint}). Counted where the employer is, unlike the ACS figures (where people live).` })",
+  "new": "F4(\"qcew_jobs\", \"일자리 (QCEW)\", \"int\", { unit: \"고용보험 적용 일자리, 사업장 기준\", source: \"bls_qcew\", group: \"지구\", description: `연평균 고용보험 적용 일자리, 전 소유 형태, 소속 시군구 합계 (${vint}). 사람이 사는 곳 기준인 ACS 수치와 달리 사업장 위치 기준입니다.` })"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "F4(\"qcew_pay\", \"Average pay (QCEW)\", \"usd\", { unit: \"$ per job per year\", source: \"bls_qcew\", group: \"Districts\", description: `Average annual pay per covered job (${vint}).` })",
+  "new": "F4(\"qcew_pay\", \"평균 급여 (QCEW)\", \"usd\", { unit: \"일자리당 연간 $\", source: \"bls_qcew\", group: \"지구\", description: `적용 일자리당 연평균 급여 (${vint}).` })"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "F4(\"top_industry\", \"Most specialised industry\", \"text\", { source: \"bls_qcew\", group: \"Districts\", description: \"The detailed industry (of those this project fetches) with the highest location quotient and at least 1,000 jobs.\" })",
+  "new": "F4(\"top_industry\", \"가장 특화된 산업\", \"text\", { source: \"bls_qcew\", group: \"지구\", description: \"일자리가 1,000개 이상인 세부 산업(이 프로젝트가 가져오는 산업 중) 가운데 입지 계수가 가장 높은 산업.\" })"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "F4(\"top_lq\", \"Its location quotient\", \"lq\", { unit: \"× the national share of jobs\", source: \"bls_qcew\", group: \"Districts\", description: \"Location quotient of the most specialised industry: its share of the metro's jobs ÷ its share of US jobs. A lower bound where BLS withheld some counties.\" })",
+  "new": "F4(\"top_lq\", \"그 산업의 입지 계수\", \"lq\", { unit: \"× 전국 일자리 비율\", source: \"bls_qcew\", group: \"지구\", description: \"가장 특화된 산업의 입지 계수: 도시권 일자리 중 그 산업 비율 ÷ 전국 일자리 중 그 산업 비율. 일부 시군구 자료가 비공개인 곳에서는 하한값입니다.\" })"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "F4(\"districts\", \"Districts\", \"text\", { source: \"bls_qcew\", group: \"Districts\", description: `Industry districts the county qualifies for, strongest first (${vint}). ${d.rule?.county_note || \"\"}` })",
+  "new": "F4(\"districts\", \"지구\", \"text\", { source: \"bls_qcew\", group: \"지구\", description: `시군구가 자격을 갖춘 산업 지구, 강한 순 (${vint}). ${d.rule?.county_note || \"\"}` })"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "F4(\"qcew_jobs\", \"Jobs (QCEW)\", \"int\", { unit: \"covered jobs, where the employer is\", source: \"bls_qcew\", group: \"Districts\", description: `Annual average covered jobs, all ownerships (${vint}).` })",
+  "new": "F4(\"qcew_jobs\", \"일자리 (QCEW)\", \"int\", { unit: \"고용보험 적용 일자리, 사업장 기준\", source: \"bls_qcew\", group: \"지구\", description: `연평균 고용보험 적용 일자리, 전 소유 형태 (${vint}).` })"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "\"Executives & managers\"], [\"workforce\", \"engineer\", \"Engineers & scientists\"], [\"workforce\", \"healer\", \"Health workers\"]",
+  "new": "\"경영·관리직\"], [\"workforce\", \"engineer\", \"기술자·과학자\"], [\"workforce\", \"healer\", \"보건 종사자\"]"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "[\"workforce\", \"service\", \"Service workers\"], [\"workforce\", \"farmer\", \"Farmers & foresters\"], [\"workforce\", \"builder\", \"Builders & repairers\"]",
+  "new": "[\"workforce\", \"service\", \"서비스 종사자\"], [\"workforce\", \"farmer\", \"농림업 종사자\"], [\"workforce\", \"builder\", \"건설·정비 종사자\"]"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "[\"workforce\", \"maker\", \"Factory & transport workers\"]",
+  "new": "[\"workforce\", \"maker\", \"제조·운송 종사자\"]"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "[\"age\", \"child\", \"Children\"], [\"age\", \"young\", \"Young adults\"], [\"age\", \"elder\", \"Elders 65+\"]",
+  "new": "[\"age\", \"child\", \"어린이\"], [\"age\", \"young\", \"청년\"], [\"age\", \"elder\", \"65세 이상 노인\"]"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "[\"commute\", \"drove_alone\", \"Drive alone\"], [\"commute\", \"transit\", \"Public transit\"], [\"commute\", \"walk\", \"Walk to work\"], [\"commute\", \"home\", \"Work from home\"]",
+  "new": "[\"commute\", \"drove_alone\", \"혼자 운전\"], [\"commute\", \"transit\", \"대중교통\"], [\"commute\", \"walk\", \"걸어서 출근\"], [\"commute\", \"home\", \"재택근무\"]"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "[\"education\", \"graduate\", \"Graduate degrees\"]",
+  "new": "[\"education\", \"graduate\", \"대학원 학위\"]"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "[\"nativity\", \"born_in_state\", \"Born in the state\"], [\"nativity\", \"foreign_born\", \"Born abroad (1-yr)\"]",
+  "new": "[\"nativity\", \"born_in_state\", \"같은 시도 출생\"], [\"nativity\", \"foreign_born\", \"해외 출생 (1년)\"]"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "const grp = { workforce: \"Citizens: work\", age: \"Citizens: age\", commute: \"Citizens: commute\", education: \"Citizens: education\", nativity: \"Citizens: origin\" };",
+  "new": "const grp = { workforce: \"시민: 직업\", age: \"시민: 연령\", commute: \"시민: 통근\", education: \"시민: 교육\", nativity: \"시민: 출신\" };"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "unit: `share of ${(rowDesc[row] || row).toLowerCase()}`, source: \"acs_1yr\"",
+  "new": "unit: `${(rowDesc[row] || row).toLowerCase()} 중 비율`, source: \"acs_1yr\""
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "description: `${label.get(`${row}.${key}`) || lbl}: share of ${(rowDesc[row] || row).toLowerCase()} (${vint}). Blank where Census left the area out of that table.${row === \"commute\" ? \" Shares of workers, not of all residents.\" : \"\"}`,",
+  "new": "description: `${label.get(`${row}.${key}`) || lbl}: ${(rowDesc[row] || row).toLowerCase()} 중 비율 (${vint}). 통계표에서 빠진 지역은 빈칸입니다.${row === \"commute\" ? \" 전체 주민이 아니라 통근자 중 비율입니다.\" : \"\"}`,"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "F4(\"cz_median_age\", \"Median age (1-yr)\", \"years\", { unit: \"years\", source: \"acs_1yr\", group: grp.age, description: `Median age of residents, ACS B01002 (${vint}): the area's own median, unlike the county roll-up.` })",
+  "new": "F4(\"cz_median_age\", \"나이 중앙값 (1년)\", \"years\", { unit: \"세\", source: \"acs_1yr\", group: grp.age, description: `주민 나이 중앙값, ACS B01002 (${vint}): 시군구 합산값과 달리 지역 자체의 중앙값입니다.` })"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "F4(\"cz_degree\", \"Bachelor's or more (1-yr)\", \"pct\", { unit: \"of adults 25+\", source: \"acs_1yr\", group: grp.education, description: `Adults 25+ with a bachelor's degree or higher (${vint}, C15003).` })",
+  "new": "F4(\"cz_degree\", \"학사 이상 (1년)\", \"pct\", { unit: \"25세 이상 성인 중\", source: \"acs_1yr\", group: grp.education, description: `학사 이상 학위를 가진 25세 이상 성인 (${vint}, C15003).` })"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "F4(\"cz_specialist\", \"Most over-represented citizen\", \"text\", { source: \"acs_1yr\", group: \"Citizens\", description: `The category most over-represented against the national share (at least 1.5×). ${cz.rule?.text || \"\"}` })",
+  "new": "F4(\"cz_specialist\", \"가장 두드러진 시민\", \"text\", { source: \"acs_1yr\", group: \"시민\", description: `전국 비율보다 가장 많이 두드러진 범주 (최소 1.5배). ${cz.rule?.text || \"\"}` })"
+ },
+ {
+  "file": "js/ext/advisors/core/data.js",
+  "old": "${c.reliable === false ? \" (micro: rough)\" : \"\"}",
+  "new": "${c.reliable === false ? \" (소도시권: 대략값)\" : \"\"}"
+ },
+ {
+  "file": "js/ext/advisors/core/lenses.js",
+  "old": "name: by === \"states\" ? \"Growth by state\" : \"Growth by metro\",",
+  "new": "name: by === \"states\" ? \"시도별 인구 증감\" : \"도시권별 인구 증감\","
+ },
+ {
+  "file": "js/ext/advisors/core/lenses.js",
+  "old": "emoji: \"📈\", unit: \"population change\",",
+  "new": "emoji: \"📈\", unit: \"인구 변화\","
+ },
+ {
+  "file": "js/ext/advisors/core/lenses.js",
+  "old": "? `Population change ${yrs} by state (Census population estimates).`",
+  "new": "? `시도별 ${yrs} 인구 변화 (인구 추계).`"
+ },
+ {
+  "file": "js/ext/advisors/core/lenses.js",
+  "old": ": `Population change ${yrs} by metro and micro area (Census population estimates). Grey hexes lie outside them.`",
+  "new": ": `도시권·소도시권별 ${yrs} 인구 변화 (인구 추계). 회색 헥스는 그 바깥입니다.`"
+ },
+ {
+  "file": "js/ext/advisors/core/lenses.js",
+  "old": "name: \"Science jobs\",",
+  "new": "name: \"과학 일자리\","
+ },
+ {
+  "file": "js/ext/advisors/core/lenses.js",
+  "old": "unit: \"of employed residents\", format: \"pct\"",
+  "new": "unit: \"취업 주민 중\", format: \"pct\""
+ },
+ {
+  "file": "js/ext/advisors/core/lenses.js",
+  "old": "description: `${sci?.label || \"Science\"} workers as a share of employed residents, by metro and micro area (counted where they live). Grey hexes lie outside them.`",
+  "new": "description: `취업 주민 중 ${sci?.label || \"과학\"} 종사자 비율, 도시권·소도시권별 (사는 곳 기준). 회색 헥스는 그 바깥입니다.`"
+ },
+ {
+  "file": "js/ext/advisors/core/link.js",
+  "old": "label(ctx, `${t.label} (off screen)`,",
+  "new": "label(ctx, `${t.label} (화면 밖)`,"
+ },
+ {
+  "file": "js/ext/advisors/core/scatter.js",
+  "old": "`Scatter plot of ${valid.length} points: ${o.y?.label || \"y\"} against ${o.x?.label || \"x\"}`",
+  "new": "`산점도, 점 ${valid.length}개: ${o.x?.label || \"x\"} 대비 ${o.y?.label || \"y\"}`"
+ },
+ {
+  "file": "js/ext/advisors/core/scatter.js",
+  "old": "`${valid.length.toLocaleString(\"en-US\")} points · drag to select`",
+  "new": "`점 ${valid.length.toLocaleString(\"en-US\")}개 · 드래그해서 선택`"
+ },
+ {
+  "file": "js/ext/advisors/core/scatter.js",
+  "old": "${sx.log ? \" (log)\" : \"\"}",
+  "new": "${sx.log ? \" (로그)\" : \"\"}"
+ },
+ {
+  "file": "js/ext/advisors/core/scatter.js",
+  "old": "${sy.log ? \" (log)\" : \"\"}",
+  "new": "${sy.log ? \" (로그)\" : \"\"}"
+ },
+ {
+  "file": "js/ext/advisors/core/scatter.js",
+  "old": "${esc(o.size.label || \"size\")}",
+  "new": "${esc(o.size.label || \"크기\")}"
+ },
+ {
+  "file": "js/ext/advisors/core/table.js",
+  "old": "root.setAttribute(\"aria-label\", opts.caption || \"Data table\");",
+  "new": "root.setAttribute(\"aria-label\", opts.caption || \"데이터 표\");"
+ },
+ {
+  "file": "js/ext/advisors/core/table.js",
+  "old": "title=\"${esc(c.title || `Sort by ${c.label}`)}\"",
+  "new": "title=\"${esc(c.title || `${c.label} 기준 정렬`)}\""
+ },
+ {
+  "file": "js/ext/advisors/core/table.js",
+  "old": "`${view.length.toLocaleString(\"en-US\")} of ${all.length.toLocaleString(\"en-US\")}`",
+  "new": "`${view.length.toLocaleString(\"en-US\")} / ${all.length.toLocaleString(\"en-US\")}`"
+ },
+ {
+  "file": "js/ext/advisors/core/table.js",
+  "old": "esc(opts.empty || \"No rows.\")",
+  "new": "esc(opts.empty || \"행이 없습니다.\")"
+ },
+ {
+  "file": "js/ext/advisors/core/table.js",
+  "old": "`${opts.caption || \"Table\"}: use the arrow keys to move between rows and Enter to open one`",
+  "new": "`${opts.caption || \"표\"}: 화살표 키로 행을 옮기고 Enter로 엽니다`"
+ },
+ {
+  "file": "js/ext/advisors/core/view.js",
+  "old": "esc(on ? `Showing ${lens.name} lens` : label || `Show ${lens.name} lens on map`)",
+  "new": "esc(on ? `${lens.name} 렌즈 표시 중` : label || `지도에 ${lens.name} 렌즈 표시`)"
+ },
+ {
+  "file": "js/ext/advisors/core/view.js",
+  "old": "{ options, value, label = \"Map\" }",
+  "new": "{ options, value, label = \"지도\" }"
+ },
+ {
+  "file": "js/ext/advisors/core/view.js",
+  "old": "label: `${label} colour`,",
+  "new": "label: `${label} 색`,"
+ },
+ {
+  "file": "js/ext/advisors/core/view.js",
+  "old": "title=\"Fly the map to the selection\">",
+  "new": "title=\"선택한 곳으로 지도 이동\">"
+ },
+ {
+  "file": "js/ext/advisors/core/view.js",
+  "old": "</svg>Frame on map</button>",
+  "new": "</svg>지도에서 보기</button>"
+ },
+ {
+  "file": "js/ext/advisors/core/view.js",
+  "old": "<h4>Read with care</h4>",
+  "new": "<h4>읽을 때 유의할 점</h4>"
+ },
+ {
+  "file": "js/ext/advisors/core/view.js",
+  "old": "<h4>Sources</h4>",
+  "new": "<h4>출처</h4>"
+ },
+ {
+  "file": "js/ext/advisors/core/view.js",
+  "old": "data-pedia=\"Sources\">All sources, files and checksums in the Almanac</button>",
+  "new": "data-pedia=\"Sources\">연감에서 모든 출처·파일·체크섬 보기</button>"
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "trade.json and infrastructure.json are not built, so the Master of Trade has nothing to report.",
+  "new": "trade.json과 infrastructure.json이 만들어지지 않아 교역 대신이 보고할 내용이 없습니다."
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "{ label: \"Domestic freight\", value: fin(nm.domestic) ? money(nm.domestic * MUSD) : \"–\", sub: `${esc(trade?.vintage || \"FAF\")} · by value` }",
+  "new": "{ label: \"국내 화물\", value: fin(nm.domestic) ? money(nm.domestic * MUSD) : \"–\", sub: `${esc(trade?.vintage || \"FAF\")} · 금액 기준` }"
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "{ label: \"Busiest port\", value:",
+  "new": "{ label: \"가장 붐비는 항만\", value:"
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "{ label: \"Busiest airport\", value: topAir ? count3(topAir.enplanements) : \"–\", sub: topAir ? `${topAir.id} boardings ${topAir.year}` : \"\" }",
+  "new": "{ label: \"가장 붐비는 공항\", value: topAir ? count3(topAir.enplanements) : \"–\", sub: topAir ? `${topAir.id} ${topAir.year}년 탑승객` : \"\" }"
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "Freight values are model estimates from the Freight Analysis Framework, in current dollars: what moves between places, not what each place produces. Imports ${money(nm.import * MUSD)} and exports ${money(nm.export * MUSD)} are counted separately.",
+  "new": "화물 금액은 화물 분석 체계(FAF)의 모형 추정치이며 경상 가격입니다: 각 지역이 생산한 것이 아니라 지역 사이를 오가는 것입니다. 수입 ${money(nm.import * MUSD)}과 수출 ${money(nm.export * MUSD)}은 따로 셉니다."
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "section(el, { title: \"Trade routes\", kicker:",
+  "new": "section(el, { title: \"교역로\", kicker:"
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "`<h4 class=\"adv-h4\">How the ${routes.length} routes' freight moves (by value)</h4>`",
+  "new": "`<h4 class=\"adv-h4\">교역로 ${routes.length}개의 화물 운송 수단 (금액 기준)</h4>`"
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "${esc(trade.path_note || \"\")} Line width follows value; colour, the main mode (pipeline dashed).",
+  "new": "${esc(trade.path_note || \"\")} 선 굵기는 금액, 색은 주된 운송 수단입니다 (파이프라인은 점선)."
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "ariaLabel: \"Largest freight routes\", max: vMax,",
+  "new": "ariaLabel: \"가장 큰 화물 경로\", max: vMax,"
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "`<span class=\"adv-fchip\">Mode: <b>${esc(modeName.get(st.mode) || st.mode)}</b><button type=\"button\" data-clear-mode aria-label=\"Clear the mode filter\">✕</button></span>`",
+  "new": "`<span class=\"adv-fchip\">운송 수단: <b>${esc(modeName.get(st.mode) || st.mode)}</b><button type=\"button\" data-clear-mode aria-label=\"운송 수단 필터 지우기\">✕</button></span>`"
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "`<span class=\"adv-fchip\">Zone: <b>${esc(zName(st.zone))}</b> · ${vis.length} routes<button type=\"button\" data-clear-zone aria-label=\"Clear the zone filter\">✕</button></span>`",
+  "new": "`<span class=\"adv-fchip\">권역: <b>${esc(zName(st.zone))}</b> · 경로 ${vis.length}개<button type=\"button\" data-clear-zone aria-label=\"권역 필터 지우기\">✕</button></span>`"
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "`<p class=\"adv-empty\">None of the ${routes.length} largest routes${st.zone ? \" touches this zone\" : \"\"}${st.mode ? \" goes mainly by this mode\" : \"\"}.</p>`",
+  "new": "`<p class=\"adv-empty\">가장 큰 경로 ${routes.length}개 중${st.zone ? \" 이 권역에 닿는\" : \"\"}${st.mode ? \" 주로 이 수단으로 운송되는\" : \"\"} 경로가 없습니다.</p>`"
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "{ label: \"Value\", value: money(r.value_musd * MUSD), sub: \"both directions\" }",
+  "new": "{ label: \"금액\", value: money(r.value_musd * MUSD), sub: \"양방향\" }"
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "{ label: \"Weight\", value: `${count3(r.tons_k * 1000)} t`, sub: \"short tons\" }",
+  "new": "{ label: \"중량\", value: `${count3(r.tons_k * 1000)} t`, sub: \"숏톤\" }"
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "{ label: \"Distance\", value: `${int(r.dist_km)} km`, sub: `${count3(r.tmiles_m * 1e6)} ton-miles` }",
+  "new": "{ label: \"거리\", value: `${int(r.dist_km)} km`, sub: `${count3(r.tmiles_m * 1e6)} 톤마일` }"
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "<b>By mode:</b>",
+  "new": "<b>운송 수단별:</b>"
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "<b>Largest commodity:</b> ${esc(comm[r.top_commodity] || \"–\")} (among each zone pair's top five).",
+  "new": "<b>최대 품목:</b> ${esc(comm[r.top_commodity] || \"–\")} (권역 쌍마다 상위 5개 중)."
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "data-unpin>Close</button>",
+  "new": "data-unpin>닫기</button>"
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "title: \"Freight zones\",",
+  "new": "title: \"화물 권역\","
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "note: \"FAF splits the country into metro areas and the rest of each state. Value of freight that starts or ends in each zone (domestic), plus its trade with other countries. Hover to outline a zone's cities; click to see its routes and partners.\",",
+  "new": "note: \"FAF는 국토를 도시권과 각 시도의 나머지 지역으로 나눕니다. 각 권역에서 출발하거나 도착하는 화물 금액(국내)과 해외 교역을 보여 줍니다. 마우스를 올리면 권역의 도시가 표시되고, 클릭하면 경로와 교역 상대를 봅니다.\","
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "caption: \"FAF freight zones\", rank: true, maxHeight: 260, search: \"Search zones\",",
+  "new": "caption: \"FAF 화물 권역\", rank: true, maxHeight: 260, search: \"권역 검색\","
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "{ key: \"name\", label: \"Zone\", align: \"l\"",
+  "new": "{ key: \"name\", label: \"권역\", align: \"l\""
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "{ key: \"within\", label: \"Within\",",
+  "new": "{ key: \"within\", label: \"권역 내\","
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "title: \"Freight that starts and ends inside the zone\" }",
+  "new": "title: \"권역 안에서 출발하고 도착하는 화물\" }"
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "{ key: \"other\", label: \"To & from zones\", short: \"To & from other zones\",",
+  "new": "{ key: \"other\", label: \"권역 간\", short: \"다른 권역과 오간 화물\","
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "{ key: \"foreign\", label: \"Imports + exports\", short: \"Foreign trade\",",
+  "new": "{ key: \"foreign\", label: \"수입 + 수출\", short: \"해외 교역\","
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "${z.kind === \"rest_of_state\" ? \"The rest of the state outside its FAF metro zones. \" : \"\"}${int(z.counties)} counties on the map · cities: ${(z.cities || []).slice(0, 6).map((id) => esc(metros.byKey.get(id)?.name || id)).join(\", \") || \"none on the map\"}",
+  "new": "${z.kind === \"rest_of_state\" ? \"FAF 도시권 권역을 뺀 시도의 나머지 지역. \" : \"\"}지도의 시군구 ${int(z.counties)}개 · 도시: ${(z.cities || []).slice(0, 6).map((id) => esc(metros.byKey.get(id)?.name || id)).join(\", \") || \"지도에 없음\"}"
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "<h4 class=\"adv-h4\">Top partners (any state)</h4>",
+  "new": "<h4 class=\"adv-h4\">주요 교역 상대 (모든 시도)</h4>"
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "compact: true, ariaLabel: \"Top partner zones\",",
+  "new": "compact: true, ariaLabel: \"주요 교역 상대 권역\","
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "`Zone ${id} (off the map)`",
+  "new": "`권역 ${id} (지도 밖)`"
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "section(el, { title: \"Ports\", kicker: esc(v.ports || \"\"), note: `${esc(infra.rules?.ports || \"\")} Bars split each port's tonnage into domestic, imports and exports.` })",
+  "new": "section(el, { title: \"항만\", kicker: esc(v.ports || \"\"), note: `${esc(infra.rules?.ports || \"\")} 막대는 각 항만의 물동량을 국내·수입·수출로 나눕니다.` })"
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "[{ key: \"domestic\", label: \"Domestic\", color: \"#8fcbb8\" }, { key: \"imports\", label: \"Imports\", color: \"#4f9ad6\" }, { key: \"exports\", label: \"Exports\", color: \"#d9a457\" }]",
+  "new": "[{ key: \"domestic\", label: \"국내\", color: \"#8fcbb8\" }, { key: \"imports\", label: \"수입\", color: \"#4f9ad6\" }, { key: \"exports\", label: \"수출\", color: \"#d9a457\" }]"
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "ariaLabel: \"Busiest ports by tonnage\",",
+  "new": "ariaLabel: \"물동량 기준 가장 붐비는 항만\","
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "`<p class=\"adv-note\">Top 15 of ${int(ports.length)} principal ports in the lower 48 (short tons).</p>`",
+  "new": "`<p class=\"adv-note\">주요 항만 ${int(ports.length)}곳 중 상위 15곳 (숏톤).</p>`"
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "section(el, { title: \"Airports\", kicker:",
+  "new": "section(el, { title: \"공항\", kicker:"
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "segmented(aBody, { label: \"Rank by\", value: aMode, options: [{ value: \"pax\", label: \"Passengers\" }, { value: \"cargo\", label: \"Cargo\" }]",
+  "new": "segmented(aBody, { label: \"순위 기준\", value: aMode, options: [{ value: \"pax\", label: \"여객\" }, { value: \"cargo\", label: \"화물\" }]"
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "ariaLabel: aMode === \"pax\" ? \"Busiest airports by boardings\" : \"Busiest cargo airports\",",
+  "new": "ariaLabel: aMode === \"pax\" ? \"탑승객 기준 가장 붐비는 공항\" : \"가장 붐비는 화물 공항\","
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "(fin(ch) ? `${signedPct(ch)} on ${a.year - 1}` : \"\")",
+  "new": "(fin(ch) ? `${a.year - 1}년 대비 ${signedPct(ch)}` : \"\")"
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "\"Passenger boardings (enplanements) in the year; change on the year before.\" : \"All-cargo landed weight in pounds, as the FAA publishes it (aircraft weight landed, not freight carried).\"",
+  "new": "\"한 해 동안의 여객 탑승 수, 그리고 전년 대비 변화.\" : \"FAA가 발표하는 화물 전용기 착륙 중량(파운드)입니다 (운송한 화물이 아니라 착륙한 항공기 무게).\""
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "section(el, { title: \"On the map\" })",
+  "new": "section(el, { title: \"지도 표시\" })"
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "label: \"Show\", value: show,",
+  "new": "label: \"표시\", value: show,"
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "options: [{ value: \"both\", label: \"Ports & airports\" }, { value: \"ports\", label: \"Ports\" }, { value: \"air\", label: \"Airports\" }, { value: \"none\", label: \"Routes only\" }],",
+  "new": "options: [{ value: \"both\", label: \"항만·공항\" }, { value: \"ports\", label: \"항만\" }, { value: \"air\", label: \"공항\" }, { value: \"none\", label: \"경로만\" }],"
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "<br>Port · <b>${count3(b.it.tons)} t</b> (${b.it.year}) · rank ${b.it.rank}<br><span class=\"sub\">domestic ${count3(b.it.domestic)} · imports ${count3(b.it.imports)} · exports ${count3(b.it.exports)}</span>",
+  "new": "<br>항만 · <b>${count3(b.it.tons)} t</b> (${b.it.year}) · ${b.it.rank}위<br><span class=\"sub\">국내 ${count3(b.it.domestic)} · 수입 ${count3(b.it.imports)} · 수출 ${count3(b.it.exports)}</span>"
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "${esc(infra.hubs?.[b.it.hub] || \"Cargo airport\")} · <b>${count3(b.it.enplanements)}</b> boardings${fin(b.it.cargo_lbs) ? `<br><span class=\"sub\">all-cargo ${count3(b.it.cargo_lbs)} lb landed</span>` : \"\"}",
+  "new": "${esc(infra.hubs?.[b.it.hub] || \"화물 공항\")} · 탑승객 <b>${count3(b.it.enplanements)}</b>${fin(b.it.cargo_lbs) ? `<br><span class=\"sub\">화물 전용기 착륙 중량 ${count3(b.it.cargo_lbs)} lb</span>` : \"\"}"
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "\"Ports (blue): tonnage\"",
+  "new": "\"항만 (파랑): 물동량\""
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "\"Airports (gold): boardings, hubs only\"",
+  "new": "\"공항 (금색): 탑승객, 허브 공항만\""
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "section(el, { title: \"Roads and rails\", open: false })",
+  "new": "section(el, { title: \"도로와 철도\", open: false })"
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "`<b>${esc(c.name)}</b>: ${int(nRoad[i] || 0)} hex links`",
+  "new": "`<b>${esc(c.name)}</b>: 헥스 연결 ${int(nRoad[i] || 0)}개`"
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "`<b>${esc(c.name)}</b>: ${int(nRail[i] || 0)} hex links`",
+  "new": "`<b>${esc(c.name)}</b>: 헥스 연결 ${int(nRail[i] || 0)}개`"
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "Switch the road, rail and site art on or off from the <b>Map</b> menu beside Resources.",
+  "new": "도로·철도·시설 그림은 자원 옆 <b>지도</b> 메뉴에서 켜고 끌 수 있습니다."
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "\"FAF values are model estimates for 2024 in current dollars and thousand short tons; zones are whole metro areas or the rest of a state, so a route between two cities stands for everything moving between their regions.\",",
+  "new": "\"FAF 값은 2024년 모형 추정치로, 경상 달러와 천 숏톤 단위입니다. 권역은 도시권 전체 또는 시도의 나머지 지역이므로, 두 도시 사이의 경로는 두 지역 사이를 오가는 모든 화물을 대표합니다.\","
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "\"Routes count only flows between zones in different states; the drawn line follows mapped highways as a drawing aid (FAF assigns no route). Pipeline routes carry crude oil or gas.\",",
+  "new": "\"경로는 서로 다른 시도의 권역 사이 흐름만 셉니다. 그려진 선은 그리기 편의상 지도의 간선도로를 따릅니다 (FAF는 경로를 지정하지 않음). 파이프라인 경로는 원유나 가스를 나릅니다.\","
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "\"Rest-of-state zones are drawn from their largest city, though the flow comes from the whole region.\",",
+  "new": "\"시도 나머지 권역은 가장 큰 도시에서 선을 긋지만, 흐름은 지역 전체에서 나옵니다.\","
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "\"Port tonnage is calendar 2023 (USACE), two years older than the airport counts (FAA 2025). Port positions are port-area centroids, so long river ports are approximate.\",",
+  "new": "\"항만 물동량은 2023년 기준(USACE)으로 공항 통계(FAA 2025)보다 2년 앞섭니다. 항만 위치는 항만 구역의 중심점이라 길게 뻗은 하천 항만은 대략적입니다.\","
+ },
+ {
+  "file": "js/ext/advisors/views/commerce.js",
+  "old": "\"Natural Earth roads and rails are map art, not statistics: an older, simplified alignment holding about half the real rail network.\",",
+  "new": "\"Natural Earth 도로·철도는 통계가 아니라 지도 그림입니다: 오래되고 단순화된 노선으로, 실제 철도망의 절반 정도만 담고 있습니다.\","
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "natural: { label: \"Nature\", color: \"#6aa84f\" },",
+  "new": "natural: { label: \"자연\", color: \"#6aa84f\" },"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "university: { label: \"Universities\", color: \"#4a86d6\" },",
+  "new": "university: { label: \"대학\", color: \"#4a86d6\" },"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "landmark: { label: \"Landmarks\", color: \"#e0b54c\" },",
+  "new": "landmark: { label: \"랜드마크\", color: \"#e0b54c\" },"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "const RULE_TITLE = { national_park: \"National parks\", park_unit: \"Other park units\", research_university: \"Research universities\", landmark: \"Landmarks\" };",
+  "new": "const RULE_TITLE = { national_park: \"국립공원\", park_unit: \"기타 공원 단위\", research_university: \"연구 중심 대학\", landmark: \"랜드마크\" };"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "{ label: \"Wonders\", value: int(wonders.length), sub:",
+  "new": "{ label: \"불가사의\", value: int(wonders.length), sub:"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "return `${byRule(\"national_park\", \"park_unit\")} park units · ${byRule(\"research_university\")} universities · ${byRule(\"landmark\")} landmarks`;",
+  "new": "return `공원 ${byRule(\"national_park\", \"park_unit\")}곳 · 대학 ${byRule(\"research_university\")}곳 · 랜드마크 ${byRule(\"landmark\")}곳`;"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "{ label: \"Park visits\", value: count3(won?.national?.park_visits), sub: `all NPS units, ${won?.national?.park_visits_year || \"\"}` }",
+  "new": "{ label: \"공원 방문객\", value: count3(won?.national?.park_visits), sub: `모든 공원 단위, ${won?.national?.park_visits_year || \"\"}` }"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "{ label: \"$1B+ disasters\", value:",
+  "new": "{ label: \"10억 달러 이상 재난\", value:"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": ": { label: \"Adherents ≈\", value: fin(adherents) ? `${adherents.toFixed(0)} / 100` : \"–\", sub: \"residents, 2020 congregations\" },",
+  "new": ": { label: \"신자 ≈\", value: fin(adherents) ? `${adherents.toFixed(0)} / 100` : \"–\", sub: \"주민 100명당, 2020년 신앙 공동체 기준\" },"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "{ value: \"terrain\", label: \"Terrain\", lens: () => null },",
+  "new": "{ value: \"terrain\", label: \"지형\", lens: () => null },"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "{ value: \"faith\", label: \"Faith\", lens: () => \"faith\" }",
+  "new": "{ value: \"faith\", label: \"신앙\", lens: () => \"faith\" }"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "{ value: \"trad\", label: \"Tradition\", lens: () => \"faith_tradition\" }",
+  "new": "{ value: \"trad\", label: \"종교 전통\", lens: () => \"faith_tradition\" }"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "{ value: \"amen\", label: \"Amenities\", lens: () => \"amenities\" }",
+  "new": "{ value: \"amen\", label: \"쾌적성\", lens: () => \"amenities\" }"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "{ value: \"dis\", label: \"Disasters\", lens: () => \"disasters\" }",
+  "new": "{ value: \"dis\", label: \"재난\", lens: () => \"disasters\" }"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "${b.it.curated ? `<br><span class=\"sub\">hand-picked, not ranked by data</span>` : \"\"}",
+  "new": "${b.it.curated ? `<br><span class=\"sub\">직접 고른 항목, 데이터 순위 아님</span>` : \"\"}"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "section(el, { title: \"Wonders\", kicker: \"Each chosen by a published rule\", note: \"Hover a wonder to find it on the map; click to fly there. Parks are ranked by recreation visits, universities by research spending; landmarks are a hand-picked list.\" })",
+  "new": "section(el, { title: \"불가사의\", kicker: \"모두 공개된 규칙으로 선정\", note: \"불가사의에 마우스를 올리면 지도에서 찾아 주고, 클릭하면 그곳으로 이동합니다. 공원은 방문객 수, 대학은 연구비로 순위를 매기며, 랜드마크는 직접 고른 목록입니다.\" })"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "label: \"Kind\", value: kind,",
+  "new": "label: \"종류\", value: kind,"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "options: [{ value: \"all\", label: \"All\" }, ...Object.entries(KIND)",
+  "new": "options: [{ value: \"all\", label: \"전체\" }, ...Object.entries(KIND)"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "Map markers: <i class=\"dot\" style=\"background:${KIND.natural.color}\"></i>natural · <i class=\"dot\" style=\"background:${KIND.university.color}\"></i>university · <i class=\"dot\" style=\"background:${KIND.landmark.color}\"></i>landmark.",
+  "new": "지도 표시: <i class=\"dot\" style=\"background:${KIND.natural.color}\"></i>자연 · <i class=\"dot\" style=\"background:${KIND.university.color}\"></i>대학 · <i class=\"dot\" style=\"background:${KIND.landmark.color}\"></i>랜드마크."
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "<p class=\"adv-empty pad\">wonders.json is not built.</p>",
+  "new": "<p class=\"adv-empty pad\">wonders.json이 만들어지지 않았습니다.</p>"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "section(el, { title: \"Faith\", kicker: \"2020 U.S. Religion Census\" })",
+  "new": "section(el, { title: \"신앙\", kicker: \"2020 종교 센서스\" })"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "<h4 class=\"adv-h4\">Residents of counties where each tradition is the largest</h4>",
+  "new": "<h4 class=\"adv-h4\">각 종교 전통이 최대인 시군구의 주민 수</h4>"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "text: `${count3(popBy.get(c.id) || 0)} people` })",
+  "new": "text: `${count3(popBy.get(c.id) || 0)}명` })"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "\"Largest\" can be a plurality of a small share of residents. Click to colour the map by tradition.",
+  "new": "\"최대\"는 주민 중 작은 비율의 최다일 수도 있습니다. 클릭하면 지도를 종교 전통별로 칠합니다."
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "<span class=\"adv-note\" style=\"margin:0\">States by adherents per 100 residents ≈</span>",
+  "new": "<span class=\"adv-note\" style=\"margin:0\">주민 100명당 신자 수 기준 시도 ≈</span>"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "segmented(sRow, { label: \"Order\", value: order, options: [{ value: \"most\", label: \"Most\" }, { value: \"fewest\", label: \"Fewest\" }]",
+  "new": "segmented(sRow, { label: \"정렬\", value: order, options: [{ value: \"most\", label: \"많은 순\" }, { value: \"fewest\", label: \"적은 순\" }]"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "ariaLabel: \"States by adherents per 100 residents\",",
+  "new": "ariaLabel: \"주민 100명당 신자 수 기준 시도\","
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "State figures are population-weighted means of county rates (≈). Adherents are counted where congregations meet, so a county can pass 100.",
+  "new": "시도 수치는 시군구 비율의 인구 가중 평균입니다 (≈). 신자는 신앙 공동체가 모이는 곳 기준으로 세므로 시군구 값이 100을 넘을 수 있습니다."
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "section(el, { title: \"Amenities and wellbeing\", kicker: \"CDC PLACES\" })",
+  "new": "section(el, { title: \"쾌적성과 건강\", kicker: \"CDC PLACES\" })"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "unitLabel: \"counties\", label: \"Histogram of county Amenities index\",",
+  "new": "unitLabel: \"시군구\", label: \"시군구 쾌적성 지수 히스토그램\","
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "markers: [{ v: 100, label: \"average county\" }],",
+  "new": "markers: [{ v: 100, label: \"시군구 평균\" }],"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "caption: \"Counties by Amenities\", rank: true, maxHeight: 240, search: \"Search counties\",",
+  "new": "caption: \"쾌적성 기준 시군구\", rank: true, maxHeight: 240, search: \"시군구 검색\","
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "{ key: \"name\", label: \"County\", align: \"l\", width: \"minmax(0,1.6fr)\", value: (r) => r.name, html: (r) => `${esc(r.name)} <span class=\"sub\">${esc(r.sub)}</span>` },\n        { key: \"amenities\", label: \"Index\",",
+  "new": "{ key: \"name\", label: \"시군구\", align: \"l\", width: \"minmax(0,1.6fr)\", value: (r) => r.name, html: (r) => `${esc(r.name)} <span class=\"sub\">${esc(r.sub)}</span>` },\n        { key: \"amenities\", label: \"지수\","
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "{ key: \"mhlth\", label: \"Distress\", short: \"Mental distress\",",
+  "new": "{ key: \"mhlth\", label: \"고통\", short: \"정신적 고통\","
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "title: \"Adults with 14+ poor mental-health days a month\" }",
+  "new": "title: \"한 달에 정신 건강이 나쁜 날이 14일 이상인 성인\" }"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "{ key: \"loneliness\", label: \"Lonely\",",
+  "new": "{ key: \"loneliness\", label: \"외로움\","
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "title: \"Adults who feel lonely at least sometimes (not published for some states)\", hideBelow: 400 }",
+  "new": "title: \"적어도 가끔 외로움을 느끼는 성인 (일부 시도는 미공표)\", hideBelow: 400 }"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "Counties of 50,000+ people. Kentucky and Pennsylvania have no PLACES data in this release and are left blank, never filled in.",
+  "new": "인구 5만 명 이상 시군구. 이번 공표에 자료가 없는 지역은 채워 넣지 않고 빈칸으로 둡니다."
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "section(el, { title: \"Disasters\", kicker: \"FEMA declarations · NOAA billion-dollar events\" })",
+  "new": "section(el, { title: \"재난\", kicker: \"FEMA 재난 선포 · NOAA 10억 달러 이상 재난\" })"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "<p class=\"adv-loading\">Reading the disaster records…</p>",
+  "new": "<p class=\"adv-loading\">재난 기록을 읽는 중…</p>"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "`Faith: ${esc(lensFaith?.note || \"counts adherents of congregations where they worship, not residents' beliefs.\")}`",
+  "new": "`신앙: ${esc(lensFaith?.note || \"주민의 믿음이 아니라 예배하는 곳의 신앙 공동체 신자 수를 셉니다.\")}`"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "`Amenities: ${esc(lensAmen?.note || \"model-based estimates, not a happiness survey.\")}`",
+  "new": "`쾌적성: ${esc(lensAmen?.note || \"행복 설문이 아니라 모형 기반 추정치입니다.\")}`"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "\"A FEMA declaration is an administrative act that unlocks federal aid, not a measure of damage; Connecticut's planning regions count a disaster declared for any old county they overlap, which can overstate them.\",",
+  "new": "\"FEMA 재난 선포는 중앙정부 지원을 여는 행정 행위이지 피해 규모의 척도가 아닙니다. 옛 행정구역과 겹치는 새 권역은 그 구역에 선포된 재난을 모두 세므로 과대 집계될 수 있습니다.\","
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "\"NOAA billion-dollar events span several states: a state's cost is its share of the events that touched it, and state figures must not be added up.\",",
+  "new": "\"NOAA 10억 달러 이상 재난은 여러 시도에 걸칩니다: 시도의 비용은 그 시도에 닿은 재난 비용 중 그 몫이며, 시도 수치를 더하면 안 됩니다.\","
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "\"Park visits are counted differently by unit type, so parks are ranked only within their own rule. Landmarks are an editorial choice.\",",
+  "new": "\"공원 방문객은 단위 유형마다 세는 방식이 달라, 공원은 같은 규칙 안에서만 순위를 매깁니다. 랜드마크는 편집상의 선택입니다.\","
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "\"University R&D includes medical schools; a few universities report together with their medical centre.\",",
+  "new": "\"대학 연구비에는 의과대학이 포함되며, 몇몇 대학은 부속 의료원과 합쳐 보고합니다.\","
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "`<p class=\"adv-empty\">disasters.json is not built.</p>`",
+  "new": "`<p class=\"adv-empty\">disasters.json이 만들어지지 않았습니다.</p>`"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "<p class=\"adv-callout adv-caveat\">A declaration is an administrative act that unlocks federal aid, not a measure of damage.</p>",
+  "new": "<p class=\"adv-callout adv-caveat\">재난 선포는 중앙정부 지원을 여는 행정 행위이지 피해 규모의 척도가 아닙니다.</p>"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "`<h4 class=\"adv-h4\">${int(natTotal)} major-disaster declarations since ${esc((fema.window || [])[0]?.slice(0, 4) || \"2000\")}, by type (all states and territories)</h4>`",
+  "new": "`<h4 class=\"adv-h4\">${esc((fema.window || [])[0]?.slice(0, 4) || \"2000\")}년 이후 대형 재난 선포 ${int(natTotal)}건, 유형별 (모든 시도)</h4>`"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "label: `Counties with a ${p.label.toLowerCase()} declaration` }",
+  "new": "label: `${p.label} 재난이 선포된 시군구` }"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "`<h4 class=\"adv-h4\">By state</h4>`",
+  "new": "`<h4 class=\"adv-h4\">시도별</h4>`"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "caption: \"Disasters by state\", rank: true, maxHeight: 240, search: \"Search states\",",
+  "new": "caption: \"시도별 재난\", rank: true, maxHeight: 240, search: \"시도 검색\","
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "{ key: \"name\", label: \"State\", align: \"l\", width: \"minmax(0,1.4fr)\", value: (r) => r.name, html: (r) => `${esc(r.name)}${r.row ? \"\" : ` <span class=\"sub\">off map</span>`}` },",
+  "new": "{ key: \"name\", label: \"시도\", align: \"l\", width: \"minmax(0,1.4fr)\", value: (r) => r.name, html: (r) => `${esc(r.name)}${r.row ? \"\" : ` <span class=\"sub\">지도 밖</span>`}` },"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "short: \"FEMA decl&shy;arations\",",
+  "new": "short: \"FEMA 선포\","
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "{ key: \"nEvents\", label: \"$1B+ events\", short: \"$1B+ events\",",
+  "new": "{ key: \"nEvents\", label: \"10억$+ 재난\", short: \"10억$+ 재난\","
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "title: `NOAA billion-dollar events that touched the state, ${(noaa.years || []).join(\"–\")}` },",
+  "new": "title: `시도에 닿은 NOAA 10억 달러 이상 재난, ${(noaa.years || []).join(\"–\")}` },"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "{ key: \"nCost\", label: \"Their cost\", short: \"Its share of the cost\",",
+  "new": "{ key: \"nCost\", label: \"비용\", short: \"비용 중 시도 몫\","
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "title: `The state's share of those events' CPI-adjusted cost (${noaa.unit || \"USD\"})` },",
+  "new": "title: `그 재난들의 물가 조정 비용 중 시도 몫 (${noaa.unit || \"USD\"})` },"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "${noaa.final ? \" NOAA's final release: the series is no longer updated.\" : \"\"}",
+  "new": "${noaa.final ? \" NOAA 최종 공표: 이 시계열은 더 이상 갱신되지 않습니다.\" : \"\"}"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "`<h4 class=\"adv-h4\">Most-declared counties</h4>`",
+  "new": "`<h4 class=\"adv-h4\">재난 선포가 가장 많은 시군구</h4>`"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "caption: \"Counties by disaster declarations\", rank: true, maxHeight: 240, search: \"Search counties\", rows,",
+  "new": "caption: \"재난 선포 기준 시군구\", rank: true, maxHeight: 240, search: \"시군구 검색\", rows,"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "{ key: \"name\", label: \"County\", align: \"l\", width: \"minmax(0,1.6fr)\", value: (r) => r.name, html: (r) => `${esc(r.name)} <span class=\"sub\">${esc(r.sub)}</span>` },\n          { key: \"total\", label: \"Declared\",",
+  "new": "{ key: \"name\", label: \"시군구\", align: \"l\", width: \"minmax(0,1.6fr)\", value: (r) => r.name, html: (r) => `${esc(r.name)} <span class=\"sub\">${esc(r.sub)}</span>` },\n          { key: \"total\", label: \"선포\","
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "{ key: \"top\", label: \"Mostly\",",
+  "new": "{ key: \"top\", label: \"주된 유형\","
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "{ key: \"last\", label: \"Last\",",
+  "new": "{ key: \"last\", label: \"최근\","
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "`<h4 class=\"adv-h4\">Declared in the last ${Math.round((fema.recent_days || 365) / 30)} months (to ${esc(fema.as_of || \"\")})</h4>`",
+  "new": "`<h4 class=\"adv-h4\">최근 ${Math.round((fema.recent_days || 365) / 30)}개월간 선포 (${esc(fema.as_of || \"\")}까지)</h4>`"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "caption: \"Recent declarations\",",
+  "new": "caption: \"최근 재난 선포\","
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "{ key: \"date\", label: \"Date\",",
+  "new": "{ key: \"date\", label: \"날짜\","
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "{ key: \"state\", label: \"State\", align: \"l\", width: \"38px\",",
+  "new": "{ key: \"state\", label: \"시도\", align: \"l\", width: \"38px\","
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "{ key: \"type\", label: \"What\",",
+  "new": "{ key: \"type\", label: \"내용\","
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "{ key: \"areas\", label: \"Areas\", value: (r) => r.areas, text: (r) => (r.statewide ? \"statewide\" : int(r.areas)), title: \"FEMA's designated areas (counties and tribal areas, including ones off the map)\" },",
+  "new": "{ key: \"areas\", label: \"지역\", value: (r) => r.areas, text: (r) => (r.statewide ? \"시도 전역\" : int(r.areas)), title: \"FEMA 지정 지역 (지도 밖 지역 포함)\" },"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "`<h4 class=\"adv-h4\">Billion-dollar disasters per year, ${(noaa.years || []).join(\"–\")} (NOAA, ${esc(noaa.unit || \"CPI-adjusted\")})</h4>`",
+  "new": "`<h4 class=\"adv-h4\">연도별 10억 달러 이상 재난, ${(noaa.years || []).join(\"–\")} (NOAA, ${esc(noaa.unit || \"물가 조정\")})</h4>`"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "`${y.year}: ${y.events} events, ${money(y.cost_usd)}`",
+  "new": "`${y.year}: ${y.events}건, ${money(y.cost_usd)}`"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "<h4 class=\"adv-h4\">The costliest</h4>",
+  "new": "<h4 class=\"adv-h4\">가장 큰 피해</h4>"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "${fin(e.deaths) ? ` · ${int(e.deaths)} deaths` : \"\"}",
+  "new": "${fin(e.deaths) ? ` · 사망 ${int(e.deaths)}명` : \"\"}"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "return fin(m.rd_usd) ? `${money(m.rd_usd)} R&D` : \"–\";",
+  "new": "return fin(m.rd_usd) ? `연구비 ${money(m.rd_usd)}` : \"–\";"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "if (w.kind === \"natural\") return fin(m.visits) ? `${count3(m.visits)} visits` : \"–\";\n  if (fin(m.visits)) return `${count3(m.visits)} visits`;",
+  "new": "if (w.kind === \"natural\") return fin(m.visits) ? `방문 ${count3(m.visits)}` : \"–\";\n  if (fin(m.visits)) return `방문 ${count3(m.visits)}`;"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "return fin(m.designated) ? `landmark since ${m.designated}` : \"landmark\";",
+  "new": "return fin(m.designated) ? `${m.designated}년 지정 랜드마크` : \"랜드마크\";"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "aria-label=\"Events per year\">",
+  "new": "aria-label=\"연도별 재난 건수\">"
+ },
+ {
+  "file": "js/ext/advisors/views/culture.js",
+  "old": "class=\"tick\">${max} max</text>",
+  "new": "class=\"tick\">최대 ${max}</text>"
+ },
+ {
+  "file": "js/ext/advisors/views/economy.js",
+  "old": "value: money(n.gdp), sub: \"current dollars\" }",
+  "new": "value: money(n.gdp), sub: \"경상 가격\" }"
+ },
+ {
+  "file": "js/ext/advisors/views/economy.js",
+  "old": "{ label: \"Per person\", value: money(ratio(n.gdp, n.population)), sub: \"GDP ÷ residents\" }",
+  "new": "{ label: \"1인당\", value: money(ratio(n.gdp, n.population)), sub: \"GDP ÷ 거주 인구\" }"
+ },
+ {
+  "file": "js/ext/advisors/views/economy.js",
+  "old": "{ label: \"Top industry\", value:",
+  "new": "{ label: \"최대 산업\", value:"
+ },
+ {
+  "file": "js/ext/advisors/views/economy.js",
+  "old": "sub: topInd ? `${pct(topInd[1] / n.gdp)} of GDP` : \"\" }",
+  "new": "sub: topInd ? `GDP의 ${pct(topInd[1] / n.gdp)}` : \"\" }"
+ },
+ {
+  "file": "js/ext/advisors/views/economy.js",
+  "old": "section(el, { title: \"GDP by industry\", kicker: \"United States\", note: \"Value added by each industry, where the work is done. Hover an industry to light up the states where it is the biggest share of the economy; click it to rank the metros that specialise in it.\" })",
+  "new": "section(el, { title: \"산업별 GDP\", kicker: \"전국\", note: \"일이 이뤄지는 곳 기준의 산업별 부가가치입니다. 산업에 마우스를 올리면 그 산업 비중이 가장 큰 시도가 밝게 표시되고, 클릭하면 그 산업에 특화된 도시권 순위를 봅니다.\" })"
+ },
+ {
+  "file": "js/ext/advisors/views/economy.js",
+  "old": "rows: indRows, ariaLabel: \"GDP by industry\",",
+  "new": "rows: indRows, ariaLabel: \"산업별 GDP\","
+ },
+ {
+  "file": "js/ext/advisors/views/economy.js",
+  "old": "section(el, { title: \"Metro economies on the map\", note: \"Each circle is a metro area: its area is the metro's GDP, its colour GDP per person. Hover a circle for numbers; click to open the metro.\" })",
+  "new": "section(el, { title: \"지도 위의 도시권 경제\", note: \"원 하나가 도시권 하나입니다: 넓이는 도시권 GDP, 색은 1인당 GDP입니다. 원에 마우스를 올리면 수치가 나오고, 클릭하면 도시권을 엽니다.\" })"
+ },
+ {
+  "file": "js/ext/advisors/views/economy.js",
+  "old": "<br>GDP <b>${money(b.row.v.gdp)}</b> · per person <b>${money(b.row.v.gdp_pc)}</b><br>${count3(b.row.v.population)} people",
+  "new": "<br>GDP <b>${money(b.row.v.gdp)}</b> · 1인당 <b>${money(b.row.v.gdp_pc)}</b><br>${count3(b.row.v.population)}명"
+ },
+ {
+  "file": "js/ext/advisors/views/economy.js",
+  "old": "<input type=\"checkbox\" checked> Show GDP circles",
+  "new": "<input type=\"checkbox\" checked> GDP 원 표시"
+ },
+ {
+  "file": "js/ext/advisors/views/economy.js",
+  "old": "fmt: money, label: \"GDP per person\" })",
+  "new": "fmt: money, label: \"1인당 GDP\" })"
+ },
+ {
+  "file": "js/ext/advisors/views/economy.js",
+  "old": "\"Circle area = GDP (at the home zoom)\"",
+  "new": "\"원 넓이 = GDP (기본 확대 기준)\""
+ },
+ {
+  "file": "js/ext/advisors/views/economy.js",
+  "old": "section(el, { title: \"Leading metros\", note: `GDP per person ranks only metros of ${count3(METRO_MIN)}+ people (small areas with one big plant or mine swing wildly).` })",
+  "new": "section(el, { title: \"선도 도시권\", note: `1인당 GDP 순위에는 인구 ${count3(METRO_MIN)}명 이상 도시권만 넣습니다 (큰 공장·광산 하나에 좌우되는 작은 지역은 값이 크게 흔들립니다).` })"
+ },
+ {
+  "file": "js/ext/advisors/views/economy.js",
+  "old": "label: \"Rank by\", value: \"gdp\",",
+  "new": "label: \"순위 기준\", value: \"gdp\","
+ },
+ {
+  "file": "js/ext/advisors/views/economy.js",
+  "old": "options: [{ value: \"gdp\", label: \"Largest GDP\" }, { value: \"gdp_pc\", label: \"GDP per person\" }, { value: \"growth\", label: \"Fastest growing\" }],",
+  "new": "options: [{ value: \"gdp\", label: \"GDP 큰 순\" }, { value: \"gdp_pc\", label: \"1인당 GDP\" }, { value: \"growth\", label: \"빠른 성장\" }],"
+ },
+ {
+  "file": "js/ext/advisors/views/economy.js",
+  "old": "{ key: \"name\", label: \"Metro\", align: \"l\", value: (r) => r.name,",
+  "new": "{ key: \"name\", label: \"도시권\", align: \"l\", value: (r) => r.name,",
+  "all": true
+ },
+ {
+  "file": "js/ext/advisors/views/economy.js",
+  "old": "{ key: \"gdp_pc\", label: \"Per person\",",
+  "new": "{ key: \"gdp_pc\", label: \"1인당\","
+ },
+ {
+  "file": "js/ext/advisors/views/economy.js",
+  "old": "{ key: \"growth\", label: \"Growth\",",
+  "new": "{ key: \"growth\", label: \"인구 증감\","
+ },
+ {
+  "file": "js/ext/advisors/views/economy.js",
+  "old": "caption: \"Metros by GDP\",",
+  "new": "caption: \"GDP 기준 도시권\","
+ },
+ {
+  "file": "js/ext/advisors/views/economy.js",
+  "old": "search: \"Search metros\",",
+  "new": "search: \"도시권 검색\","
+ },
+ {
+  "file": "js/ext/advisors/views/economy.js",
+  "old": "section(el, { title: \"Who specialises in what\", note: `Location quotient: the share of a metro's employed residents in the industry ÷ the U.S. share. ×2 means twice as concentrated as the country. Metros of ${count3(METRO_MIN)}+ people; the 15 most specialised are outlined on the map.` })",
+  "new": "section(el, { title: \"누가 무엇에 특화했나\", note: `입지 계수: 도시권 취업 주민 중 그 산업 비율 ÷ 전국 비율. ×2는 전국보다 두 배 집중됐다는 뜻입니다. 인구 ${count3(METRO_MIN)}명 이상 도시권만 보며, 가장 특화된 15곳을 지도에 윤곽으로 표시합니다.` })"
+ },
+ {
+  "file": "js/ext/advisors/views/economy.js",
+  "old": "label: \"Industry\", value: industry,",
+  "new": "label: \"산업\", value: industry,"
+ },
+ {
+  "file": "js/ext/advisors/views/economy.js",
+  "old": "caption: \"Most specialised metros\",",
+  "new": "caption: \"가장 특화된 도시권\","
+ },
+ {
+  "file": "js/ext/advisors/views/economy.js",
+  "old": "label: \"Share of jobs\",",
+  "new": "label: \"일자리 비율\",",
+  "all": true
+ },
+ {
+  "file": "js/ext/advisors/views/economy.js",
+  "old": "{ key: \"lq\", label: \"LQ\",",
+  "new": "{ key: \"lq\", label: \"입지 계수\",",
+  "all": true
+ },
+ {
+  "file": "js/ext/advisors/views/economy.js",
+  "old": "{ key: \"workers\", label: \"Workers\",",
+  "new": "{ key: \"workers\", label: \"종사자\",",
+  "all": true
+ },
+ {
+  "file": "js/ext/advisors/views/economy.js",
+  "old": "section(el, { title: \"Growth vs output\", note: \"Each dot is a metro: GDP per person across, population growth up, size = population. Drag a rectangle to select metros and outline them on the map.\" })",
+  "new": "section(el, { title: \"성장 대 생산\", note: \"점 하나가 도시권 하나입니다: 가로는 1인당 GDP, 세로는 인구 증감, 크기는 인구입니다. 사각형을 드래그하면 도시권을 골라 지도에 윤곽으로 표시합니다.\" })"
+ },
+ {
+  "file": "js/ext/advisors/views/economy.js",
+  "old": "label: \"Colour\", value: colorBy,",
+  "new": "label: \"색\", value: colorBy,"
+ },
+ {
+  "file": "js/ext/advisors/views/economy.js",
+  "old": "options: [{ value: \"lq\", label: \"Specialisation (chosen industry)\" }, { value: \"unemployment\", label: \"Unemployment\" }, { value: \"median_income\", label: \"Income\" }, { value: \"none\", label: \"None\" }],",
+  "new": "options: [{ value: \"lq\", label: \"특화도 (선택한 산업)\" }, { value: \"unemployment\", label: \"실업률\" }, { value: \"median_income\", label: \"소득\" }, { value: \"none\", label: \"없음\" }],"
+ },
+ {
+  "file": "js/ext/advisors/views/economy.js",
+  "old": "segmented(scCtl, { label: \"Metros\", value: \"big\", options: [{ value: \"big\", label: `${count3(METRO_MIN)}+` }, { value: \"all\", label: \"All\" }]",
+  "new": "segmented(scCtl, { label: \"도시권\", value: \"big\", options: [{ value: \"big\", label: `${count3(METRO_MIN)}+` }, { value: \"all\", label: \"전체\" }]"
+ },
+ {
+  "file": "js/ext/advisors/views/economy.js",
+  "old": "x: { label: \"GDP per person\", fmt: (v) => money(v), log: true },",
+  "new": "x: { label: \"1인당 GDP\", fmt: (v) => money(v), log: true },"
+ },
+ {
+  "file": "js/ext/advisors/views/economy.js",
+  "old": "y: { label: \"Population growth\", fmt: (v) => fmtShort(\"signed\", v) },",
+  "new": "y: { label: \"인구 증감\", fmt: (v) => fmtShort(\"signed\", v) },"
+ },
+ {
+  "file": "js/ext/advisors/views/economy.js",
+  "old": "size: { label: \"Population\", fmt: count3, max: 15, min: 2 },",
+  "new": "size: { label: \"인구\", fmt: count3, max: 15, min: 2 },"
+ },
+ {
+  "file": "js/ext/advisors/views/economy.js",
+  "old": "label: `U.S. ${signedPct(n.growth)}` }]",
+  "new": "label: `전국 ${signedPct(n.growth)}` }]"
+ },
+ {
+  "file": "js/ext/advisors/views/economy.js",
+  "old": "return `<b>${sel.length}</b> metros selected · ${count3(pop)} people · ${money(gdp)} GDP (${pct(gdp / n.gdp)} of U.S.) ${frameBtn()}<button type=\"button\" class=\"adv-mini\" data-clear>Clear</button>`;",
+  "new": "return `도시권 <b>${sel.length}</b>곳 선택 · ${count3(pop)}명 · GDP ${money(gdp)} (전국의 ${pct(gdp / n.gdp)}) ${frameBtn()}<button type=\"button\" class=\"adv-mini\" data-clear>지우기</button>`;"
+ },
+ {
+  "file": "js/ext/advisors/views/economy.js",
+  "old": "label: colorBy === \"lq\" ? `Specialisation in ${short(nation.industries[industry]).toLowerCase()}` : colorBy === \"unemployment\" ? \"Unemployment\" : \"Median household income\" });",
+  "new": "label: colorBy === \"lq\" ? `${short(nation.industries[industry]).toLowerCase()} 특화도` : colorBy === \"unemployment\" ? \"실업률\" : \"가구 소득 중앙값\" });"
+ },
+ {
+  "file": "js/ext/advisors/views/economy.js",
+  "old": "colorLabel: colorBy === \"none\" ? null : colorBy === \"lq\" ? \"LQ\" : colorBy === \"unemployment\" ? \"Unemployment\" : \"Income\",",
+  "new": "colorLabel: colorBy === \"none\" ? null : colorBy === \"lq\" ? \"입지 계수\" : colorBy === \"unemployment\" ? \"실업률\" : \"소득\","
+ },
+ {
+  "file": "js/ext/advisors/views/economy.js",
+  "old": "specInfo.innerHTML = `U.S.: <b>${pct(us)}</b> of employed residents (${count3(n.jobs?.[k])} people) work in ${esc(short(nation.industries[k]).toLowerCase())}.`;",
+  "new": "specInfo.innerHTML = `전국: 취업 주민의 <b>${pct(us)}</b>(${count3(n.jobs?.[k])}명)가 ${esc(short(nation.industries[k]).toLowerCase())}에서 일합니다.`;"
+ },
+ {
+  "file": "js/ext/advisors/views/economy.js",
+  "old": "\"GDP is counted where the work is done (BEA); jobs and specialisation are counted where workers live (ACS), so a commuter suburb's workers count in its own metro.\",",
+  "new": "\"GDP는 일이 이뤄지는 곳 기준(BEA)이고, 일자리와 특화도는 종사자가 사는 곳 기준(ACS)입니다. 그래서 통근 교외의 종사자는 그 교외가 속한 도시권에서 셉니다.\","
+ },
+ {
+  "file": "js/ext/advisors/views/economy.js",
+  "old": "`GDP is ${esc(nation.gdp_vintage || \"BEA\")} while population is ${esc(nation.vintage || \"ACS\")}: per-person figures divide numbers a year apart.`,",
+  "new": "`GDP는 ${esc(nation.gdp_vintage || \"BEA\")}, 인구는 ${esc(nation.vintage || \"ACS\")} 기준입니다: 1인당 수치는 한 해 차이 나는 숫자를 나눈 값입니다.`,"
+ },
+ {
+  "file": "js/ext/advisors/views/economy.js",
+  "old": "\"Metro GDP sums the member counties of each metro (OMB 2023 delineation); BEA suppresses some industry figures for small areas, so metro industry GDP is incomplete and not used here.\",",
+  "new": "\"도시권 GDP는 각 도시권 소속 시군구의 합입니다 (OMB 2023 구획). 작은 지역의 일부 산업 수치는 비공개라 도시권 산업별 GDP는 불완전하여 여기서는 쓰지 않습니다.\","
+ },
+ {
+  "file": "js/ext/advisors/views/energy.js",
+  "old": "{ id: \"thermal\", label: \"Power plants\",",
+  "new": "{ id: \"thermal\", label: \"발전소\","
+ },
+ {
+  "file": "js/ext/advisors/views/energy.js",
+  "old": "{ id: \"water\", label: \"Hydro\",",
+  "new": "{ id: \"water\", label: \"수력\","
+ },
+ {
+  "file": "js/ext/advisors/views/energy.js",
+  "old": "{ id: \"renew\", label: \"Wind, solar & batteries\",",
+  "new": "{ id: \"renew\", label: \"풍력·태양광·배터리\","
+ },
+ {
+  "file": "js/ext/advisors/views/energy.js",
+  "old": "{ id: \"mines\", label: \"Mines\",",
+  "new": "{ id: \"mines\", label: \"광산\","
+ },
+ {
+  "file": "js/ext/advisors/views/energy.js",
+  "old": "{ id: \"plays\", label: \"Oil & gas plays\",",
+  "new": "{ id: \"plays\", label: \"석유·가스 매장지\","
+ },
+ {
+  "file": "js/ext/advisors/views/energy.js",
+  "old": "resources.json is not built, so there is nothing to show here.",
+  "new": "resources.json이 만들어지지 않아 여기에 보여 줄 것이 없습니다."
+ },
+ {
+  "file": "js/ext/advisors/views/energy.js",
+  "old": "groups.push({ id: \"other\", label: \"Other\", types: extra });",
+  "new": "groups.push({ id: \"other\", label: \"기타\", types: extra });"
+ },
+ {
+  "file": "js/ext/advisors/views/energy.js",
+  "old": "{ label: \"Mapped power\", value: mw(totalMW), sub: `${int(sites)} sites` },",
+  "new": "{ label: \"지도상 발전 용량\", value: mw(totalMW), sub: `발전소 ${int(sites)}곳` },"
+ },
+ {
+  "file": "js/ext/advisors/views/energy.js",
+  "old": "{ label: \"Mines\", value:",
+  "new": "{ label: \"광산\", value:"
+ },
+ {
+  "file": "js/ext/advisors/views/energy.js",
+  "old": "sub: \"above size thresholds\" },",
+  "new": "sub: \"규모 기준 이상\" },"
+ },
+ {
+  "file": "js/ext/advisors/views/energy.js",
+  "old": "{ label: \"Shale plays\", value: int((nat.oil?.count || 0) + (nat.gas?.count || 0)), sub: \"oil & gas hexes\" },",
+  "new": "{ label: \"셰일 매장지\", value: int((nat.oil?.count || 0) + (nat.gas?.count || 0)), sub: \"석유·가스 헥스\" },"
+ },
+ {
+  "file": "js/ext/advisors/views/energy.js",
+  "old": "esc(res.summary?.note || \"Totals of the mapped sites only.\")",
+  "new": "esc(res.summary?.note || \"지도에 표시된 시설만의 합계입니다.\")"
+ },
+ {
+  "file": "js/ext/advisors/views/energy.js",
+  "old": "section(el, { title: \"The national power mix\", kicker: \"Mapped sites above thresholds\", note: \"Capacity of the power sites on the map, by type. Small plants are not mapped, so this is <b>not</b> the country's total generating capacity: it shows where the large sites are and what they run on.\" })",
+  "new": "section(el, { title: \"전국 전원 구성\", kicker: \"기준 이상의 지도상 시설\", note: \"지도에 있는 발전소의 유형별 설비 용량입니다. 작은 발전소는 지도에 없으므로 전국 총 발전 설비 용량이 <b>아닙니다</b>: 큰 발전소가 어디 있고 무엇으로 돌아가는지 보여 줍니다.\" })"
+ },
+ {
+  "file": "js/ext/advisors/views/energy.js",
+  "old": "rows: mixParts.map((p) => ({ ...p, sub: `${int(nat[p.key]?.count || 0)} sites` })),",
+  "new": "rows: mixParts.map((p) => ({ ...p, sub: `${int(nat[p.key]?.count || 0)}곳` })),"
+ },
+ {
+  "file": "js/ext/advisors/views/energy.js",
+  "old": "ariaLabel: \"Mapped capacity by type\",",
+  "new": "ariaLabel: \"유형별 지도상 설비 용량\","
+ },
+ {
+  "file": "js/ext/advisors/views/energy.js",
+  "old": "section(el, { title: \"Filter the map\", note: \"Toggle types (Alt-click to show only one). The map dims the terrain and draws each power site as a circle sized by its capacity.\" })",
+  "new": "section(el, { title: \"지도 필터\", note: \"유형을 켜고 끕니다 (Alt-클릭하면 하나만 표시). 지도는 지형을 어둡게 하고 각 발전소를 설비 용량 크기의 원으로 그립니다.\" })"
+ },
+ {
+  "file": "js/ext/advisors/views/energy.js",
+  "old": "label: \"Resource types\",",
+  "new": "label: \"자원 유형\","
+ },
+ {
+  "file": "js/ext/advisors/views/energy.js",
+  "old": "`<button type=\"button\" class=\"adv-mini\" data-g=\"all\">All</button><button type=\"button\" class=\"adv-mini\" data-g=\"none\">None</button>`",
+  "new": "`<button type=\"button\" class=\"adv-mini\" data-g=\"all\">전체</button><button type=\"button\" class=\"adv-mini\" data-g=\"none\">없음</button>`"
+ },
+ {
+  "file": "js/ext/advisors/views/energy.js",
+  "old": "<label><span>Minimum size</span><input type=\"range\" min=\"0\" max=\"3000\" step=\"100\" value=\"0\" aria-label=\"Minimum power-site capacity in MW\"><b>Any size</b></label>",
+  "new": "<label><span>최소 규모</span><input type=\"range\" min=\"0\" max=\"3000\" step=\"100\" value=\"0\" aria-label=\"발전소 최소 설비 용량 (MW)\"><b>모든 규모</b></label>"
+ },
+ {
+  "file": "js/ext/advisors/views/energy.js",
+  "old": "Mines and oil &amp; gas plays are hidden while a minimum is set: they are not measured in MW.",
+  "new": "최소 규모를 정하면 광산과 석유·가스 매장지는 숨겨집니다: MW로 재지 않기 때문입니다."
+ },
+ {
+  "file": "js/ext/advisors/views/energy.js",
+  "old": "`≥ ${int(st.min)} MW` : \"Any size\";",
+  "new": "`≥ ${int(st.min)} MW` : \"모든 규모\";"
+ },
+ {
+  "file": "js/ext/advisors/views/energy.js",
+  "old": "section(el, { title: \"Sites\", note: \"Every mapped site that passes the filters. Hover to find it on the map; click to fly there.\" })",
+  "new": "section(el, { title: \"시설\", note: \"필터를 통과한 모든 지도상 시설입니다. 마우스를 올리면 지도에서 찾아 주고, 클릭하면 그곳으로 이동합니다.\" })"
+ },
+ {
+  "file": "js/ext/advisors/views/energy.js",
+  "old": "caption: \"Mapped resource sites\",",
+  "new": "caption: \"지도상 자원 시설\","
+ },
+ {
+  "file": "js/ext/advisors/views/energy.js",
+  "old": "search: \"Search sites, states, operators\",",
+  "new": "search: \"시설·시도·운영자 검색\","
+ },
+ {
+  "file": "js/ext/advisors/views/energy.js",
+  "old": "{ key: \"name\", label: \"Site\",",
+  "new": "{ key: \"name\", label: \"시설\","
+ },
+ {
+  "file": "js/ext/advisors/views/energy.js",
+  "old": "{ key: \"type\", label: \"Type\",",
+  "new": "{ key: \"type\", label: \"유형\","
+ },
+ {
+  "file": "js/ext/advisors/views/energy.js",
+  "old": "{ key: \"state\", label: \"State\", align: \"l\", width: \"46px\",",
+  "new": "{ key: \"state\", label: \"시도\", align: \"l\", width: \"46px\","
+ },
+ {
+  "file": "js/ext/advisors/views/energy.js",
+  "old": "{ key: \"value\", label: \"Size\",",
+  "new": "{ key: \"value\", label: \"규모\","
+ },
+ {
+  "file": "js/ext/advisors/views/energy.js",
+  "old": "title: \"Sort by capacity (MW; other units sort last)\" },",
+  "new": "title: \"설비 용량 기준 정렬 (MW, 다른 단위는 맨 뒤)\" },"
+ },
+ {
+  "file": "js/ext/advisors/views/energy.js",
+  "old": "return `${int(r.value)} staff`;",
+  "new": "return `${int(r.value)}명`;"
+ },
+ {
+  "file": "js/ext/advisors/views/energy.js",
+  "old": "return `${count3(r.value)} t/yr`;",
+  "new": "return `${count3(r.value)} t/년`;"
+ },
+ {
+  "file": "js/ext/advisors/views/energy.js",
+  "old": "section(el, { title: \"Power by state\", note: \"Mapped capacity per state, by type. Click a state to filter everything to it; click it again to clear.\" })",
+  "new": "section(el, { title: \"시도별 발전 용량\", note: \"시도별·유형별 지도상 설비 용량입니다. 시도를 클릭하면 모든 항목을 그 시도로 거르고, 다시 클릭하면 해제합니다.\" })"
+ },
+ {
+  "file": "js/ext/advisors/views/energy.js",
+  "old": "ariaLabel: \"Mapped power capacity by state\",",
+  "new": "ariaLabel: \"시도별 지도상 발전 설비 용량\","
+ },
+ {
+  "file": "js/ext/advisors/views/energy.js",
+  "old": "`<p class=\"adv-note\">No mapped power site: ${esc(noPower.join(\", \"))}.</p>`",
+  "new": "`<p class=\"adv-note\">지도상 발전소 없음: ${esc(noPower.join(\", \"))}.</p>`"
+ },
+ {
+  "file": "js/ext/advisors/views/energy.js",
+  "old": "section(el, { title: \"What the symbols mean\", note: \"Each resource type, the threshold a site must pass to be mapped, and where the data comes from.\" })",
+  "new": "section(el, { title: \"기호의 뜻\", note: \"자원 유형마다 지도에 오르기 위한 기준과 데이터 출처입니다.\" })"
+ },
+ {
+  "file": "js/ext/advisors/views/energy.js",
+  "old": "ty.unit === \"km² play area\" ? \"areas not additive\" : \"\";",
+  "new": "ty.unit === \"km² play area\" ? \"면적은 합산 불가\" : \"\";"
+ },
+ {
+  "file": "js/ext/advisors/views/energy.js",
+  "old": "<span class=\"sub\">${int(s.count || 0)} mapped${total ? ` · ${esc(total)}` : \"\"} · measured in ${esc(ty.unit)}</span>",
+  "new": "<span class=\"sub\">지도상 ${int(s.count || 0)}곳${total ? ` · ${esc(total)}` : \"\"} · 단위: ${esc(ty.unit)}</span>"
+ },
+ {
+  "file": "js/ext/advisors/views/energy.js",
+  "old": "<span class=\"src\">Source: ${esc(",
+  "new": "<span class=\"src\">출처: ${esc("
+ },
+ {
+  "file": "js/ext/advisors/views/energy.js",
+  "old": "\"Only sites above each type's threshold are mapped (e.g. gas plants of 1,500 MW or more, wind clustered per hex at 500 MW or more), so totals are <b>not</b> state or national capacity.\",",
+  "new": "\"유형별 기준 이상인 시설만 지도에 오르므로 (예: 1,500 MW 이상 가스 발전소, 헥스당 500 MW 이상으로 묶인 풍력), 합계는 시도나 전국의 설비 용량이 <b>아닙니다</b>.\","
+ },
+ {
+  "file": "js/ext/advisors/views/energy.js",
+  "old": "\"Capacity is nameplate-style net summer capacity (MW), not how much electricity a site produces: a 1,000 MW solar farm generates far less in a year than a 1,000 MW nuclear plant.\",",
+  "new": "\"설비 용량은 정격 기준의 하계 순 용량(MW)이지 실제 발전량이 아닙니다: 1,000 MW 태양광 단지는 1,000 MW 원전보다 한 해 발전량이 훨씬 적습니다.\","
+ },
+ {
+  "file": "js/ext/advisors/views/energy.js",
+  "old": "\"Mines are sized by employees (MSHA) or coal output (EIA); oil and gas plays by area. These units cannot be added to MW.\",",
+  "new": "\"광산은 종사자 수(MSHA)나 석탄 생산량(EIA)으로, 석유·가스 매장지는 면적으로 규모를 잽니다. 이 단위들은 MW와 더할 수 없습니다.\","
+ },
+ {
+  "file": "js/ext/advisors/views/energy.js",
+  "old": "\"A site counts in the state its operator files it under; a few border sites sit in a hex another state owns.\",",
+  "new": "\"시설은 운영자가 신고한 시도에 셉니다. 경계의 몇몇 시설은 다른 시도의 헥스에 놓입니다.\","
+ },
+ {
+  "file": "js/ext/advisors/views/energy.js",
+  "old": "`<span class=\"adv-fchip\">State: <b>${esc(states[sIdx]?.name || st.state)}</b> · ${int(vis.length)} sites<button type=\"button\" data-clear-state aria-label=\"Clear the state filter\">✕</button></span>`",
+  "new": "`<span class=\"adv-fchip\">시도: <b>${esc(states[sIdx]?.name || st.state)}</b> · 시설 ${int(vis.length)}곳<button type=\"button\" data-clear-state aria-label=\"시도 필터 지우기\">✕</button></span>`"
+ },
+ {
+  "file": "js/ext/advisors/views/energy.js",
+  "old": "\"Circle area = capacity\");",
+  "new": "\"원 넓이 = 설비 용량\");"
+ },
+ {
+  "file": "js/ext/advisors/views/explorer.js",
+  "old": "population: \"People\", gdp_pc: \"GDP per person\", median_income: \"Income\", median_rent: \"Rent\", unemployment: \"Unemploy&shy;ment\",",
+  "new": "population: \"인구\", gdp_pc: \"1인당 GDP\", median_income: \"소득\", median_rent: \"임대료\", unemployment: \"실업률\","
+ },
+ {
+  "file": "js/ext/advisors/views/explorer.js",
+  "old": "affordability: \"Home ÷ income\", rent_burden: \"Rent ÷ income\", homeownership: \"Home&shy;owners\", land_km2: \"Land area\",",
+  "new": "affordability: \"집값 ÷ 소득\", rent_burden: \"임대료 ÷ 소득\", homeownership: \"자가 비율\", land_km2: \"육지 면적\","
+ },
+ {
+  "file": "js/ext/advisors/views/explorer.js",
+  "old": "energy_mw: \"Mapped power\", foreign_born: \"Born abroad\", median_age: \"Median age\", uninsured: \"Unin&shy;sured\", broadband: \"Broad&shy;band\",",
+  "new": "energy_mw: \"발전 용량\", foreign_born: \"해외 출생\", median_age: \"나이 중앙값\", uninsured: \"무보험\", broadband: \"초고속 인터넷\","
+ },
+ {
+  "file": "js/ext/advisors/views/explorer.js",
+  "old": "faith_tradition: \"Largest tradition\", amenities: \"Amen&shy;ities\", mhlth: \"Mental distress\", loneliness: \"Lone&shy;liness\", disasters: \"Disas&shy;ters\",",
+  "new": "faith_tradition: \"최대 종교 전통\", amenities: \"쾌적성\", mhlth: \"정신적 고통\", loneliness: \"외로움\", disasters: \"재난\","
+ },
+ {
+  "file": "js/ext/advisors/views/explorer.js",
+  "old": "veterans_pct: \"Veterans share\", armed_forces: \"Armed forces\", armed_forces_pct: \"Armed forces share\", mil_active: \"Active duty\",",
+  "new": "veterans_pct: \"제대군인 비율\", armed_forces: \"군인\", armed_forces_pct: \"군인 비율\", mil_active: \"현역\","
+ },
+ {
+  "file": "js/ext/advisors/views/explorer.js",
+  "old": "mil_guard_reserve: \"Guard & Reserve\", mil_civilian: \"DoD civilians\", def_spending: \"Defense $\", def_per_resident: \"Defense $ per resident\",",
+  "new": "mil_guard_reserve: \"방위군·예비군\", mil_civilian: \"국방부 민간인\", def_spending: \"국방비\", def_per_resident: \"1인당 국방비\","
+ },
+ {
+  "file": "js/ext/advisors/views/explorer.js",
+  "old": "def_pct_gdp: \"Defense % of GDP\", installations: \"Instal&shy;lations\", encampment: \"Garrison\", city_type: \"City type\", n_districts: \"Districts (n)\",",
+  "new": "def_pct_gdp: \"GDP 대비 국방비\", installations: \"군 시설\", encampment: \"주둔지\", city_type: \"도시 유형\", n_districts: \"지구 수\","
+ },
+ {
+  "file": "js/ext/advisors/views/explorer.js",
+  "old": "qcew_jobs: \"Jobs (QCEW)\", qcew_pay: \"Pay (QCEW)\", top_industry: \"Top industry\", top_lq: \"Top LQ\", cz_median_age: \"Median age (1-yr)\",",
+  "new": "qcew_jobs: \"일자리 (QCEW)\", qcew_pay: \"급여 (QCEW)\", top_industry: \"최대 특화 산업\", top_lq: \"최대 입지 계수\", cz_median_age: \"나이 중앙값 (1년)\","
+ },
+ {
+  "file": "js/ext/advisors/views/explorer.js",
+  "old": "cz_degree: \"Degree (1-yr)\", cz_specialist: \"Top citizen\", cz_drove_alone: \"Drive alone\", cz_transit: \"Transit\", cz_home: \"Work from home\",",
+  "new": "cz_degree: \"학위 (1년)\", cz_specialist: \"대표 시민\", cz_drove_alone: \"혼자 운전\", cz_transit: \"대중교통\", cz_home: \"재택근무\","
+ },
+ {
+  "file": "js/ext/advisors/views/explorer.js",
+  "old": "text: [\"=\", \"contains\", \"≠\"] };",
+  "new": "text: [\"=\", \"포함\", \"≠\"] };"
+ },
+ {
+  "file": "js/ext/advisors/views/explorer.js",
+  "old": "if (f.op === \"contains\" && !s.includes(t)) return false;",
+  "new": "if (f.op === \"포함\" && !s.includes(t)) return false;"
+ },
+ {
+  "file": "js/ext/advisors/views/explorer.js",
+  "old": "section(el, { title: \"Explore the data\", note: \"Choose what to compare, filter it, sort the table, and plot any two columns. Hover a row or a point to see it on the map; drag across the chart to select a group.\" })",
+  "new": "section(el, { title: \"데이터 탐색\", note: \"비교할 대상을 고르고, 거르고, 표를 정렬하고, 아무 두 열이나 차트로 그려 보세요. 행이나 점에 마우스를 올리면 지도에 표시되고, 차트를 드래그하면 묶음을 선택합니다.\" })"
+ },
+ {
+  "file": "js/ext/advisors/views/explorer.js",
+  "old": "label: \"Level\", value: st.level,",
+  "new": "label: \"단위\", value: st.level,"
+ },
+ {
+  "file": "js/ext/advisors/views/explorer.js",
+  "old": "section(el, { title: \"Table\" })",
+  "new": "section(el, { title: \"표\" })"
+ },
+ {
+  "file": "js/ext/advisors/views/explorer.js",
+  "old": "section(el, { title: \"Chart\" })",
+  "new": "section(el, { title: \"차트\" })"
+ },
+ {
+  "file": "js/ext/advisors/views/explorer.js",
+  "old": "[{ value: \"\", label: \"None\" }]",
+  "new": "[{ value: \"\", label: \"없음\" }]"
+ },
+ {
+  "file": "js/ext/advisors/views/explorer.js",
+  "old": "<summary class=\"adv-mini\">Columns (${on.size})</summary>",
+  "new": "<summary class=\"adv-mini\">열 (${on.size})</summary>"
+ },
+ {
+  "file": "js/ext/advisors/views/explorer.js",
+  "old": "textContent = `Columns (${list.length})`;",
+  "new": "textContent = `열 (${list.length})`;"
+ },
+ {
+  "file": "js/ext/advisors/views/explorer.js",
+  "old": "selectBox(fRow, { label: \"Filter\", value:",
+  "new": "selectBox(fRow, { label: \"필터\", value:"
+ },
+ {
+  "file": "js/ext/advisors/views/explorer.js",
+  "old": "ops.setAttribute(\"aria-label\", \"Comparison\");",
+  "new": "ops.setAttribute(\"aria-label\", \"비교\");"
+ },
+ {
+  "file": "js/ext/advisors/views/explorer.js",
+  "old": "valIn.placeholder = \"e.g. 1M, 25%, TX\";",
+  "new": "valIn.placeholder = \"예: 1M, 25%\";"
+ },
+ {
+  "file": "js/ext/advisors/views/explorer.js",
+  "old": "valIn.setAttribute(\"aria-label\", \"Value\");",
+  "new": "valIn.setAttribute(\"aria-label\", \"값\");"
+ },
+ {
+  "file": "js/ext/advisors/views/explorer.js",
+  "old": "add.textContent = \"Add\";",
+  "new": "add.textContent = \"추가\";"
+ },
+ {
+  "file": "js/ext/advisors/views/explorer.js",
+  "old": "(f.format === \"pct\" || f.format === \"signed\" ? \"e.g. 25%\" : f.format === \"usd\" || f.format === \"money\" ? \"e.g. 80K\" : \"e.g. 1M\") : st.level === \"counties\" ? \"e.g. TX\" : \"text\";",
+  "new": "(f.format === \"pct\" || f.format === \"signed\" ? \"예: 25%\" : f.format === \"usd\" || f.format === \"money\" ? \"예: 80K\" : \"예: 1M\") : \"텍스트\";"
+ },
+ {
+  "file": "js/ext/advisors/views/explorer.js",
+  "old": "valIn.setCustomValidity(\"Not a number\");",
+  "new": "valIn.setCustomValidity(\"숫자가 아닙니다\");"
+ },
+ {
+  "file": "js/ext/advisors/views/explorer.js",
+  "old": "[[\"population\", \"≥\", 1e5, \"100K+ people\"]] : [[\"population\", \"≥\", 1e6, \"1M+ people\"], [\"population\", \"≥\", 2.5e5, \"250K+\"]];",
+  "new": "[[\"population\", \"≥\", 1e5, \"10만 명 이상\"]] : [[\"population\", \"≥\", 1e6, \"100만 명 이상\"], [\"population\", \"≥\", 2.5e5, \"25만 명 이상\"]];"
+ },
+ {
+  "file": "js/ext/advisors/views/explorer.js",
+  "old": "aria-label=\"Remove filter ${esc(txt)}\">",
+  "new": "aria-label=\"필터 지우기: ${esc(txt)}\">"
+ },
+ {
+  "file": "js/ext/advisors/views/explorer.js",
+  "old": "data-rm=\"all\">Clear all</button>",
+  "new": "data-rm=\"all\">모두 지우기</button>"
+ },
+ {
+  "file": "js/ext/advisors/views/explorer.js",
+  "old": "label: lv.field(\"name\")?.label || \"Name\",",
+  "new": "label: lv.field(\"name\")?.label || \"이름\","
+ },
+ {
+  "file": "js/ext/advisors/views/explorer.js",
+  "old": "const title = `${f.label}${f.unit ? ` (${f.unit})` : \"\"}. Click to sort.`;",
+  "new": "const title = `${f.label}${f.unit ? ` (${f.unit})` : \"\"}. 클릭하면 정렬합니다.`;"
+ },
+ {
+  "file": "js/ext/advisors/views/explorer.js",
+  "old": "esc(f.label.replace(/ workers$/, \"\"))",
+  "new": "esc(f.label.replace(/ 종사자$/, \"\"))"
+ },
+ {
+  "file": "js/ext/advisors/views/explorer.js",
+  "old": "caption: `${lv.label} table`,",
+  "new": "caption: `${lv.label} 표`,"
+ },
+ {
+  "file": "js/ext/advisors/views/explorer.js",
+  "old": "search: `Search ${lv.label.toLowerCase()}`,",
+  "new": "search: `${lv.label} 검색`,"
+ },
+ {
+  "file": "js/ext/advisors/views/explorer.js",
+  "old": "mk(\"s\", \"Size\", true);\n    mk(\"c\", \"Colour\", true);",
+  "new": "mk(\"s\", \"크기\", true);\n    mk(\"c\", \"색\", true);"
+ },
+ {
+  "file": "js/ext/advisors/views/explorer.js",
+  "old": "<input type=\"checkbox\" data-log=\"x\"> log X</label><label class=\"adv-check\"><input type=\"checkbox\" data-log=\"y\"> log Y</label>",
+  "new": "<input type=\"checkbox\" data-log=\"x\"> X 로그</label><label class=\"adv-check\"><input type=\"checkbox\" data-log=\"y\"> Y 로그</label>"
+ },
+ {
+  "file": "js/ext/advisors/views/explorer.js",
+  "old": "[{ label: \"others\", color: \"#8b8070\" }]",
+  "new": "[{ label: \"기타\", color: \"#8b8070\" }]"
+ },
+ {
+  "file": "js/ext/advisors/views/explorer.js",
+  "old": "b.textContent = on ? `Showing the ${lens.name} lens` : `Show ${f.label} on the map as a lens`;",
+  "new": "b.textContent = on ? `${lens.name} 렌즈 표시 중` : `${f.label}을(를) 지도에 렌즈로 표시`;"
+ },
+ {
+  "file": "js/ext/advisors/views/explorer.js",
+  "old": "<span class=\"adv-note\">No map lens for these columns: hover and brush to see places on the map.</span>",
+  "new": "<span class=\"adv-note\">이 열들에 맞는 지도 렌즈가 없습니다: 마우스를 올리거나 드래그해서 지도에서 위치를 보세요.</span>"
+ },
+ {
+  "file": "js/ext/advisors/views/explorer.js",
+  "old": "\"Columns marked ≈ are population-weighted means of county values: a fair guide, not the true median of the area.\",",
+  "new": "\"≈ 표시가 붙은 열은 시군구 값의 인구 가중 평균입니다: 참고로는 괜찮지만 지역의 실제 중앙값은 아닙니다.\","
+ },
+ {
+  "file": "js/ext/advisors/views/explorer.js",
+  "old": "`Metro and state data are ${esc(data.vintage)}; county data are ${esc(data.countyVintage)}. GDP is BEA, counted where the work is done; jobs are counted where people live.`,",
+  "new": "`도시권·시도 데이터는 ${esc(data.vintage)}, 시군구 데이터는 ${esc(data.countyVintage)} 기준입니다. GDP는 일이 이뤄지는 곳 기준이고, 일자리는 사람이 사는 곳 기준입니다.`,"
+ },
+ {
+  "file": "js/ext/advisors/views/explorer.js",
+  "old": "\"Alaska and Hawaii are not on the map, so they are not in the tables.\",",
+  "new": "\"지도에 없는 지역은 표에도 없습니다.\","
+ },
+ {
+  "file": "js/ext/advisors/views/explorer.js",
+  "old": "`${int(data.countiesOffMap)} small counties are smaller than one hex: they are in the table and chart but cannot be outlined on the map.`",
+  "new": "`작은 시군구 ${int(data.countiesOffMap)}곳은 헥스 하나보다 작습니다: 표와 차트에는 있지만 지도에 윤곽을 그릴 수 없습니다.`"
+ },
+ {
+  "file": "js/ext/advisors/views/explorer.js",
+  "old": "`<span class=\"adv-fchip\">${int(st.sel.size)} selected on the chart<button type=\"button\" data-clear-sel aria-label=\"Clear the selection\">✕</button></span>${frameBtn()}",
+  "new": "`<span class=\"adv-fchip\">차트에서 ${int(st.sel.size)}개 선택<button type=\"button\" data-clear-sel aria-label=\"선택 지우기\">✕</button></span>${frameBtn()}"
+ },
+ {
+  "file": "js/ext/advisors/views/explorer.js",
+  "old": "${st.onlySel ? \" checked\" : \"\"}> Only show the selection</label>` : `<span class=\"adv-note\">Tip: drag across the chart below to select a group.</span>`;",
+  "new": "${st.onlySel ? \" checked\" : \"\"}> 선택한 것만 표시</label>` : `<span class=\"adv-note\">도움말: 아래 차트를 드래그하면 묶음을 선택합니다.</span>`;"
+ },
+ {
+  "file": "js/ext/advisors/views/explorer.js",
+  "old": "summary.innerHTML = `<b>${int(rows.length)}</b> of ${int(L().rows.length)} ${esc(L().label.toLowerCase())} · ${count3(pop)} people${st.sel ? ` · <b>${int(st.sel.size)}</b> selected` : \"\"}`;",
+  "new": "summary.innerHTML = `${esc(L().label)} ${int(L().rows.length)}곳 중 <b>${int(rows.length)}</b>곳 · ${count3(pop)}명${st.sel ? ` · <b>${int(st.sel.size)}</b>곳 선택` : \"\"}`;"
+ },
+ {
+  "file": "js/ext/advisors/views/knowledge.js",
+  "old": "{ label: \"Science workers\", value: count3(usSci), sub: `${pct(usShare)} of the employed`, color: sci?.color },",
+  "new": "{ label: \"과학 종사자\", value: count3(usSci), sub: `취업자의 ${pct(usShare)}`, color: sci?.color },"
+ },
+ {
+  "file": "js/ext/advisors/views/knowledge.js",
+  "old": "{ label: \"Degree holders\", value: pct(wavg(\"bachelors\")), sub: \"adults 25+, BA or higher\" },",
+  "new": "{ label: \"학위 소지자\", value: pct(wavg(\"bachelors\")), sub: \"25세 이상 성인, 학사 이상\" },"
+ },
+ {
+  "file": "js/ext/advisors/views/knowledge.js",
+  "old": "{ label: \"Broadband\", value: pct(wavg(\"broadband\")), sub: \"of homes subscribe\" },",
+  "new": "{ label: \"초고속 인터넷\", value: pct(wavg(\"broadband\")), sub: \"가입 가구 비율\" },"
+ },
+ {
+  "file": "js/ext/advisors/views/knowledge.js",
+  "old": "{ value: \"bachelors\", label: \"Degrees\", lens: () => \"bachelors\" }",
+  "new": "{ value: \"bachelors\", label: \"학위\", lens: () => \"bachelors\" }"
+ },
+ {
+  "file": "js/ext/advisors/views/knowledge.js",
+  "old": "{ value: \"science\", label: \"Science jobs\", lens: () => scienceLens(data) },",
+  "new": "{ value: \"science\", label: \"과학 일자리\", lens: () => scienceLens(data) },"
+ },
+ {
+  "file": "js/ext/advisors/views/knowledge.js",
+  "old": "{ value: \"broadband\", label: \"Broadband\", lens: () => \"broadband\" }",
+  "new": "{ value: \"broadband\", label: \"초고속 인터넷\", lens: () => \"broadband\" }"
+ },
+ {
+  "file": "js/ext/advisors/views/knowledge.js",
+  "old": "{ value: \"terrain\", label: \"Terrain\", lens: () => null },",
+  "new": "{ value: \"terrain\", label: \"지형\", lens: () => null },"
+ },
+ {
+  "file": "js/ext/advisors/views/knowledge.js",
+  "old": "section(el, { title: \"The Science yield\", note: `${esc(sci?.description || \"Workers in professional, scientific & technical services and information.\")} Metros of ${count3(METRO_MIN)}+ people for the share ranking.` })",
+  "new": "section(el, { title: \"과학 산출\", note: `${esc(sci?.description || \"전문·과학·기술 서비스업과 정보통신업 종사자.\")} 비율 순위에는 인구 ${count3(METRO_MIN)}명 이상 도시권만 넣습니다.` })"
+ },
+ {
+  "file": "js/ext/advisors/views/knowledge.js",
+  "old": "segmented(sBody, { label: \"Rank by\", value: mode, options: [{ value: \"share\", label: \"Share of jobs\" }, { value: \"abs\", label: \"Most workers\" }]",
+  "new": "segmented(sBody, { label: \"순위 기준\", value: mode, options: [{ value: \"share\", label: \"일자리 비율\" }, { value: \"abs\", label: \"종사자 수\" }]"
+ },
+ {
+  "file": "js/ext/advisors/views/knowledge.js",
+  "old": "sMap.textContent = \"Colour the map by science jobs\";",
+  "new": "sMap.textContent = \"지도를 과학 일자리로 칠하기\";"
+ },
+ {
+  "file": "js/ext/advisors/views/knowledge.js",
+  "old": "rank: true, ariaLabel: \"Science leaders\",",
+  "new": "rank: true, ariaLabel: \"과학 선도 도시권\","
+ },
+ {
+  "file": "js/ext/advisors/views/knowledge.js",
+  "old": "`×${(share(x.r) / usShare).toFixed(2)} U.S.`",
+  "new": "`전국의 ×${(share(x.r) / usShare).toFixed(2)}`"
+ },
+ {
+  "file": "js/ext/advisors/views/knowledge.js",
+  "old": "counties.json is not built, so the county charts are missing.",
+  "new": "counties.json이 만들어지지 않아 시군구 차트가 없습니다."
+ },
+ {
+  "file": "js/ext/advisors/views/knowledge.js",
+  "old": "section(el, { title: \"Degrees and income\", note: \"Share of adults with a bachelor's degree or more against median household income; colour = broadband. Drag to select; hover the map to find a place.\" })",
+  "new": "section(el, { title: \"학위와 소득\", note: \"학사 이상 학위를 가진 성인 비율과 가구 소득 중앙값을 비교합니다. 색은 초고속 인터넷입니다. 드래그해서 고르고, 지도에 마우스를 올리면 해당 지역을 찾습니다.\" })"
+ },
+ {
+  "file": "js/ext/advisors/views/knowledge.js",
+  "old": "segmented(dCtl, { label: \"Places\", value: level, options: [{ value: \"counties\", label: \"Counties\" }, { value: \"metros\", label: \"Metros\" }]",
+  "new": "segmented(dCtl, { label: \"지역\", value: level, options: [{ value: \"counties\", label: \"시군구\" }, { value: \"metros\", label: \"도시권\" }]"
+ },
+ {
+  "file": "js/ext/advisors/views/knowledge.js",
+  "old": "x: { label: \"Adults with a degree\", fmt: (v) => fmtShort(\"pct\", v) },",
+  "new": "x: { label: \"학위 소지 성인\", fmt: (v) => fmtShort(\"pct\", v) },"
+ },
+ {
+  "file": "js/ext/advisors/views/knowledge.js",
+  "old": "y: { label: \"Median household income\", fmt: money, log: true },",
+  "new": "y: { label: \"가구 소득 중앙값\", fmt: money, log: true },"
+ },
+ {
+  "file": "js/ext/advisors/views/knowledge.js",
+  "old": "size: { label: \"Population\", fmt: count3, max: 14, min: 1.4 },",
+  "new": "size: { label: \"인구\", fmt: count3, max: 14, min: 1.4 },"
+ },
+ {
+  "file": "js/ext/advisors/views/knowledge.js",
+  "old": "colorLabel: \"Broadband\", colorFmt:",
+  "new": "colorLabel: \"초고속 인터넷\", colorFmt:"
+ },
+ {
+  "file": "js/ext/advisors/views/knowledge.js",
+  "old": "`<b>${int(sel.length)}</b> ${level} · ${count3(sel.reduce((a, r) => a + (r.v.population || 0), 0))} people ${frameBtn()}<button type=\"button\" class=\"adv-mini\" data-clear>Clear</button>`",
+  "new": "`${level === \"counties\" ? \"시군구\" : \"도시권\"} <b>${int(sel.length)}</b>곳 · ${count3(sel.reduce((a, r) => a + (r.v.population || 0), 0))}명 ${frameBtn()}<button type=\"button\" class=\"adv-mini\" data-clear>지우기</button>`"
+ },
+ {
+  "file": "js/ext/advisors/views/knowledge.js",
+  "old": "label: \"Households with broadband\" })",
+  "new": "label: \"초고속 인터넷 가입 가구\" })"
+ },
+ {
+  "file": "js/ext/advisors/views/knowledge.js",
+  "old": "section(el, { title: \"Who is offline\", note: \"Counties by the share of households with any broadband subscription (cable, fibre, DSL, satellite or a cellular data plan). Hover a bar to outline those counties.\" })",
+  "new": "section(el, { title: \"누가 인터넷에서 소외되나\", note: \"어떤 형태로든 초고속 인터넷(케이블, 광통신, DSL, 위성, 휴대전화 데이터 요금제)에 가입한 가구 비율로 본 시군구입니다. 막대에 마우스를 올리면 해당 시군구가 윤곽으로 표시됩니다.\" })"
+ },
+ {
+  "file": "js/ext/advisors/views/knowledge.js",
+  "old": "unitLabel: \"counties\", label: \"Histogram of county broadband shares\",",
+  "new": "unitLabel: \"시군구\", label: \"시군구 초고속 인터넷 가입률 히스토그램\","
+ },
+ {
+  "file": "js/ext/advisors/views/knowledge.js",
+  "old": "caption: \"County broadband\", rank: true, maxHeight: 240, search: \"Search counties\",",
+  "new": "caption: \"시군구 초고속 인터넷\", rank: true, maxHeight: 240, search: \"시군구 검색\","
+ },
+ {
+  "file": "js/ext/advisors/views/knowledge.js",
+  "old": "{ key: \"name\", label: \"County\", align: \"l\",",
+  "new": "{ key: \"name\", label: \"시군구\", align: \"l\","
+ },
+ {
+  "file": "js/ext/advisors/views/knowledge.js",
+  "old": "{ key: \"population\", label: \"People\",",
+  "new": "{ key: \"population\", label: \"인구\","
+ },
+ {
+  "file": "js/ext/advisors/views/knowledge.js",
+  "old": "{ key: \"broadband\", label: \"Broadband\",",
+  "new": "{ key: \"broadband\", label: \"초고속 인터넷\","
+ },
+ {
+  "file": "js/ext/advisors/views/knowledge.js",
+  "old": "{ key: \"bachelors\", label: \"Degrees\",",
+  "new": "{ key: \"bachelors\", label: \"학위\","
+ },
+ {
+  "file": "js/ext/advisors/views/knowledge.js",
+  "old": "\"Science workers are counted where they live (ACS), not where they work, and cover whole industries (a law firm's receptionist counts; a hospital's researcher does not).\",",
+  "new": "\"과학 종사자는 일하는 곳이 아니라 사는 곳 기준(ACS)이며, 산업 전체를 포함합니다 (법률 사무소 접수원은 들어가고, 병원 연구원은 빠집니다).\","
+ },
+ {
+  "file": "js/ext/advisors/views/knowledge.js",
+  "old": "`Degrees and broadband are ${esc(data.countyVintage)} county figures; metro values here are population-weighted roll-ups of their counties.`,",
+  "new": "`학위와 초고속 인터넷은 ${esc(data.countyVintage)} 시군구 수치이며, 도시권 값은 소속 시군구의 인구 가중 합산입니다.`,"
+ },
+ {
+  "file": "js/ext/advisors/views/knowledge.js",
+  "old": "\"The Science jobs map colours metro and micro areas only (grey hexes are outside them), because the yields come from 1-year ACS data that skip small places.\",",
+  "new": "\"과학 일자리 지도는 도시권·소도시권만 칠합니다 (회색 헥스는 그 바깥). 산출이 작은 지역을 빼는 1년 자료에서 나오기 때문입니다.\","
+ },
+ {
+  "file": "js/ext/advisors/views/knowledge.js",
+  "old": "\"Broadband means any paid subscription, including a phone data plan: it measures access at home, not speed.\",",
+  "new": "\"초고속 인터넷은 휴대전화 데이터 요금제를 포함한 모든 유료 가입을 뜻합니다: 속도가 아니라 가정의 접근성을 잽니다.\","
+ },
+ {
+  "file": "js/ext/advisors/views/knowledge.js",
+  "old": "`${int(data.countiesOffMap)} of the smallest counties are smaller than one hex, so selecting them outlines nothing on the map.`",
+  "new": "`가장 작은 시군구 ${int(data.countiesOffMap)}곳은 헥스 하나보다 작아, 골라도 지도에 윤곽이 그려지지 않습니다.`"
+ },
+ {
+  "file": "js/ext/advisors/views/land.js",
+  "old": "world.json has no land-cover shares.",
+  "new": "world.json에 토지 피복 비율이 없습니다."
+ },
+ {
+  "file": "js/ext/advisors/views/land.js",
+  "old": "{ label: \"Forest\", value: pct(share.forest, 0), sub: \"of the land\", color: LAND_COLOR.forest },",
+  "new": "{ label: \"숲\", value: pct(share.forest, 0), sub: \"국토 대비\", color: LAND_COLOR.forest },"
+ },
+ {
+  "file": "js/ext/advisors/views/land.js",
+  "old": "{ label: \"Farmland\", value: pct(share.crop + share.pasture, 0), sub: \"crops + pasture\", color: LAND_COLOR.crop },",
+  "new": "{ label: \"농경지\", value: pct(share.crop + share.pasture, 0), sub: \"경작지 + 목초지\", color: LAND_COLOR.crop },"
+ },
+ {
+  "file": "js/ext/advisors/views/land.js",
+  "old": "{ label: \"Built-up\", value: pct(share.developed, 1), sub: \"developed land\", color: LAND_COLOR.developed },",
+  "new": "{ label: \"시가지\", value: pct(share.developed, 1), sub: \"개발된 땅\", color: LAND_COLOR.developed },"
+ },
+ {
+  "file": "js/ext/advisors/views/land.js",
+  "old": "section(el, { title: \"What covers the country\", kicker: \"Lower 48\", note: \"Share of the land in each cover type (NLCD 2021, averaged over every hex). Hover a type to light up the hexes where it is the largest cover; click to keep them lit.\" })",
+  "new": "section(el, { title: \"국토를 덮고 있는 것\", kicker: \"전국\", note: \"피복 유형별 토지 비율입니다 (모든 헥스 평균). 유형에 마우스를 올리면 그 유형이 가장 넓은 헥스가 밝게 표시되고, 클릭하면 계속 켜 둡니다.\" })"
+ },
+ {
+  "file": "js/ext/advisors/views/land.js",
+  "old": "label: \"Other (barren rock, sand, ice)\",",
+  "new": "label: \"기타 (나지, 모래, 얼음)\","
+ },
+ {
+  "file": "js/ext/advisors/views/land.js",
+  "old": "[[\"forest\", \"Forest lens\"], [\"farmland\", \"Farmland lens\"], [\"developed\", \"Built-up lens\"]]",
+  "new": "[[\"forest\", \"숲 렌즈\"], [\"farmland\", \"농경지 렌즈\"], [\"developed\", \"시가지 렌즈\"]]"
+ },
+ {
+  "file": "js/ext/advisors/views/land.js",
+  "old": "pinInfo.innerHTML = `<b>${esc(LAND_LABEL[k])}</b> is the largest cover on <b>${int(n)}</b> hexes (${pct(n / cells, 0)} of the land hexes) and covers ${pct(share[k])} of all land.",
+  "new": "pinInfo.innerHTML = `<b>${esc(LAND_LABEL[k])}</b>은(는) 헥스 <b>${int(n)}</b>개(육지 헥스의 ${pct(n / cells, 0)})에서 가장 넓은 피복이며, 전체 토지의 ${pct(share[k])}를 덮습니다."
+ },
+ {
+  "file": "js/ext/advisors/views/land.js",
+  "old": "data-lens=\"${lens.id}\">Show the ${esc(lens.name)} lens</button>` : \"\"}${frameBtn()}<button type=\"button\" class=\"adv-mini\" data-clear>Clear</button>`;",
+  "new": "data-lens=\"${lens.id}\">${esc(lens.name)} 렌즈 보기</button>` : \"\"}${frameBtn()}<button type=\"button\" class=\"adv-mini\" data-clear>지우기</button>`;"
+ },
+ {
+  "file": "js/ext/advisors/views/land.js",
+  "old": "section(el, { title: \"The states' make-up\", note: \"Each state's land by cover type. Sort by any cover; hover a state to outline it, click to open it.\" })",
+  "new": "section(el, { title: \"시도별 구성\", note: \"각 시도의 피복 유형별 토지입니다. 원하는 피복으로 정렬하고, 시도에 마우스를 올리면 윤곽이 표시되며, 클릭하면 엽니다.\" })"
+ },
+ {
+  "file": "js/ext/advisors/views/land.js",
+  "old": "{ key: \"name\", label: \"State\", align: \"l\", width: \"minmax(0,1.1fr)\",",
+  "new": "{ key: \"name\", label: \"시도\", align: \"l\", width: \"minmax(0,1.1fr)\","
+ },
+ {
+  "file": "js/ext/advisors/views/land.js",
+  "old": "{ key: \"comp\", label: \"Land\", align: \"l\", width: \"minmax(0,1.6fr)\", value: (r) => r.v[`land_${k}`], html: comp, title: `Sort by ${LAND_LABEL[k].toLowerCase()}` },",
+  "new": "{ key: \"comp\", label: \"토지\", align: \"l\", width: \"minmax(0,1.6fr)\", value: (r) => r.v[`land_${k}`], html: comp, title: `${LAND_LABEL[k]} 기준 정렬` },"
+ },
+ {
+  "file": "js/ext/advisors/views/land.js",
+  "old": "{ key: \"dom\", label: \"Largest\",",
+  "new": "{ key: \"dom\", label: \"최대 피복\","
+ },
+ {
+  "file": "js/ext/advisors/views/land.js",
+  "old": "label: \"Sort by\", value: sortKey,",
+  "new": "label: \"정렬 기준\", value: sortKey,"
+ },
+ {
+  "file": "js/ext/advisors/views/land.js",
+  "old": "segmented(sortSeg, { label: \"Show as\", value: shape, options: [{ value: \"table\", label: \"Table\" }, { value: \"grid\", label: \"Grid\" }]",
+  "new": "segmented(sortSeg, { label: \"보기\", value: shape, options: [{ value: \"table\", label: \"표\" }, { value: \"grid\", label: \"격자\" }]"
+ },
+ {
+  "file": "js/ext/advisors/views/land.js",
+  "old": "caption: \"Land cover by state\",",
+  "new": "caption: \"시도별 토지 피복\","
+ },
+ {
+  "file": "js/ext/advisors/views/land.js",
+  "old": "section(el, { title: \"Who works the land\", note: `${esc(food?.description || \"Workers in agriculture, forestry, fishing & hunting.\")} Ranked by share of the employed.` })",
+  "new": "section(el, { title: \"누가 땅을 일구나\", note: `${esc(food?.description || \"농업·임업·어업·수렵업 종사자.\")} 취업자 중 비율로 순위를 매깁니다.` })"
+ },
+ {
+  "file": "js/ext/advisors/views/land.js",
+  "old": "segmented(fBody, { label: \"Areas\", value: fLevel, options: [{ value: \"states\", label: \"States\" }, { value: \"metros\", label: \"Metros\" }]",
+  "new": "segmented(fBody, { label: \"지역\", value: fLevel, options: [{ value: \"states\", label: \"시도\" }, { value: \"metros\", label: \"도시권\" }]"
+ },
+ {
+  "file": "js/ext/advisors/views/land.js",
+  "old": "rank: true, ariaLabel: \"Farm, forestry and fishing workers\",",
+  "new": "rank: true, ariaLabel: \"농림어업 종사자\","
+ },
+ {
+  "file": "js/ext/advisors/views/land.js",
+  "old": "sub: `${count3(x.r.v.y_food)} workers`,",
+  "new": "sub: `${count3(x.r.v.y_food)}명`,"
+ },
+ {
+  "file": "js/ext/advisors/views/land.js",
+  "old": "`<p class=\"adv-note\">Metros of 100K+ people.</p>`",
+  "new": "`<p class=\"adv-note\">인구 10만 명 이상 도시권.</p>`"
+ },
+ {
+  "file": "js/ext/advisors/views/land.js",
+  "old": "\"Land cover is NLCD 2021 resampled to about 2 km, so small features (a river valley's farms, a small town) blur into their surroundings.\",",
+  "new": "\"토지 피복은 약 2 km 단위로 다시 표본을 뽑은 자료라, 작은 지형(강 골짜기의 농지, 작은 마을)은 주변과 뒤섞입니다.\","
+ },
+ {
+  "file": "js/ext/advisors/views/land.js",
+  "old": "\"Grassland includes lawns and parks (NLCD developed open space); built-up counts only low to high-intensity development.\",",
+  "new": "\"초지에는 잔디밭과 공원(개발된 공지)이 들어가며, 시가지는 저밀도~고밀도 개발지만 셉니다.\","
+ },
+ {
+  "file": "js/ext/advisors/views/land.js",
+  "old": "\"Farm workers are counted where they live (ACS) and include forestry and fishing.\",",
+  "new": "\"농업 종사자는 사는 곳 기준(ACS)이며 임업과 어업을 포함합니다.\","
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "army: \"Army\", navy: \"Navy\", air_force: \"Air Force\", marines: \"Marines\", army_reserve: \"Army Res.\", navy_reserve: \"Navy Res.\",",
+  "new": "army: \"육군\", navy: \"해군\", air_force: \"공군\", marines: \"해병대\", army_reserve: \"육군 예비\", navy_reserve: \"해군 예비\","
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "air_force_reserve: \"AF Res.\", marine_reserve: \"Marine Res.\", army_guard: \"Army Guard\", air_guard: \"Air Guard\", other: \"Other DoD\",",
+  "new": "air_force_reserve: \"공군 예비\", marine_reserve: \"해병 예비\", army_guard: \"육군 방위군\", air_guard: \"공군 방위군\", other: \"기타 국방\","
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "{ id: \"active\", label: \"Active duty\",",
+  "new": "{ id: \"active\", label: \"현역\","
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "{ id: \"reserve\", label: \"Reserve\",",
+  "new": "{ id: \"reserve\", label: \"예비군\","
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "{ id: \"guard\", label: \"National Guard\",",
+  "new": "{ id: \"guard\", label: \"방위군\","
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "{ id: \"other\", label: \"Other\", ids: [\"other\"] },",
+  "new": "{ id: \"other\", label: \"기타\", ids: [\"other\"] },"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "const TIER_LABEL = { major: \"Major\", base: \"Base\", site: \"Site\" };",
+  "new": "const TIER_LABEL = { major: \"주요\", base: \"기지\", site: \"시설\" };"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "military.json is not built, so the General has nothing to report.",
+  "new": "military.json이 만들어지지 않아 장군이 보고할 내용이 없습니다."
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "{ label: \"Active duty\", value: count3(P.active?.total), sub: `+ ${count3(P.guard_reserve?.total)} Guard & Reserve`, color: \"#a9c3d6\" },",
+  "new": "{ label: \"현역\", value: count3(P.active?.total), sub: `+ 방위군·예비군 ${count3(P.guard_reserve?.total)}`, color: \"#a9c3d6\" },"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "{ label: \"Defense spending\", value: money(S.total), sub: `${pct(S.pct_gdp)} of GDP · ${esc(vint.spending || \"\")}` },",
+  "new": "{ label: \"국방 지출\", value: money(S.total), sub: `GDP의 ${pct(S.pct_gdp)} · ${esc(vint.spending || \"\")}` },"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "{ label: \"Veterans\", value: count3(nat.veterans), sub: \"civilians 18+ (ACS)\" },",
+  "new": "{ label: \"제대군인\", value: count3(nat.veterans), sub: \"18세 이상 민간인 (ACS)\" },"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "No headcount is published for individual bases, so the map sizes them by the land inside their boundary. Troop numbers below are by state.",
+  "new": "기지별 인원은 공표되지 않아, 지도는 경계 안 면적으로 기지 크기를 정합니다. 아래 병력 수는 시도별입니다."
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "name: \"Armed forces residents\", emoji: \"🎖️\", ramp: STEEL_RAMP,",
+  "new": "name: \"군인 주민\", emoji: \"🎖️\", ramp: STEEL_RAMP,"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "description: \"Active-duty service members among residents aged 16+, by county, counted where they live (ACS 5-year B23025). Each hex takes the county at its centre.\",",
+  "new": "description: \"16세 이상 주민 중 현역 군인, 시군구별, 사는 곳 기준 (ACS 5년 B23025). 각 헥스는 중심이 속한 시군구의 값을 씁니다.\","
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "name: \"Defense $ per resident\", emoji: \"💵\", format: \"usd\", unit: \"$ per resident\",",
+  "new": "name: \"주민 1인당 국방비\", emoji: \"💵\", format: \"usd\", unit: \"주민 1인당 $\","
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "description: `Defense contracts, grants and payroll per resident, by state (${vint.spending || \"OLDCC\"}). Contracts follow the place of performance.`,",
+  "new": "description: `주민 1인당 국방 계약·보조금·급여, 시도별 (${vint.spending || \"OLDCC\"}). 계약은 이행 장소 기준입니다.`,"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "{ value: \"terrain\", label: \"Terrain\", lens: () => null },",
+  "new": "{ value: \"terrain\", label: \"지형\", lens: () => null },"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "{ value: \"veterans\", label: \"Veterans\", lens: () => \"veterans\" }",
+  "new": "{ value: \"veterans\", label: \"제대군인\", lens: () => \"veterans\" }"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "{ value: \"af\", label: \"Troops at home\", lens: afLens }",
+  "new": "{ value: \"af\", label: \"거주 군인\", lens: afLens }"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "{ value: \"dollars\", label: \"$ per resident\", lens: perResLens },",
+  "new": "{ value: \"dollars\", label: \"1인당 $\", lens: perResLens },"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "title: \"Installations\", kicker: esc(vint.installations || \"DoD MIRTA\"),",
+  "new": "title: \"군 시설\", kicker: esc(vint.installations || \"DoD MIRTA\"),"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "note: `Every active DoD site in the lower 48: circle area follows the land inside its boundary (capped at ${int(AREA_CAP)} km²; sites without a boundary are dots). ${esc(mil.rules?.tier || \"\")}`,",
+  "new": "note: `운영 중인 모든 국방 시설: 원 넓이는 경계 안 면적을 따릅니다 (최대 ${int(AREA_CAP)} km², 경계가 없는 시설은 점). ${esc(mil.rules?.tier || \"\")}`,"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "label: \"Components\",",
+  "new": "label: \"구성군\","
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "`<button type=\"button\" class=\"adv-mini\" data-g=\"all\">All</button>`;",
+  "new": "`<button type=\"button\" class=\"adv-mini\" data-g=\"all\">전체</button>`;"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "label: \"Size\", value: st.tier,",
+  "new": "label: \"규모\", value: st.tier,"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "options: [{ value: \"major\", label: \"Major\" }, { value: \"big\", label: \"Major & bases\" }, { value: \"all\", label: \"Every site\" }],",
+  "new": "options: [{ value: \"major\", label: \"주요\" }, { value: \"big\", label: \"주요·기지\" }, { value: \"all\", label: \"모든 시설\" }],"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "\"Circle area = land inside the boundary\");",
+  "new": "\"원 넓이 = 경계 안 면적\");"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "caption: \"DoD installations\", search: \"Search installations, states\",",
+  "new": "caption: \"국방 시설\", search: \"시설·시도 검색\","
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "{ key: \"name\", label: \"Installation\",",
+  "new": "{ key: \"name\", label: \"시설\","
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "${r.joint ? ` <span class=\"sub\">joint</span>` : \"\"}",
+  "new": "${r.joint ? ` <span class=\"sub\">합동</span>` : \"\"}"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "{ key: \"component\", label: \"Service\",",
+  "new": "{ key: \"component\", label: \"군\","
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "{ key: \"tier\", label: \"Tier\", align: \"l\", width: \"46px\",",
+  "new": "{ key: \"tier\", label: \"등급\", align: \"l\", width: \"46px\","
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "{ key: \"state\", label: \"State\", align: \"l\", width: \"40px\", value: (r) => r.state, text: (r) => r.state || \"–\" },\n      { key: \"area\", label: \"Area\", width: \"minmax(0,.8fr)\",",
+  "new": "{ key: \"state\", label: \"시도\", align: \"l\", width: \"40px\", value: (r) => r.state, text: (r) => r.state || \"–\" },\n      { key: \"area\", label: \"면적\", width: \"minmax(0,.8fr)\","
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "title: \"Land inside the boundary (null: no boundary published)\" },",
+  "new": "title: \"경계 안 면적 (빈칸: 공표된 경계 없음)\" },"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "title: \"Troops and dollars by state\",",
+  "new": "title: \"시도별 병력과 국방비\","
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "note: `Personnel by duty state (${esc(vint.personnel || \"DMDC\")}); spending by place of performance (${esc(vint.spending || \"OLDCC\")}). Click a state to see its detail and filter the bases to it.`,",
+  "new": "note: `인원은 근무 시도 기준(${esc(vint.personnel || \"DMDC\")}), 지출은 이행 장소 기준(${esc(vint.spending || \"OLDCC\")})입니다. 시도를 클릭하면 상세 내용을 보고 기지를 그 시도로 거릅니다.`,"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "label: \"Measure\", value: metric,",
+  "new": "label: \"지표\", value: metric,"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "options: [{ value: \"troops\", label: \"Troops\" }, { value: \"dollars\", label: \"Dollars\" }, { value: \"perres\", label: \"Per resident\" }, { value: \"gdp\", label: \"% of GDP\" }],",
+  "new": "options: [{ value: \"troops\", label: \"병력\" }, { value: \"dollars\", label: \"금액\" }, { value: \"perres\", label: \"1인당\" }, { value: \"gdp\", label: \"GDP 대비 %\" }],"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "keys: [{ key: \"active\", label: \"Active duty\", color: \"#6f91ad\" }, { key: \"guard\", label: \"Guard & Reserve\", color: \"#d6b04a\" }, { key: \"civ\", label: \"DoD civilians\", color: \"#9a9aa8\" }],",
+  "new": "keys: [{ key: \"active\", label: \"현역\", color: \"#6f91ad\" }, { key: \"guard\", label: \"방위군·예비군\", color: \"#d6b04a\" }, { key: \"civ\", label: \"국방부 민간인\", color: \"#9a9aa8\" }],"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "keys: [{ key: \"contracts\", label: \"Contracts\", color: \"#d9a457\" }, { key: \"payroll\", label: \"Payroll\", color: \"#6f91ad\" }, { key: \"grants\", label: \"Grants\", color: \"#8fcbb8\" }],",
+  "new": "keys: [{ key: \"contracts\", label: \"계약\", color: \"#d9a457\" }, { key: \"payroll\", label: \"급여\", color: \"#6f91ad\" }, { key: \"grants\", label: \"보조금\", color: \"#8fcbb8\" }],"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "perres: { keys: [{ key: \"v\", label: \"$ per resident\", color: \"#d9a457\" }]",
+  "new": "perres: { keys: [{ key: \"v\", label: \"주민 1인당 $\", color: \"#d9a457\" }]"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "gdp: { keys: [{ key: \"v\", label: \"Share of state GDP\", color: \"#c46a4f\" }]",
+  "new": "gdp: { keys: [{ key: \"v\", label: \"시도 GDP 대비 비율\", color: \"#c46a4f\" }]"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "sub: stateIdx(abbr) == null ? \"off map\" : \"\",",
+  "new": "sub: stateIdx(abbr) == null ? \"지도 밖\" : \"\","
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "allBtn.textContent = showAll ? \"Top 15\" : `All ${rows.length}`;",
+  "new": "allBtn.textContent = showAll ? \"상위 15\" : `전체 ${rows.length}`;"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "ariaLabel: \"Defense by state\",",
+  "new": "ariaLabel: \"시도별 국방\","
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "`<p class=\"adv-empty\">No defense figures for ${esc(stateName(abbr))}.</p>`",
+  "new": "`<p class=\"adv-empty\">${esc(stateName(abbr))}의 국방 수치가 없습니다.</p>`"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "[[\"Army\", p.active?.army], [\"Navy\", p.active?.navy], [\"Marine Corps\", p.active?.marines], [\"Air Force\", p.active?.air_force], [\"Space Force\", p.active?.space_force], [\"Coast Guard\", p.active?.coast_guard]]",
+  "new": "[[\"육군\", p.active?.army], [\"해군\", p.active?.navy], [\"해병대\", p.active?.marines], [\"공군\", p.active?.air_force], [\"우주군\", p.active?.space_force], [\"해안경비대\", p.active?.coast_guard]]"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "{ label: \"Active duty\", value: p ? int(p.active?.total) : \"–\", sub: p ? `${int(p.guard_reserve?.total)} Guard & Reserve` : \"no DMDC figure\" },",
+  "new": "{ label: \"현역\", value: p ? int(p.active?.total) : \"–\", sub: p ? `방위군·예비군 ${int(p.guard_reserve?.total)}` : \"DMDC 수치 없음\" },"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "{ label: \"Defense $\", value: sp ? money(sp.total) : \"–\", sub: sp ? `${pct(sp.pct_gdp)} of GDP · ${dollars(sp.per_resident)}/resident` : \"no OLDCC figure\" },",
+  "new": "{ label: \"국방비\", value: sp ? money(sp.total) : \"–\", sub: sp ? `GDP의 ${pct(sp.pct_gdp)} · 1인당 ${dollars(sp.per_resident)}` : \"OLDCC 수치 없음\" },"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "{ label: \"Installations\", value: int(nInst), sub: \"MIRTA sites filed here\" },",
+  "new": "{ label: \"군 시설\", value: int(nInst), sub: \"이 시도로 분류된 MIRTA 시설\" },"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "<b>Active duty by service:</b>",
+  "new": "<b>군별 현역:</b>"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": ". DoD civilians: ${int(p.civilian?.total)}.</p>",
+  "new": ". 국방부 민간인: ${int(p.civilian?.total)}.</p>"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "<b>Where the money goes:</b> contracts ${money(sp.contracts)}, payroll ${money(sp.payroll)}, grants ${money(sp.grants)}.",
+  "new": "<b>돈이 쓰이는 곳:</b> 계약 ${money(sp.contracts)}, 급여 ${money(sp.payroll)}, 보조금 ${money(sp.grants)}."
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "<b>Top contractors:</b>",
+  "new": "<b>주요 계약업체:</b>"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "<h4 class=\"adv-h4\">Contract dollars by county</h4>",
+  "new": "<h4 class=\"adv-h4\">시군구별 계약 금액</h4>"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "\" disabled title=\\\"Not a county on the map (old Connecticut counties, Alaska, Hawaii)\\\"\"",
+  "new": "\" disabled title=\\\"지도에 있는 시군구가 아님\\\"\""
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "title: \"Garrison cities\",\n    note:",
+  "new": "title: \"주둔 도시\",\n    note:"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "caption: \"Garrison cities\", rank: true, maxHeight: 250, search: \"Search metros\",",
+  "new": "caption: \"주둔 도시\", rank: true, maxHeight: 250, search: \"도시권 검색\","
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "{ key: \"name\", label: \"Metro\", align: \"l\", width: \"minmax(0,1.8fr)\",",
+  "new": "{ key: \"name\", label: \"도시권\", align: \"l\", width: \"minmax(0,1.8fr)\","
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "{ key: \"tier\", label: \"Tier\", align: \"l\", width: \"minmax(0,.8fr)\", value: (g) => (g.tier === \"fortress\" ? 0 : 1), text: (g) => `${g.tier === \"fortress\" ? \"Fortress\" : \"Garrison\"}${g.naval ? \" ⚓\" : \"\"}` },",
+  "new": "{ key: \"tier\", label: \"등급\", align: \"l\", width: \"minmax(0,.8fr)\", value: (g) => (g.tier === \"fortress\" ? 0 : 1), text: (g) => `${g.tier === \"fortress\" ? \"요새\" : \"주둔지\"}${g.naval ? \" ⚓\" : \"\"}` },"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "{ key: \"af\", label: \"In uniform\", value: (g) => g.armed_forces, text: (g) => count3(g.armed_forces), title: \"Armed-forces residents 16+ (ACS 5-year, where they live)\" },",
+  "new": "{ key: \"af\", label: \"군인\", value: (g) => g.armed_forces, text: (g) => count3(g.armed_forces), title: \"16세 이상 군인 주민 (ACS 5년, 사는 곳 기준)\" },"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "{ key: \"share\", label: \"Share\", value: (g) => g.share, text: (g) => pct(g.share), title: \"Share of residents 16+ on active duty\",",
+  "new": "{ key: \"share\", label: \"비율\", value: (g) => g.share, text: (g) => pct(g.share), title: \"16세 이상 주민 중 현역 비율\","
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "⚓ naval: the metro's qualifying Navy and Marine Corps installations outweigh its Army and Air Force ones (a major installation counts 4, a base 1). A big metro qualifies on headcount only when at least 2,000 residents and 0.3% of its residents 16+ serve: read the share column.",
+  "new": "⚓ 해군: 도시권의 해당 해군·해병대 시설이 육군·공군 시설보다 많음 (주요 시설은 4, 기지는 1로 셈). 큰 도시권은 주민 2,000명 이상, 그리고 16세 이상 주민의 0.3% 이상이 복무할 때만 인원 기준을 충족합니다: 비율 열을 보세요."
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "section(el, { title: \"Ranges and restricted ground\", note:",
+  "new": "section(el, { title: \"훈련장과 통제 구역\", note:"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "caption: \"Largest military ranges\", rank: true, maxHeight: 240,",
+  "new": "caption: \"가장 큰 군 훈련장\", rank: true, maxHeight: 240,"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "{ key: \"name\", label: \"Range\",",
+  "new": "{ key: \"name\", label: \"훈련장\","
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "{ key: \"state\", label: \"State\", align: \"l\", width: \"40px\", value: (r) => r.state, text: (r) => r.state || \"–\" },\n      { key: \"area\", label: \"Area\", width: \"minmax(0,.9fr)\",",
+  "new": "{ key: \"state\", label: \"시도\", align: \"l\", width: \"40px\", value: (r) => r.state, text: (r) => r.state || \"–\" },\n      { key: \"area\", label: \"면적\", width: \"minmax(0,.9fr)\","
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "title: \"Veterans and troops at home\",",
+  "new": "title: \"제대군인과 거주 군인\","
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "note: `Civilian veterans 18+ and active-duty residents 16+, counted where they live (${esc(vint.acs || data.countyVintage)}). State and metro shares are summed counts ÷ summed bases of their counties.`,",
+  "new": "note: `18세 이상 민간인 제대군인과 16세 이상 현역 주민, 사는 곳 기준 (${esc(vint.acs || data.countyVintage)}). 시도·도시권 비율은 소속 시군구 인원 합계 ÷ 기준 인구 합계입니다.`,"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "label: \"Places\", value: vLevel,",
+  "new": "label: \"지역\", value: vLevel,"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "options: [{ value: \"states\", label: \"States\" }, { value: \"metros\", label: \"Metros\" }, ...(counties ? [{ value: \"counties\", label: \"Counties\" }] : [])],",
+  "new": "options: [{ value: \"states\", label: \"시도\" }, { value: \"metros\", label: \"도시권\" }, ...(counties ? [{ value: \"counties\", label: \"시군구\" }] : [])],"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "caption: \"Veterans and armed forces\", rank: true, maxHeight: 260, search: \"Search places\",",
+  "new": "caption: \"제대군인과 군인\", rank: true, maxHeight: 260, search: \"지역 검색\","
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "{ key: \"name\", label: \"Place\",",
+  "new": "{ key: \"name\", label: \"지역\","
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "{ key: \"veterans\", label: \"Veterans\",",
+  "new": "{ key: \"veterans\", label: \"제대군인\","
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "{ key: \"veterans_pct\", label: \"Share\",",
+  "new": "{ key: \"veterans_pct\", label: \"비율\","
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "title: \"Veterans among civilians 18+\" },",
+  "new": "title: \"18세 이상 민간인 중 제대군인\" },"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "{ key: \"armed_forces_pct\", label: \"In uniform\", value: (r) => r.v.armed_forces_pct, text: (r) => pct(r.v.armed_forces_pct), title: \"Active duty among residents 16+\" },",
+  "new": "{ key: \"armed_forces_pct\", label: \"군인\", value: (r) => r.v.armed_forces_pct, text: (r) => pct(r.v.armed_forces_pct), title: \"16세 이상 주민 중 현역\" },"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "Counties of 10,000+ people only (small-county estimates are noisy).",
+  "new": "인구 1만 명 이상 시군구만 (작은 시군구 추정치는 오차가 큽니다)."
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "`Personnel are ${esc(vint.personnel || \"DMDC\")}; spending is ${esc(vint.spending || \"OLDCC\")}, the newest edition published. They are different years.`,",
+  "new": "`인원은 ${esc(vint.personnel || \"DMDC\")}, 지출은 ${esc(vint.spending || \"OLDCC\")} 기준으로 공표된 최신판입니다. 두 자료의 연도가 다릅니다.`,"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "\"Installation tiers come from boundary area and component, never headcount: a 'major' range can have few people, a small headquarters many.\",",
+  "new": "\"시설 등급은 인원이 아니라 경계 면적과 구성군으로 정합니다: '주요' 훈련장에 사람이 적을 수도, 작은 사령부에 많을 수도 있습니다.\","
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "\"MIRTA files a few sites under an odd state (the Utah Test and Training Range is filed as Nevada): the table keeps MIRTA's state; ranges use the state holding most of their hexes.\",",
+  "new": "\"MIRTA는 몇몇 시설을 엉뚱한 시도로 분류합니다: 표는 MIRTA의 시도를 그대로 두고, 훈련장은 헥스가 가장 많이 속한 시도를 씁니다.\","
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "\"Alaska, Hawaii and Puerto Rico are in the state charts but not on the map.\",",
+  "new": "\"일부 지역은 시도 차트에는 있지만 지도에는 없습니다.\","
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "`<span class=\"adv-fchip\">State: <b>${esc(stateName(st.state))}</b> · ${int(vis.length)} sites<button type=\"button\" data-clear-state aria-label=\"Clear the state filter\">✕</button></span>`",
+  "new": "`<span class=\"adv-fchip\">시도: <b>${esc(stateName(st.state))}</b> · 시설 ${int(vis.length)}곳<button type=\"button\" data-clear-state aria-label=\"시도 필터 지우기\">✕</button></span>`"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "const STATUS = { act: \"Active\", semi: \"Semi-active\", care: \"Caretaker status\" };",
+  "new": "const STATUS = { act: \"운영\", semi: \"준운영\", care: \"관리 상태\" };"
+ },
+ {
+  "file": "js/ext/advisors/views/military.js",
+  "old": "const STATE_NAMES = { AK: \"Alaska\", HI: \"Hawaii\", PR: \"Puerto Rico\" };",
+  "new": "const STATE_NAMES = { AK: \"알래스카\", HI: \"하와이\", PR: \"푸에르토리코\" };"
+ },
+ {
+  "file": "js/ext/advisors/views/people.js",
+  "old": "{ label: \"Residents\", value: count3(n.population), sub: data.vintage },",
+  "new": "{ label: \"거주 인구\", value: count3(n.population), sub: data.vintage },"
+ },
+ {
+  "file": "js/ext/advisors/views/people.js",
+  "old": "{ label: `Growth ${yrs.join(\"–\")}`, value: signedPct(n.growth, 2), sub: \"Census estimates\" },",
+  "new": "{ label: `인구 증감 ${yrs.join(\"–\")}`, value: signedPct(n.growth, 2), sub: \"인구 추계\" },"
+ },
+ {
+  "file": "js/ext/advisors/views/people.js",
+  "old": "{ label: \"Metros & micros\", value: int(metros.rows.length), sub: counties ? `${int(counties.rows.length)} counties` : \"\" },",
+  "new": "{ label: \"도시권·소도시권\", value: int(metros.rows.length), sub: counties ? `시군구 ${int(counties.rows.length)}곳` : \"\" },"
+ },
+ {
+  "file": "js/ext/advisors/views/people.js",
+  "old": "{ value: \"growth\", label: \"Growth\", lens: () => growthLens(data, gLevel) },",
+  "new": "{ value: \"growth\", label: \"인구 증감\", lens: () => growthLens(data, gLevel) },"
+ },
+ {
+  "file": "js/ext/advisors/views/people.js",
+  "old": "[lensOpt(\"density\", \"Density\", \"density\"), lensOpt(\"age\", \"Age\", \"age\"), lensOpt(\"foreign_born\", \"Born abroad\", \"foreign_born\")]",
+  "new": "[lensOpt(\"density\", \"인구 밀도\", \"density\"), lensOpt(\"age\", \"나이\", \"age\"), lensOpt(\"foreign_born\", \"해외 출생\", \"foreign_born\")]"
+ },
+ {
+  "file": "js/ext/advisors/views/people.js",
+  "old": "{ value: \"terrain\", label: \"Terrain\", lens: () => null },",
+  "new": "{ value: \"terrain\", label: \"지형\", lens: () => null },"
+ },
+ {
+  "file": "js/ext/advisors/views/people.js",
+  "old": "section(el, { title: \"Who is growing, who is shrinking\", note: `Population change ${yrs.join(\"–\")} from one vintage of the Census population estimates, on today's borders. Metros of ${count3(METRO_MIN)}+ people.` })",
+  "new": "section(el, { title: \"어디가 늘고 어디가 줄고 있나\", note: `${yrs.join(\"–\")} 인구 변화, 같은 판의 인구 추계를 현재 경계 기준으로 봅니다. 인구 ${count3(METRO_MIN)}명 이상 도시권.` })"
+ },
+ {
+  "file": "js/ext/advisors/views/people.js",
+  "old": "segmented(gBody, { label: \"Areas\", value: gLevel, options: [{ value: \"metros\", label: \"Metros\" }, { value: \"states\", label: \"States\" }]",
+  "new": "segmented(gBody, { label: \"지역\", value: gLevel, options: [{ value: \"metros\", label: \"도시권\" }, { value: \"states\", label: \"시도\" }]"
+ },
+ {
+  "file": "js/ext/advisors/views/people.js",
+  "old": "`<h4 class=\"adv-h4\">Fastest growing</h4>`",
+  "new": "`<h4 class=\"adv-h4\">가장 빠르게 느는 곳</h4>`"
+ },
+ {
+  "file": "js/ext/advisors/views/people.js",
+  "old": "rows: mk(fast), ariaLabel: \"Fastest growing\" });",
+  "new": "rows: mk(fast), ariaLabel: \"가장 빠르게 느는 곳\" });"
+ },
+ {
+  "file": "js/ext/advisors/views/people.js",
+  "old": "${slow.every((x) => x.v < 0) ? \"Shrinking\" : \"Slowest growing\"}",
+  "new": "${slow.every((x) => x.v < 0) ? \"줄어드는 곳\" : \"가장 느리게 느는 곳\"}"
+ },
+ {
+  "file": "js/ext/advisors/views/people.js",
+  "old": "rows: mk(slow), ariaLabel: \"Slowest growing\" });",
+  "new": "rows: mk(slow), ariaLabel: \"가장 느리게 느는 곳\" });"
+ },
+ {
+  "file": "js/ext/advisors/views/people.js",
+  "old": "counties.json is not built, so the county charts are missing.",
+  "new": "counties.json이 만들어지지 않아 시군구 차트가 없습니다."
+ },
+ {
+  "file": "js/ext/advisors/views/people.js",
+  "old": "section(el, { title: \"How crowded\", note: \"Counties by residents per km² (log scale). Switch to <i>people</i> to weight each county by its population: most Americans live in the dense tail. Hover a bar to see those counties; click to keep them outlined.\" })",
+  "new": "section(el, { title: \"얼마나 붐비나\", note: \"km²당 주민 수로 본 시군구입니다 (로그 눈금). <i>인구</i>로 바꾸면 시군구마다 인구로 가중합니다: 대부분의 사람은 밀도가 높은 쪽 끝에 삽니다. 막대에 마우스를 올리면 해당 시군구를 보고, 클릭하면 윤곽을 계속 표시합니다.\" })"
+ },
+ {
+  "file": "js/ext/advisors/views/people.js",
+  "old": "segmented(dCtl, { label: \"Count\", value: \"counties\", options: [{ value: \"counties\", label: \"Counties\" }, { value: \"people\", label: \"People\" }]",
+  "new": "segmented(dCtl, { label: \"세는 단위\", value: \"counties\", options: [{ value: \"counties\", label: \"시군구\" }, { value: \"people\", label: \"인구\" }]"
+ },
+ {
+  "file": "js/ext/advisors/views/people.js",
+  "old": "dLens.textContent = \"Colour the map by density\";",
+  "new": "dLens.textContent = \"지도를 인구 밀도로 칠하기\";"
+ },
+ {
+  "file": "js/ext/advisors/views/people.js",
+  "old": "unitLabel: \"counties\", weightFmt: (w) => `${count3(w)} people`,",
+  "new": "unitLabel: \"시군구\", weightFmt: (w) => `${count3(w)}명`,"
+ },
+ {
+  "file": "js/ext/advisors/views/people.js",
+  "old": "label: \"Histogram of county population density\",",
+  "new": "label: \"시군구 인구 밀도 히스토그램\","
+ },
+ {
+  "file": "js/ext/advisors/views/people.js",
+  "old": "markers: [{ v: usDensity, label: \"Lower-48 average\" }],",
+  "new": "markers: [{ v: usDensity, label: \"전국 평균\" }],"
+ },
+ {
+  "file": "js/ext/advisors/views/people.js",
+  "old": "`<b>${int(rows.length)}</b> counties of ${fmtShort(\"float\", bin.x0)}–${fmtShort(\"float\", bin.x1)} people/km² · ${count3(rows.reduce((a, r) => a + (r.v.population || 0), 0))} people ${frameBtn()}<button type=\"button\" class=\"adv-mini\" data-clear>Clear</button>`",
+  "new": "`km²당 ${fmtShort(\"float\", bin.x0)}–${fmtShort(\"float\", bin.x1)}명인 시군구 <b>${int(rows.length)}</b>곳 · ${count3(rows.reduce((a, r) => a + (r.v.population || 0), 0))}명 ${frameBtn()}<button type=\"button\" class=\"adv-mini\" data-clear>지우기</button>`"
+ },
+ {
+  "file": "js/ext/advisors/views/people.js",
+  "old": "section(el, { title: \"Age and immigration\", note: \"Each dot is a county: median age across, share born abroad up, size = population, colour = density. Drag a rectangle to select counties; they light up on the map. Hover the map to find a county here.\" })",
+  "new": "section(el, { title: \"나이와 이주\", note: \"점 하나가 시군구 하나입니다: 가로는 나이 중앙값, 세로는 해외 출생 비율, 크기는 인구, 색은 인구 밀도입니다. 사각형을 드래그하면 시군구를 골라 지도에 밝게 표시합니다. 지도에 마우스를 올리면 여기서 해당 시군구를 찾습니다.\" })"
+ },
+ {
+  "file": "js/ext/advisors/views/people.js",
+  "old": "<span class=\"adv-note\">Colour the map by</span><button type=\"button\" class=\"adv-mini\" data-map=\"age\">median age</button><button type=\"button\" class=\"adv-mini\" data-map=\"foreign_born\">born abroad</button>",
+  "new": "<span class=\"adv-note\">지도 색 기준</span><button type=\"button\" class=\"adv-mini\" data-map=\"age\">나이 중앙값</button><button type=\"button\" class=\"adv-mini\" data-map=\"foreign_born\">해외 출생</button>"
+ },
+ {
+  "file": "js/ext/advisors/views/people.js",
+  "old": "x: { label: \"Median age\", fmt:",
+  "new": "x: { label: \"나이 중앙값\", fmt:"
+ },
+ {
+  "file": "js/ext/advisors/views/people.js",
+  "old": "y: { label: \"Born abroad\", fmt:",
+  "new": "y: { label: \"해외 출생\", fmt:"
+ },
+ {
+  "file": "js/ext/advisors/views/people.js",
+  "old": "size: { label: \"Population\", fmt: count3, max: 14, min: 1.4 },",
+  "new": "size: { label: \"인구\", fmt: count3, max: 14, min: 1.4 },"
+ },
+ {
+  "file": "js/ext/advisors/views/people.js",
+  "old": "colorLabel: \"Density\", colorFmt:",
+  "new": "colorLabel: \"인구 밀도\", colorFmt:"
+ },
+ {
+  "file": "js/ext/advisors/views/people.js",
+  "old": "label: \"median county\" }]",
+  "new": "label: \"중앙값 시군구\" }]"
+ },
+ {
+  "file": "js/ext/advisors/views/people.js",
+  "old": "label: \"People per km²\" })",
+  "new": "label: \"km²당 인구\" })"
+ },
+ {
+  "file": "js/ext/advisors/views/people.js",
+  "old": "return `<b>${int(sel.length)}</b> counties · ${count3(pop)} people (${pct(pop / n.population)} of the U.S.)<br><span class=\"sub\">Largest: ${top.map((r) => `${esc(r.name)}, ${esc(r.sub)}`).join(\" · \")}</span> ${frameBtn()}<button type=\"button\" class=\"adv-mini\" data-clear>Clear</button>`;",
+  "new": "return `시군구 <b>${int(sel.length)}</b>곳 · ${count3(pop)}명 (전국의 ${pct(pop / n.population)})<br><span class=\"sub\">가장 큰 곳: ${top.map((r) => `${esc(r.name)}, ${esc(r.sub)}`).join(\" · \")}</span> ${frameBtn()}<button type=\"button\" class=\"adv-mini\" data-clear>지우기</button>`;"
+ },
+ {
+  "file": "js/ext/advisors/views/people.js",
+  "old": "\"The growth map colours metro and micro areas by their own change; grey hexes are outside them. Switch the chart to States to colour every hex by its state.\",",
+  "new": "\"인구 증감 지도는 도시권·소도시권을 각자의 변화로 칠하며, 회색 헥스는 그 바깥입니다. 차트를 시도로 바꾸면 모든 헥스를 시도별로 칠합니다.\","
+ },
+ {
+  "file": "js/ext/advisors/views/people.js",
+  "old": "`Growth uses Census population estimates; the population totals are ${esc(data.vintage)}. They are different estimates and do not divide exactly.`,",
+  "new": "`인구 증감은 인구 추계를, 인구 합계는 ${esc(data.vintage)}를 씁니다. 서로 다른 추정치라 정확히 맞아떨어지지 않습니다.`,"
+ },
+ {
+  "file": "js/ext/advisors/views/people.js",
+  "old": "`County figures are ${esc(data.countyVintage)} averages (five years pooled), so they lag the 1-year metro and state numbers.`,",
+  "new": "`시군구 수치는 ${esc(data.countyVintage)} 평균(5년 합산)이라 1년 단위 도시권·시도 수치보다 늦습니다.`,"
+ },
+ {
+  "file": "js/ext/advisors/views/people.js",
+  "old": "\"A county's dot shows its median age; the median of a group of counties is not the average of their medians.\",",
+  "new": "\"시군구의 점은 그 시군구의 나이 중앙값입니다: 여러 시군구의 중앙값은 각 중앙값의 평균이 아닙니다.\","
+ },
+ {
+  "file": "js/ext/advisors/views/people.js",
+  "old": "`${int(data.countiesOffMap)} of the smallest counties are smaller than one hex, so selecting them outlines nothing on the map.`",
+  "new": "`가장 작은 시군구 ${int(data.countiesOffMap)}곳은 헥스 하나보다 작아, 골라도 지도에 윤곽이 그려지지 않습니다.`"
+ },
+ {
+  "file": "js/ext/advisors/views/prosperity.js",
+  "old": "{ label: \"Median income\", value: dollars(n.median_income), sub: \"per household\" },",
+  "new": "{ label: \"소득 중앙값\", value: dollars(n.median_income), sub: \"가구당\" },"
+ },
+ {
+  "file": "js/ext/advisors/views/prosperity.js",
+  "old": "{ label: \"Median home\", value: money(n.home_value), sub: `${(n.home_value / n.median_income).toFixed(1)}× income` },",
+  "new": "{ label: \"집값 중앙값\", value: money(n.home_value), sub: `소득의 ${(n.home_value / n.median_income).toFixed(1)}배` },"
+ },
+ {
+  "file": "js/ext/advisors/views/prosperity.js",
+  "old": "{ label: \"Unemployment\", value: pct(n.unemployment), sub: data.vintage },",
+  "new": "{ label: \"실업률\", value: pct(n.unemployment), sub: data.vintage },"
+ },
+ {
+  "file": "js/ext/advisors/views/prosperity.js",
+  "old": "section(el, { title: \"What a home costs\", note: \"Median home value against median household income. The dashed lines mark 3, 5 and 8 years of income: above them, homes are harder to afford. Drag a rectangle to select places; hover the map to find one here.\" })",
+  "new": "section(el, { title: \"집 한 채의 값\", note: \"주택 가격 중앙값과 가구 소득 중앙값을 비교합니다. 점선은 소득 3년·5년·8년 치를 나타내며, 그 위로 갈수록 집을 사기 어렵습니다. 사각형을 드래그해서 지역을 고르고, 지도에 마우스를 올리면 여기서 찾습니다.\" })"
+ },
+ {
+  "file": "js/ext/advisors/views/prosperity.js",
+  "old": "segmented(aCtl, { label: \"Places\", value: level, options: [...(counties ? [{ value: \"counties\", label: \"Counties\" }] : []), { value: \"metros\", label: \"Metros\" }]",
+  "new": "segmented(aCtl, { label: \"지역\", value: level, options: [...(counties ? [{ value: \"counties\", label: \"시군구\" }] : []), { value: \"metros\", label: \"도시권\" }]"
+ },
+ {
+  "file": "js/ext/advisors/views/prosperity.js",
+  "old": "[[\"income\", \"Income lens\"], [\"home\", \"Home value lens\"]]",
+  "new": "[[\"income\", \"소득 렌즈\"], [\"home\", \"집값 렌즈\"]]"
+ },
+ {
+  "file": "js/ext/advisors/views/prosperity.js",
+  "old": "x: { label: \"Median household income\", fmt: money, log: true },",
+  "new": "x: { label: \"가구 소득 중앙값\", fmt: money, log: true },"
+ },
+ {
+  "file": "js/ext/advisors/views/prosperity.js",
+  "old": "y: { label: \"Median home value\", fmt: money, log: true },",
+  "new": "y: { label: \"주택 가격 중앙값\", fmt: money, log: true },"
+ },
+ {
+  "file": "js/ext/advisors/views/prosperity.js",
+  "old": "size: { label: \"Population\", fmt: count3, max: 14, min: 1.4 },",
+  "new": "size: { label: \"인구\", fmt: count3, max: 14, min: 1.4 },"
+ },
+ {
+  "file": "js/ext/advisors/views/prosperity.js",
+  "old": "colorLabel: \"Home ÷ income\",",
+  "new": "colorLabel: \"집값 ÷ 소득\","
+ },
+ {
+  "file": "js/ext/advisors/views/prosperity.js",
+  "old": "`<b>${int(sel.length)}</b> ${level} selected · ${count3(sel.reduce((a, r) => a + (r.v.population || 0), 0))} people ${frameBtn()}<button type=\"button\" class=\"adv-mini\" data-clear>Clear</button>`",
+  "new": "`${level === \"counties\" ? \"시군구\" : \"도시권\"} <b>${int(sel.length)}</b>곳 선택 · ${count3(sel.reduce((a, r) => a + (r.v.population || 0), 0))}명 ${frameBtn()}<button type=\"button\" class=\"adv-mini\" data-clear>지우기</button>`"
+ },
+ {
+  "file": "js/ext/advisors/views/prosperity.js",
+  "old": "fmt: (v) => `×${v}`, label: \"Home value ÷ income\" })",
+  "new": "fmt: (v) => `×${v}`, label: \"집값 ÷ 소득\" })"
+ },
+ {
+  "file": "js/ext/advisors/views/prosperity.js",
+  "old": "`<h4 class=\"adv-h4\">Affordability table</h4>`",
+  "new": "`<h4 class=\"adv-h4\">주택 구매 부담 표</h4>`"
+ },
+ {
+  "file": "js/ext/advisors/views/prosperity.js",
+  "old": "caption: \"Home value to income\", rank: true, maxHeight: 260, rows: [], search: \"Search places\",",
+  "new": "caption: \"소득 대비 집값\", rank: true, maxHeight: 260, rows: [], search: \"지역 검색\","
+ },
+ {
+  "file": "js/ext/advisors/views/prosperity.js",
+  "old": "{ key: \"name\", label: \"Place\", align: \"l\",",
+  "new": "{ key: \"name\", label: \"지역\", align: \"l\","
+ },
+ {
+  "file": "js/ext/advisors/views/prosperity.js",
+  "old": "{ key: \"inc\", label: \"Income\",",
+  "new": "{ key: \"inc\", label: \"소득\","
+ },
+ {
+  "file": "js/ext/advisors/views/prosperity.js",
+  "old": "{ key: \"home\", label: \"Home\",",
+  "new": "{ key: \"home\", label: \"집값\","
+ },
+ {
+  "file": "js/ext/advisors/views/prosperity.js",
+  "old": "{ key: \"ratio\", label: \"Ratio\",",
+  "new": "{ key: \"ratio\", label: \"배율\","
+ },
+ {
+  "file": "js/ext/advisors/views/prosperity.js",
+  "old": "section(el, { title: \"Poverty\", note: \"Counties by the share of people below the official poverty line. Hover a bar to outline those counties; the table lists them all.\" })",
+  "new": "section(el, { title: \"빈곤\", note: \"공식 빈곤선 아래에 있는 사람의 비율로 본 시군구입니다. 막대에 마우스를 올리면 해당 시군구가 윤곽으로 표시되며, 표에 모두 나옵니다.\" })"
+ },
+ {
+  "file": "js/ext/advisors/views/prosperity.js",
+  "old": "lensButton(app, \"poverty\", \"Poverty lens\")",
+  "new": "lensButton(app, \"poverty\", \"빈곤 렌즈\")"
+ },
+ {
+  "file": "js/ext/advisors/views/prosperity.js",
+  "old": "unitLabel: \"counties\", label: \"Histogram of county poverty rates\",",
+  "new": "unitLabel: \"시군구\", label: \"시군구 빈곤율 히스토그램\","
+ },
+ {
+  "file": "js/ext/advisors/views/prosperity.js",
+  "old": "[{ v: usPov, label: `Lower 48 ${pct(usPov)}` }]",
+  "new": "[{ v: usPov, label: `전국 ${pct(usPov)}` }]"
+ },
+ {
+  "file": "js/ext/advisors/views/prosperity.js",
+  "old": "caption: \"County poverty rates\", rank: true, maxHeight: 240, rows: counties.rows.filter((r) => fin(r.v.poverty)), search: \"Search counties\",",
+  "new": "caption: \"시군구 빈곤율\", rank: true, maxHeight: 240, rows: counties.rows.filter((r) => fin(r.v.poverty)), search: \"시군구 검색\","
+ },
+ {
+  "file": "js/ext/advisors/views/prosperity.js",
+  "old": "{ key: \"name\", label: \"County\", align: \"l\",",
+  "new": "{ key: \"name\", label: \"시군구\", align: \"l\","
+ },
+ {
+  "file": "js/ext/advisors/views/prosperity.js",
+  "old": "{ key: \"population\", label: \"People\",",
+  "new": "{ key: \"population\", label: \"인구\","
+ },
+ {
+  "file": "js/ext/advisors/views/prosperity.js",
+  "old": "{ key: \"poverty\", label: \"Poverty\",",
+  "new": "{ key: \"poverty\", label: \"빈곤율\","
+ },
+ {
+  "file": "js/ext/advisors/views/prosperity.js",
+  "old": "{ key: \"income\", label: \"Income\",",
+  "new": "{ key: \"income\", label: \"소득\","
+ },
+ {
+  "file": "js/ext/advisors/views/prosperity.js",
+  "old": "section(el, { title: \"Rent burden by metro\", note: `Median rent × 12 ÷ median household income, for metros of ${count3(METRO_MIN)}+ people. A ratio of two medians: renters usually earn less than the median household, so their real burden is higher.` })",
+  "new": "section(el, { title: \"도시권별 임대료 부담\", note: `임대료 중앙값 × 12 ÷ 가구 소득 중앙값, 인구 ${count3(METRO_MIN)}명 이상 도시권. 두 중앙값의 비율이며, 임차 가구는 보통 중위 가구보다 소득이 적어 실제 부담은 더 큽니다.` })"
+ },
+ {
+  "file": "js/ext/advisors/views/prosperity.js",
+  "old": "sub: `${dollars(x.r.v.median_rent)}/mo`,",
+  "new": "sub: `월 ${dollars(x.r.v.median_rent)}`,"
+ },
+ {
+  "file": "js/ext/advisors/views/prosperity.js",
+  "old": "`<h4 class=\"adv-h4\">Heaviest</h4>`",
+  "new": "`<h4 class=\"adv-h4\">가장 무거운 곳</h4>`"
+ },
+ {
+  "file": "js/ext/advisors/views/prosperity.js",
+  "old": "ariaLabel: \"Heaviest rent burden\" });",
+  "new": "ariaLabel: \"임대료 부담이 가장 무거운 곳\" });"
+ },
+ {
+  "file": "js/ext/advisors/views/prosperity.js",
+  "old": "`<h4 class=\"adv-h4\">Lightest</h4>`",
+  "new": "`<h4 class=\"adv-h4\">가장 가벼운 곳</h4>`"
+ },
+ {
+  "file": "js/ext/advisors/views/prosperity.js",
+  "old": "ariaLabel: \"Lightest rent burden\" });",
+  "new": "ariaLabel: \"임대료 부담이 가장 가벼운 곳\" });"
+ },
+ {
+  "file": "js/ext/advisors/views/prosperity.js",
+  "old": "section(el, { title: \"Unemployment\", note: `Unemployed ÷ civilian labour force (${esc(data.vintage)}). Metros of ${count3(BIG_METRO)}+ people.` })",
+  "new": "section(el, { title: \"실업률\", note: `실업자 ÷ 민간 경제활동인구 (${esc(data.vintage)}). 인구 ${count3(BIG_METRO)}명 이상 도시권.` })"
+ },
+ {
+  "file": "js/ext/advisors/views/prosperity.js",
+  "old": "segmented(uBody, { label: \"Areas\", value: uLevel, options: [{ value: \"states\", label: \"States\" }, { value: \"metros\", label: \"Large metros\" }]",
+  "new": "segmented(uBody, { label: \"지역\", value: uLevel, options: [{ value: \"states\", label: \"시도\" }, { value: \"metros\", label: \"큰 도시권\" }]"
+ },
+ {
+  "file": "js/ext/advisors/views/prosperity.js",
+  "old": "`<h4 class=\"adv-h4\">Highest</h4>`",
+  "new": "`<h4 class=\"adv-h4\">가장 높은 곳</h4>`"
+ },
+ {
+  "file": "js/ext/advisors/views/prosperity.js",
+  "old": "`<h4 class=\"adv-h4\">Lowest</h4>`",
+  "new": "`<h4 class=\"adv-h4\">가장 낮은 곳</h4>`"
+ },
+ {
+  "file": "js/ext/advisors/views/prosperity.js",
+  "old": "`Metro and state figures are ${esc(data.vintage)}; county figures are ${esc(data.countyVintage)} (five years pooled) and run lower in fast-rising markets.`,",
+  "new": "`도시권·시도 수치는 ${esc(data.vintage)}, 시군구 수치는 ${esc(data.countyVintage)}(5년 합산) 기준이라 값이 빠르게 오르는 시장에서는 더 낮게 나옵니다.`,"
+ },
+ {
+  "file": "js/ext/advisors/views/prosperity.js",
+  "old": "\"Home values are owners' own estimates of what their home would sell for (ACS), not sale prices.\",",
+  "new": "\"집값은 실거래가가 아니라 소유자가 스스로 추정한 매도 가격입니다 (ACS).\","
+ },
+ {
+  "file": "js/ext/advisors/views/prosperity.js",
+  "old": "\"Rent ÷ income compares two medians from different households; it is a rough guide, not the share of renters who are cost-burdened.\",",
+  "new": "\"임대료 ÷ 소득은 서로 다른 가구의 두 중앙값을 비교한 것으로, 대략적인 지표일 뿐 부담을 겪는 임차 가구의 비율이 아닙니다.\","
+ },
+ {
+  "file": "js/ext/advisors/views/prosperity.js",
+  "old": "\"Poverty uses the official federal thresholds, which are the same everywhere and do not adjust for local living costs.\",",
+  "new": "\"빈곤은 전국 공통의 공식 기준선을 쓰며, 지역 생활비를 반영하지 않습니다.\","
+ },
+ {
+  "file": "js/ext/advisors/views/prosperity.js",
+  "old": "`${int(data.countiesOffMap)} of the smallest counties are smaller than one hex, so selecting them outlines nothing on the map.`",
+  "new": "`가장 작은 시군구 ${int(data.countiesOffMap)}곳은 헥스 하나보다 작아, 골라도 지도에 윤곽이 그려지지 않습니다.`"
+ }
+]

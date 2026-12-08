@@ -1,0 +1,1168 @@
+[
+ {
+  "file": "index.html",
+  "old": "<html lang=\"en\">",
+  "new": "<html lang=\"ko\">"
+ },
+ {
+  "file": "index.html",
+  "old": "<meta name=\"description\" content=\"The real United States drawn like a 4X strategy map: hex terrain, cities with yields, lenses and resources, all from public data.\">",
+  "new": "<meta name=\"description\" content=\"실제 대한민국을 4X 전략 게임 지도처럼 그렸습니다. 헥스 지형, 산출이 있는 도시, 렌즈와 자원을 모두 공공 데이터로 만들었습니다.\">"
+ },
+ {
+  "file": "index.html",
+  "old": "<meta property=\"og:title\" content=\"The United States as a strategy-game map\">",
+  "new": "<meta property=\"og:title\" content=\"전략 게임 지도로 본 대한민국\">"
+ },
+ {
+  "file": "index.html",
+  "old": "<meta property=\"og:description\" content=\"The real U.S. economy drawn like a 4X strategy map: hex terrain, cities with yields, lenses and resources, all from public data (Census ACS, BEA, NOAA, USGS, EIA).\">",
+  "new": "<meta property=\"og:description\" content=\"실제 대한민국을 4X 전략 게임 지도처럼 그렸습니다. 헥스 지형, 도시, 렌즈와 자원을 모두 공공 데이터(통계청 SGIS, NOAA ETOPO, ESA WorldCover, OpenStreetMap, GeoNames 등)로 만들었습니다.\">"
+ },
+ {
+  "file": "index.html",
+  "old": "<meta property=\"og:image:alt\" content=\"Hex map of the contiguous United States with city banners, in the style of a strategy game\">",
+  "new": "<meta property=\"og:image:alt\" content=\"도시 깃발이 있는 대한민국 헥스 지도, 전략 게임 스타일\">"
+ },
+ {
+  "file": "index.html",
+  "old": "<meta name=\"twitter:title\" content=\"The United States as a strategy-game map\">",
+  "new": "<meta name=\"twitter:title\" content=\"전략 게임 지도로 본 대한민국\">"
+ },
+ {
+  "file": "index.html",
+  "old": "<meta name=\"twitter:description\" content=\"The real U.S. economy drawn like a 4X strategy map, from public data.\">",
+  "new": "<meta name=\"twitter:description\" content=\"실제 대한민국을 공공 데이터로 그린 4X 전략 게임 지도입니다.\">"
+ },
+ {
+  "file": "index.html",
+  "old": "<meta name=\"twitter:image:alt\" content=\"Hex map of the contiguous United States with city banners, in the style of a strategy game\">",
+  "new": "<meta name=\"twitter:image:alt\" content=\"도시 깃발이 있는 대한민국 헥스 지도, 전략 게임 스타일\">"
+ },
+ {
+  "file": "index.html",
+  "old": "aria-label=\"National yields\"",
+  "new": "aria-label=\"전국 산출\""
+ },
+ {
+  "file": "index.html",
+  "old": "placeholder=\"Search cities &amp; states\"",
+  "new": "placeholder=\"도시·시도 검색\""
+ },
+ {
+  "file": "index.html",
+  "old": "aria-label=\"Search cities and states (/ or Ctrl K)\"",
+  "new": "aria-label=\"도시와 시도 검색 (/ 또는 Ctrl K)\""
+ },
+ {
+  "file": "index.html",
+  "old": "aria-label=\"Share this view\" title=\"Share: copy a link or download an image\"",
+  "new": "aria-label=\"이 화면 공유\" title=\"공유: 링크 복사 또는 이미지 내려받기\""
+ },
+ {
+  "file": "index.html",
+  "old": "aria-label=\"Keyboard and mouse help\" title=\"Help (?)\"",
+  "new": "aria-label=\"키보드·마우스 도움말\" title=\"도움말 (?)\""
+ },
+ {
+  "file": "index.html",
+  "old": "aria-label=\"Open the Almanac\" title=\"What every number means and where it comes from\"",
+  "new": "aria-label=\"연감 열기\" title=\"모든 수치의 뜻과 출처\""
+ },
+ {
+  "file": "index.html",
+  "old": "aria-label=\"Hex map of the contiguous United States\"",
+  "new": "aria-label=\"대한민국 헥스 지도\""
+ },
+ {
+  "file": "index.html",
+  "old": "aria-label=\"Details\"",
+  "new": "aria-label=\"상세 정보\""
+ },
+ {
+  "file": "index.html",
+  "old": "aria-label=\"Choose a lens\"",
+  "new": "aria-label=\"렌즈 선택\""
+ },
+ {
+  "file": "index.html",
+  "old": "aria-label=\"Lens legend\"",
+  "new": "aria-label=\"렌즈 범례\""
+ },
+ {
+  "file": "index.html",
+  "old": "aria-label=\"Map lenses\"",
+  "new": "aria-label=\"지도 렌즈\""
+ },
+ {
+  "file": "index.html",
+  "old": "aria-label=\"Resources on tiles (R)\" title=\"Show or hide resources on tiles (R)\"",
+  "new": "aria-label=\"타일 위 자원 (R)\" title=\"타일 위 자원 보이기/숨기기 (R)\""
+ },
+ {
+  "file": "index.html",
+  "old": "aria-label=\"Minimap: click to jump\"",
+  "new": "aria-label=\"미니맵: 클릭하면 그곳으로 이동\""
+ },
+ {
+  "file": "index.html",
+  "old": "aria-label=\"Show the minimap\"",
+  "new": "aria-label=\"미니맵 보기\""
+ },
+ {
+  "file": "index.html",
+  "old": "aria-label=\"Search results\"",
+  "new": "aria-label=\"검색 결과\""
+ },
+ {
+  "file": "index.html",
+  "old": "role=\"dialog\" aria-label=\"Share\" hidden",
+  "new": "role=\"dialog\" aria-label=\"공유\" hidden"
+ },
+ {
+  "file": "index.html",
+  "old": "aria-label=\"National report\"",
+  "new": "aria-label=\"전국 보고서\""
+ },
+ {
+  "file": "index.html",
+  "old": "aria-modal=\"true\" aria-label=\"Almanac\"",
+  "new": "aria-modal=\"true\" aria-label=\"연감\""
+ },
+ {
+  "file": "index.html",
+  "old": "aria-label=\"Close the Almanac\"",
+  "new": "aria-label=\"연감 닫기\""
+ },
+ {
+  "file": "index.html",
+  "old": "aria-label=\"Almanac pages\"",
+  "new": "aria-label=\"연감 페이지\""
+ },
+ {
+  "file": "index.html",
+  "old": "<div id=\"loading\">Surveying the land…</div>",
+  "new": "<div id=\"loading\">땅을 측량하는 중…</div>"
+ },
+ {
+  "file": "js/main.js",
+  "old": "|| w.raw.states[idx]?.name || \"State\";",
+  "new": "|| w.raw.states[idx]?.name || \"시도\";"
+ },
+ {
+  "file": "js/main.js",
+  "old": "state.lens ? `coloured by the ${state.lens.name} lens` : \"showing terrain\"]",
+  "new": "state.lens ? `${state.lens.name} 렌즈로 색칠` : \"지형 표시\"]"
+ },
+ {
+  "file": "js/main.js",
+  "old": "parts.push(`${state.selectedCity.name} selected`);",
+  "new": "parts.push(`${state.selectedCity.name} 선택됨`);"
+ },
+ {
+  "file": "js/main.js",
+  "old": "parts.push(`${stateName(state.selectedState)} selected`);",
+  "new": "parts.push(`${stateName(state.selectedState)} 선택됨`);"
+ },
+ {
+  "file": "js/main.js",
+  "old": "announce(`${city.name} selected. ${city.full || \"\"}`);",
+  "new": "announce(`${city.name} 선택됨. ${city.full || \"\"}`);"
+ },
+ {
+  "file": "js/main.js",
+  "old": "announce(`${stateName(idx)} selected.`);",
+  "new": "announce(`${stateName(idx)} 선택됨.`);"
+ },
+ {
+  "file": "js/main.js",
+  "old": "announce(\"Selection closed.\");",
+  "new": "announce(\"선택을 해제했습니다.\");"
+ },
+ {
+  "file": "js/main.js",
+  "old": "<span class=\"lbl\">Share</span>",
+  "new": "<span class=\"lbl\">공유</span>"
+ },
+ {
+  "file": "js/main.js",
+  "old": "<span class=\"lbl\">Almanac</span>",
+  "new": "<span class=\"lbl\">연감</span>"
+ },
+ {
+  "file": "js/main.js",
+  "old": "\"Press / or Ctrl K to search\"",
+  "new": "\"/ 또는 Ctrl K를 눌러 검색\""
+ },
+ {
+  "file": "js/main.js",
+  "old": "return `united-states-${",
+  "new": "return `korea-${"
+ },
+ {
+  "file": "js/main.js",
+  "old": "<span>Resources</span>`;",
+  "new": "<span>자원</span>`;"
+ },
+ {
+  "file": "js/main.js",
+  "old": "on ? \"Hide the minimap\" : \"Show the minimap\"",
+  "new": "on ? \"미니맵 숨기기\" : \"미니맵 보기\""
+ },
+ {
+  "file": "js/main.js",
+  "old": "el.textContent = `Could not load the map data (${err.message}). Run \"uv run python -m pipeline all\" and serve web/ over HTTP.`;",
+  "new": "el.textContent = `지도 데이터를 불러오지 못했습니다 (${err.message}). 사이트 폴더를 HTTP 서버로 열었는지 확인하세요.`;"
+ },
+ {
+  "file": "js/terrain.js",
+  "old": "    { id: 0, name: \"Land\" },\n    { id: 1, name: \"Ocean\", color: \"#1b4266\", rule: \"Water deeper than ~200 m, away from land.\" },\n    { id: 2, name: \"Coast\", color: \"#2d6d97\", rule: \"Water next to land or shallower than 200 m.\" },\n    { id: 3, name: \"Lake\", color: \"#3a80b0\", rule: \"Hex centre inside a Natural Earth lake.\" },",
+  "new": "    { id: 0, name: \"육지\" },\n    { id: 1, name: \"대양\", color: \"#1b4266\", rule: \"육지에서 떨어져 있고 수심이 약 200 m보다 깊은 바다.\" },\n    { id: 2, name: \"연안\", color: \"#2d6d97\", rule: \"육지에 붙어 있거나 수심이 200 m보다 얕은 바다.\" },\n    { id: 3, name: \"호수\", color: \"#3a80b0\", rule: \"헥스 중심이 Natural Earth 호수 안에 있음.\" },"
+ },
+ {
+  "file": "js/terrain.js",
+  "old": "    { id: 0, name: \"Flat\", rule: \"Gentle terrain.\" },\n    { id: 1, name: \"Hills\", rule: \"Rough terrain inside the hex.\" },\n    { id: 2, name: \"Mountains\", rule: \"Very rough or high terrain.\" },\n    { id: 3, name: \"Peaks\", rule: \"Alpine heights.\" },",
+  "new": "    { id: 0, name: \"평지\", rule: \"완만한 지형.\" },\n    { id: 1, name: \"언덕\", rule: \"헥스 안 지형이 거침.\" },\n    { id: 2, name: \"산\", rule: \"지형이 매우 거칠거나 높음.\" },\n    { id: 3, name: \"고산\", rule: \"고산 지대.\" },"
+ },
+ {
+  "file": "js/terrain.js",
+  "old": "\"none\", name: \"Unknown\"",
+  "new": "\"none\", name: \"알 수 없음\""
+ },
+ {
+  "file": "js/terrain.js",
+  "old": "name: \"Deciduous forest\"",
+  "new": "name: \"활엽수림\""
+ },
+ {
+  "file": "js/terrain.js",
+  "old": "name: \"Evergreen forest\"",
+  "new": "name: \"침엽·상록수림\""
+ },
+ {
+  "file": "js/terrain.js",
+  "old": "name: \"Mixed forest\"",
+  "new": "name: \"혼효림\""
+ },
+ {
+  "file": "js/terrain.js",
+  "old": "name: \"Scrub & desert\"",
+  "new": "name: \"관목지\""
+ },
+ {
+  "file": "js/terrain.js",
+  "old": "name: \"Grassland\"",
+  "new": "name: \"초지\""
+ },
+ {
+  "file": "js/terrain.js",
+  "old": "name: \"Pasture & hay\"",
+  "new": "name: \"목초지\""
+ },
+ {
+  "file": "js/terrain.js",
+  "old": "name: \"Cropland\"",
+  "new": "name: \"농경지\""
+ },
+ {
+  "file": "js/terrain.js",
+  "old": "name: \"Wetland\"",
+  "new": "name: \"습지\""
+ },
+ {
+  "file": "js/terrain.js",
+  "old": "name: \"Urban\"",
+  "new": "name: \"시가지\""
+ },
+ {
+  "file": "js/terrain.js",
+  "old": "name: \"Barren\"",
+  "new": "name: \"나지\""
+ },
+ {
+  "file": "js/terrain.js",
+  "old": "name: \"Ice & snow\"",
+  "new": "name: \"눈·얼음\""
+ },
+ {
+  "file": "js/ui/topbar.js",
+  "old": "`${d.name}: ${d.description} Click for the report.`",
+  "new": "`${d.name}: ${d.description} 클릭하면 보고서가 열립니다.`"
+ },
+ {
+  "file": "js/ui/topbar.js",
+  "old": "aria-label=\"${esc(d.name)}: ${esc(value)}. Open the report\"",
+  "new": "aria-label=\"${esc(d.name)}: ${esc(value)}. 보고서 열기\""
+ },
+ {
+  "file": "js/ui/topbar.js",
+  "old": "`Turn <b>${esc(nation.year ?? \"\")}</b>",
+  "new": "`턴 <b>${esc(nation.year ?? \"\")}</b>"
+ },
+ {
+  "file": "js/ui/cityPanel.js",
+  "old": "title=\"Open ${esc(w.raw.states[i].name)}\"",
+  "new": "title=\"${esc(w.raw.states[i].name)} 열기\""
+ },
+ {
+  "file": "js/ui/cityPanel.js",
+  "old": "title=\"National capital\"",
+  "new": "title=\"수도\""
+ },
+ {
+  "file": "js/ui/cityPanel.js",
+  "old": "{ title: \"Yields\", html:",
+  "new": "{ title: \"산출\", html:"
+ },
+ {
+  "file": "js/ui/cityPanel.js",
+  "old": "{ title: \"Amenities &amp; Housing\", html:",
+  "new": "{ title: \"생활·주거\", html:"
+ },
+ {
+  "file": "js/ui/cityPanel.js",
+  "old": "{ title: \"Districts · where people work\", html:",
+  "new": "{ title: \"지구 · 산업별 취업자\", html:"
+ },
+ {
+  "file": "js/ui/cityPanel.js",
+  "old": "foot: `Source: ${esc(nation.vintage)}",
+  "new": "foot: `출처: ${esc(nation.vintage)}"
+ },
+ {
+  "file": "js/ui/statePanel.js",
+  "old": "st.name || geo.name || \"State\";",
+  "new": "st.name || geo.name || \"시도\";"
+ },
+ {
+  "file": "js/ui/statePanel.js",
+  "old": "`<p class=\"muted\">No metro or micro areas in this state's data.</p>`",
+  "new": "`<p class=\"muted\">이 시도에는 데이터상 도시가 없습니다.</p>`"
+ },
+ {
+  "file": "js/ui/statePanel.js",
+  "old": "{ title: \"Yields · rank among states\", html:",
+  "new": "{ title: \"산출 · 시도 순위\", html:"
+ },
+ {
+  "file": "js/ui/statePanel.js",
+  "old": "{ title: \"Amenities &amp; Housing\", html:",
+  "new": "{ title: \"생활·주거\", html:"
+ },
+ {
+  "file": "js/ui/statePanel.js",
+  "old": "{ title: \"Top industries · where people work\", html:",
+  "new": "{ title: \"주요 산업 · 취업자 기준\", html:"
+ },
+ {
+  "file": "js/ui/statePanel.js",
+  "old": "{ title: \"Biggest cities\", html: cityRows }",
+  "new": "{ title: \"큰 도시\", html: cityRows }"
+ },
+ {
+  "file": "js/ui/statePanel.js",
+  "old": "{ title: \"Data\", html: `<p class=\"muted\">State statistics are not in this data build (states.json is missing).</p>` }",
+  "new": "{ title: \"데이터\", html: `<p class=\"muted\">이 데이터 빌드에는 시도 통계가 없습니다 (states.json 없음).</p>` }"
+ },
+ {
+  "file": "js/ui/statePanel.js",
+  "old": "foot: `Source: ${esc(nation.vintage)}",
+  "new": "foot: `출처: ${esc(nation.vintage)}"
+ },
+ {
+  "file": "js/ui/infoPanel.js",
+  "old": "<div class=\"rank\" title=\"Rank among the ${rankOf} mapped states (1 = largest)\">#${r} of ${rankOf}</div>",
+  "new": "<div class=\"rank\" title=\"지도의 ${rankOf}개 시도 중 순위 (1 = 가장 큼)\">${r}위 / ${rankOf}</div>"
+ },
+ {
+  "file": "js/ui/infoPanel.js",
+  "old": "`<span class=\"cmp ${cls}\">${arrow} US ${fmt(nv)}</span>`",
+  "new": "`<span class=\"cmp ${cls}\">${arrow} 전국 ${fmt(nv)}</span>`"
+ },
+ {
+  "file": "js/ui/infoPanel.js",
+  "old": "\"😐\", \"Unemployment\",",
+  "new": "\"😐\", \"실업률\","
+ },
+ {
+  "file": "js/ui/infoPanel.js",
+  "old": "\"💵\", \"Median household income\",",
+  "new": "\"💵\", \"가구 소득 중앙값\","
+ },
+ {
+  "file": "js/ui/infoPanel.js",
+  "old": "\"🏠\", \"Median home value\",",
+  "new": "\"🏠\", \"주택 가격 중앙값\","
+ },
+ {
+  "file": "js/ui/infoPanel.js",
+  "old": "\"🔑\", \"Median gross rent / mo\",",
+  "new": "\"🔑\", \"월 임대료 중앙값\","
+ },
+ {
+  "file": "js/ui/infoPanel.js",
+  "old": "\"⚖️\", \"Rent ÷ income\",",
+  "new": "\"⚖️\", \"임대료 ÷ 소득\","
+ },
+ {
+  "file": "js/ui/infoPanel.js",
+  "old": "`<p class=\"muted\">No industry data.</p>`",
+  "new": "`<p class=\"muted\">산업 데이터가 없습니다.</p>`"
+ },
+ {
+  "file": "js/ui/infoPanel.js",
+  "old": "`Share of jobs is ${lq.toFixed(1)}× the national share`",
+  "new": "`일자리 비중이 전국 비중의 ${lq.toFixed(1)}배`"
+ },
+ {
+  "file": "js/ui/infoPanel.js",
+  "old": "`<span class=\"cmp\">${money(o.gdp / o.population)} per person</span>`",
+  "new": "`<span class=\"cmp\">1인당 ${money(o.gdp / o.population)}</span>`"
+ },
+ {
+  "file": "js/ui/infoPanel.js",
+  "old": ": \"the last few years\";",
+  "new": ": \"최근 몇 년\";"
+ },
+ {
+  "file": "js/ui/infoPanel.js",
+  "old": "`Population change ${period}, ${p(o.growth)}${us}`",
+  "new": "`인구 변화 ${period}: ${p(o.growth)}${us}`"
+ },
+ {
+  "file": "js/ui/infoPanel.js",
+  "old": "<span class=\"since\">since ${yrs[0]}</span>",
+  "new": "<span class=\"since\">${yrs[0]}년 이후</span>"
+ },
+ {
+  "file": "js/ui/infoPanel.js",
+  "old": "<b>${int(o.population)}</b> people · ${int(o.employed)} employed${extra}</div>`",
+  "new": "<b>${int(o.population)}</b>명${o.employed != null ? ` · 취업자 ${int(o.employed)}명` : \"\"}${extra}</div>`"
+ },
+ {
+  "file": "js/ui/infoPanel.js",
+  "old": "`${spec.kind === \"state\" ? \"State\" : \"City\"}: ${spec.title}`",
+  "new": "`${spec.kind === \"state\" ? \"시도\" : \"도시\"}: ${spec.title}`"
+ },
+ {
+  "file": "js/ui/infoPanel.js",
+  "old": "aria-label=\"Close panel (Esc)\" title=\"Close (Esc)\"",
+  "new": "aria-label=\"패널 닫기 (Esc)\" title=\"닫기 (Esc)\""
+ },
+ {
+  "file": "js/ui/infoPanel.js",
+  "old": "<div class=\"cp-kind\">${spec.kind === \"state\" ? \"State\" : \"City\"}</div>",
+  "new": "<div class=\"cp-kind\">${spec.kind === \"state\" ? \"시도\" : \"도시\"}</div>"
+ },
+ {
+  "file": "js/ui/infoPanel.js",
+  "old": "<a href=\"#\" data-pedia>Almanac ›</a>",
+  "new": "<a href=\"#\" data-pedia>연감 ›</a>"
+ },
+ {
+  "file": "js/ui/tooltip.js",
+  "old": "<span class=\"muted\">· ${popShort(city.population)} people</span>",
+  "new": "<span class=\"muted\">· 인구 ${popShort(city.population)}</span>"
+ },
+ {
+  "file": "js/ui/tooltip.js",
+  "old": "<span class=\"muted\">· ${int(-raw.elev[i])} m deep</span>",
+  "new": "<span class=\"muted\">· 수심 ${int(-raw.elev[i])} m</span>"
+ },
+ {
+  "file": "js/ui/tooltip.js",
+  "old": "|| \"Water\")}</b>",
+  "new": "|| \"물\")}</b>"
+ },
+ {
+  "file": "js/ui/tooltip.js",
+  "old": "|| (relief ?? \"Land\");",
+  "new": "|| (relief ?? \"육지\");"
+ },
+ {
+  "file": "js/ui/tooltip.js",
+  "old": "    const county = raw.county[i] >= 0 ? raw.counties[raw.county[i]].name + \", \" : \"\";\n    lines.push(`${esc(county)}${esc(raw.states[o].name)}`);",
+  "new": "    const county = raw.county[i] >= 0 ? \" \" + raw.counties[raw.county[i]].name : \"\";\n    lines.push(`${esc(raw.states[o].name)}${esc(county)}`);"
+ },
+ {
+  "file": "js/ui/tooltip.js",
+  "old": "<span class=\"muted\">Beyond the borders (not mapped)</span>",
+  "new": "<span class=\"muted\">국경 밖 (지도에 없음)</span>"
+ },
+ {
+  "file": "js/ui/tooltip.js",
+  "old": "<span class=\"muted\">+${res.length - 4} more</span>",
+  "new": "<span class=\"muted\">외 ${res.length - 4}개</span>"
+ },
+ {
+  "file": "js/ui/tooltip.js",
+  "old": "<span class=\"muted\">Click to open the city</span>",
+  "new": "<span class=\"muted\">클릭하면 도시가 열립니다</span>",
+  "all": true
+ },
+ {
+  "file": "js/ui/tooltip.js",
+  "old": "<span class=\"muted\">Click to open ${esc(raw.states[o].name)}</span>",
+  "new": "<span class=\"muted\">클릭하면 ${esc(raw.states[o].name)} 정보가 열립니다</span>"
+ },
+ {
+  "file": "js/ui/lenses.js",
+  "old": "\"no data\"",
+  "new": "\"데이터 없음\"",
+  "all": true
+ },
+ {
+  "file": "js/ui/lenses.js",
+  "old": "return v.toFixed(0) + \" min\";",
+  "new": "return v.toFixed(0) + \"분\";"
+ },
+ {
+  "file": "js/ui/lenses.js",
+  "old": "return v.toFixed(1) + \" yrs\";",
+  "new": "return v.toFixed(1) + \"년\";"
+ },
+ {
+  "file": "js/ui/lenses.js",
+  "old": "emoji: \"🗺️\", name: \"Terrain\" };",
+  "new": "emoji: \"🗺️\", name: \"지형\" };"
+ },
+ {
+  "file": "js/ui/lenses.js",
+  "old": "${l.id ? \" lens\" : \" (no lens)\"}",
+  "new": "${l.id ? \" 렌즈\" : \" (렌즈 없음)\"}"
+ },
+ {
+  "file": "js/ui/lenses.js",
+  "old": "<span>${inRow ? \"Lenses\" : esc(active.name)}</span>",
+  "new": "<span>${inRow ? \"렌즈\" : esc(active.name)}</span>"
+ },
+ {
+  "file": "js/ui/lenses.js",
+  "old": "moreBtn.title = \"All lenses (L cycles)\";",
+  "new": "moreBtn.title = \"모든 렌즈 (L로 차례로 바꾸기)\";"
+ },
+ {
+  "file": "js/ui/lenses.js",
+  "old": "groups.push({ id: \"__other\", name: \"Other\" });",
+  "new": "groups.push({ id: \"__other\", name: \"기타\" });"
+ },
+ {
+  "file": "js/ui/lenses.js",
+  "old": "<div class=\"lp-head\"><span>Choose a lens</span><button class=\"icon-btn lp-close\" aria-label=\"Close lens picker\">",
+  "new": "<div class=\"lp-head\"><span>렌즈 선택</span><button class=\"icon-btn lp-close\" aria-label=\"렌즈 선택 닫기\">"
+ },
+ {
+  "file": "js/ui/lenses.js",
+  "old": "{ id: \"base\", name: \"Base map\", icon: \"terrain\" }",
+  "new": "{ id: \"base\", name: \"기본 지도\", icon: \"terrain\" }"
+ },
+ {
+  "file": "js/ui/lenses.js",
+  "old": "(${counts[k]} hexes)",
+  "new": "(헥스 ${counts[k]}개)"
+ },
+ {
+  "file": "js/ui/lenses.js",
+  "old": "aria-label=\"Show the full legend\" title=\"Details\"",
+  "new": "aria-label=\"범례 전체 보기\" title=\"자세히\"",
+  "all": true
+ },
+ {
+  "file": "js/ui/lenses.js",
+  "old": "aria-label=\"Turn the lens off (back to terrain)\" title=\"Back to terrain\"",
+  "new": "aria-label=\"렌즈 끄기 (지형으로)\" title=\"지형으로\"",
+  "all": true
+ },
+ {
+  "file": "js/ui/lenses.js",
+  "old": "aria-label=\"${esc(l.name)} categories: click one to show only it\"",
+  "new": "aria-label=\"${esc(l.name)} 분류: 하나를 클릭하면 그 분류만 표시\""
+ },
+ {
+  "file": "js/ui/lenses.js",
+  "old": "Click a category to show only it",
+  "new": "분류를 클릭하면 그 분류만 표시합니다",
+  "all": true
+ },
+ {
+  "file": "js/ui/lenses.js",
+  "old": "`Showing only ${l.categories[picked].name}`",
+  "new": "`${l.categories[picked].name}만 표시 중`"
+ },
+ {
+  "file": "js/ui/lenses.js",
+  "old": "`<span class=\"hib good\">▲ Higher is better</span>`",
+  "new": "`<span class=\"hib good\">▲ 높을수록 좋음</span>`"
+ },
+ {
+  "file": "js/ui/lenses.js",
+  "old": "`<span class=\"hib bad\">▲ Higher is worse</span>`",
+  "new": "`<span class=\"hib bad\">▲ 높을수록 나쁨</span>`"
+ },
+ {
+  "file": "js/ui/lenses.js",
+  "old": "aria-label=\"Highlight a range of ${esc(l.name)} values. Hover or drag; arrow keys move the highlight, Escape clears it.\"",
+  "new": "aria-label=\"${esc(l.name)} 값 범위 강조. 마우스를 올리거나 드래그하세요. 화살표 키로 강조 범위를 옮기고 Esc로 지웁니다.\""
+ },
+ {
+  "file": "js/ui/lenses.js",
+  "old": "Hover or drag the scale to show only that range",
+  "new": "눈금 위에 마우스를 올리거나 드래그하면 그 범위만 표시합니다",
+  "all": true
+ },
+ {
+  "file": "js/ui/lenses.js",
+  "old": "? \"all values\"",
+  "new": "? \"모든 값\""
+ },
+ {
+  "file": "js/ui/lenses.js",
+  "old": "hint.textContent = `Showing only ${txt}`;",
+  "new": "hint.textContent = `${txt}만 표시 중`;"
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "const TOP = 8;\n",
+  "new": "const TOP = 8;\nconst man = (n) => `${(n / 1e4).toLocaleString(\"ko-KR\")}만`; // 250000 → \"25만\"\n"
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "  population: [{ id: \"people\", label: \"People\" }],\n  gold: [{ id: \"economy\", label: \"Economy\" }],\n  food: [{ id: \"land\", label: \"Land\" }, { id: \"economy\", label: \"Economy (farming)\", industry: \"agriculture\" }],\n  production: [{ id: \"economy\", label: \"Economy (manufacturing)\", industry: \"manufacturing\" }, { id: \"energy\", label: \"Energy & Resources\" }],\n  science: [{ id: \"knowledge\", label: \"Knowledge\" }],\n  culture: [{ id: \"economy\", label: \"Economy (arts)\", industry: \"arts\" }],\n  unemployment: [{ id: \"prosperity\", label: \"Prosperity\" }],",
+  "new": "  population: [{ id: \"people\", label: \"사람\" }],\n  gold: [{ id: \"economy\", label: \"경제\" }],\n  food: [{ id: \"land\", label: \"국토\" }, { id: \"economy\", label: \"경제 (농업)\", industry: \"agriculture\" }],\n  production: [{ id: \"economy\", label: \"경제 (제조업)\", industry: \"manufacturing\" }, { id: \"energy\", label: \"에너지·자원\" }],\n  science: [{ id: \"knowledge\", label: \"지식\" }],\n  culture: [{ id: \"economy\", label: \"경제 (예술)\", industry: \"arts\" }],\n  unemployment: [{ id: \"prosperity\", label: \"번영·주거\" }],"
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "key: \"population\", label: \"Population\", name: \"Population\",",
+  "new": "key: \"population\", label: \"인구\", name: \"인구\","
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "description: \"Residents (ACS B01003).\",",
+  "new": "description: \"주민 수.\","
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "key: \"unemployment\", label: \"Unemployment\", name: \"Unemployment rate\",",
+  "new": "key: \"unemployment\", label: \"실업률\", name: \"실업률\","
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "description: \"Unemployed ÷ civilian labour force (ACS B23025).\",",
+  "new": "description: \"실업자 ÷ 경제활동인구.\","
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "(k === \"government\" ? \"Government\" : k)",
+  "new": "(k === \"government\" ? \"정부\" : k)"
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "  const label = hasDC ? \"States & DC\" : \"States\";\n  if (!st.length || gap < 0.001) return { label, note: \"\" };\n  const missing = [[\"AK\", \"Alaska\"], [\"HI\", \"Hawaii\"]].filter(([a]) => !abbrs.has(a)).map(([, name]) => name);\n  const outside = missing.length ? missing.join(\" and \") : `${compact(n.population - sum)} residents`;\n  const what = `${st.length - (hasDC ? 1 : 0)} states on the map${hasDC ? \" + DC\" : \"\"}`;\n  return {\n    label, inMap: `${hasDC ? \"Map states & DC\" : \"Map states\"}`,\n    note: `Ranks the ${what}; ${outside} ${missing.length > 1 ? \"are\" : \"is\"} in the U.S. total but not ranked.`,\n  };",
+  "new": "  const label = \"시도\";\n  if (!st.length || gap < 0.001) return { label, note: \"\" };\n  return {\n    label, inMap: \"지도의 시도\",\n    note: `지도에 있는 ${st.length}개 시도의 순위입니다. 인구 ${compact(n.population - sum)}명은 전국 합계에는 들어 있지만 순위에는 없습니다.`,\n  };"
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "const since = yrs ? ` since ${yrs[0]}` : \"\";",
+  "new": "const since = yrs ? ` (${yrs[0]}년 이후)` : \"\";"
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "rep.context.push(`${signedPct(n.growth)}${since} (Census population estimates)`);",
+  "new": "rep.context.push(`${signedPct(n.growth)}${since}`);"
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "rep.context.push(`${compact(n.employed)} employed, ${pct(emp)} of residents`);",
+  "new": "rep.context.push(`취업자 ${compact(n.employed)}명, 주민의 ${pct(emp)}`);"
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "groups.push({ title: `Fastest-growing ${what}`, rows: top.map((x) => row(x)) });",
+  "new": "groups.push({ title: `가장 빠르게 성장한 ${what}`, rows: top.map((x) => row(x)) });"
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "? `Shrinking ${what}` : `Slowest-growing ${what}`,",
+  "new": "? `인구가 줄어든 ${what}` : `가장 느리게 성장한 ${what}`,"
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "extremes(sorted(st, g), \"states\");",
+  "new": "extremes(sorted(st, g), \"시도\");"
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "extremes(sorted(metros, g, METRO_MIN), `metros (${compact(METRO_MIN)}+)`);",
+  "new": "extremes(sorted(metros, g, METRO_MIN), `도시 (${man(METRO_MIN)} 명 이상)`);"
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "title: yrs ? `Population change ${yrs[0]}–${yrs[1]}` : \"Population change\",",
+  "new": "title: yrs ? `인구 변화 ${yrs[0]}–${yrs[1]}` : \"인구 변화\","
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "{ id: \"abs\", label: \"Largest\", states: rank(st, (o) => o.population)",
+  "new": "{ id: \"abs\", label: \"많은 순\", states: rank(st, (o) => o.population)"
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "id: \"rel\", label: \"Fastest growing\", hint: `Population change${since}; metros of ${compact(METRO_MIN)}+ people.`,",
+  "new": "id: \"rel\", label: \"성장률 순\", hint: `인구 변화${since}. 도시는 인구 ${man(METRO_MIN)} 명 이상만 셉니다.`,"
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "rep.context.push(`About 1 in ${Math.round(1 / n.unemployment)} people in the labour force is out of work`);",
+  "new": "rep.context.push(`경제활동인구 약 ${Math.round(1 / n.unemployment)}명 중 1명이 실업 상태입니다`);"
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "rep.context.push(`${rep.scope.note ? rep.scope.inMap : rep.scope.label} range from ${pct(ss.at(-1).v)} to ${pct(ss[0].v)}`);",
+  "new": "rep.context.push(`${rep.scope.note ? rep.scope.inMap : rep.scope.label}별 범위: ${pct(ss.at(-1).v)} ~ ${pct(ss[0].v)}`);"
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "[row(\"Highest\", list[0]), row(\"Median\", list[Math.floor(list.length / 2)]), row(\"Lowest\", list.at(-1))]",
+  "new": "[row(\"최고\", list[0]), row(\"중앙값\", list[Math.floor(list.length / 2)]), row(\"최저\", list.at(-1))]"
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "groups.push({ title: `Large metros (${compact(BIG_METRO_MIN)}+)`, rows: mRows });",
+  "new": "groups.push({ title: `대도시 (${man(BIG_METRO_MIN)} 명 이상)`, rows: mRows });"
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "rep.breakdown = { title: \"Spread\", note: rep.scope.note, groups };",
+  "new": "rep.breakdown = { title: \"분포\", note: rep.scope.note, groups };"
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "const hint = `Metros of ${compact(BIG_METRO_MIN)}+ people.`;",
+  "new": "const hint = `도시는 인구 ${man(BIG_METRO_MIN)} 명 이상만 셉니다.`;"
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "{ id: \"abs\", label: \"Highest\", hint,",
+  "new": "{ id: \"abs\", label: \"높은 순\", hint,"
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "{ id: \"rel\", label: \"Lowest\", hint,",
+  "new": "{ id: \"rel\", label: \"낮은 순\", hint,"
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "? `${n.gdp_year} GDP ÷ ${popYear} residents` : \"GDP ÷ residents\";",
+  "new": "? `${n.gdp_year}년 GDP ÷ ${popYear}년 주민 수` : \"GDP ÷ 주민 수\";"
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "rep.context.push(`${money(pp)} per person (${years})`);",
+  "new": "rep.context.push(`1인당 ${money(pp)} (${years})`);"
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "rep.context.push(`Year ${n.gdp_year}, current dollars`);",
+  "new": "rep.context.push(`${n.gdp_year}년, 경상 달러`);"
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "rep.breakdown = { title: \"GDP by industry\",",
+  "new": "rep.breakdown = { title: \"산업별 GDP\","
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "{ id: \"abs\", label: \"Largest GDP\",",
+  "new": "{ id: \"abs\", label: \"GDP 큰 순\","
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "id: \"rel\", label: \"Per person\", hint: `${years}; metros of ${compact(METRO_MIN)}+ people.`,",
+  "new": "id: \"rel\", label: \"1인당\", hint: `${years}. 도시는 인구 ${man(METRO_MIN)} 명 이상만 셉니다.`,"
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "rep.context.push(`${pct(nShare)} of the ${compact(n.employed)} employed`);",
+  "new": "rep.context.push(`취업자 ${compact(n.employed)}명 중 ${pct(nShare)}`);"
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "rep.context.push(`${Math.round(per1k * 1000)} per 1,000 residents`);",
+  "new": "rep.context.push(`주민 1,000명당 ${Math.round(per1k * 1000)}명`);"
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "rep.context.push(`${inds.length > 1 ? \"These industries produce\" : \"The industry produces\"} ${money(sum)} of GDP (${pct(sum / n.gdp)}${n.gdp_year ? `, ${n.gdp_year}` : \"\"})`);",
+  "new": "rep.context.push(`${inds.length > 1 ? \"이 산업들의\" : \"이 산업의\"} GDP: ${money(sum)} (전체의 ${pct(sum / n.gdp)}${n.gdp_year ? `, ${n.gdp_year}년` : \"\"})`);"
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "`${rep.source} (workers); `",
+  "new": "`${rep.source} (종사자); `"
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "`${pct(s)} of all jobs`",
+  "new": "`전체 일자리의 ${pct(s)}`"
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "rep.breakdown = { title: \"Workers by industry\", note: \"Employed residents, where they live.\", groups: [{ rows }] };",
+  "new": "rep.breakdown = { title: \"산업별 종사자\", note: \"사는 곳 기준 취업 주민입니다.\", groups: [{ rows }] };"
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "return s != null ? `${pct(s)} of jobs` : \"\";",
+  "new": "return s != null ? `일자리의 ${pct(s)}` : \"\";"
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "{ id: \"abs\", label: \"Most workers\",",
+  "new": "{ id: \"abs\", label: \"종사자 많은 순\","
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "      id: \"rel\", label: \"Specialisation\",\n      hint: `Share of the area's employed in ${def.label.toLowerCase()} jobs ÷ the U.S. share (${pct(nShare)}); metros of ${compact(METRO_MIN)}+ people.`,",
+  "new": "      id: \"rel\", label: \"특화도\",\n      hint: `지역 취업자 중 ${def.label} 일자리 비중 ÷ 전국 비중(${pct(nShare)}). 도시는 인구 ${man(METRO_MIN)} 명 이상만 셉니다.`,"
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "${expanded ? \"Show fewer\" : `Show all ${all.length}`}",
+  "new": "${expanded ? \"접기\" : `${all.length}개 모두 보기`}"
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "`<p class=\"muted yr-empty\">No data.</p>`",
+  "new": "`<p class=\"muted yr-empty\">데이터가 없습니다.</p>`"
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "const tip = `Open ${r.name}${r.exact && r.exact !== r.text ? ` (${r.exact})` : \"\"}`;",
+  "new": "const tip = `${r.name} 열기${r.exact && r.exact !== r.text ? ` (${r.exact})` : \"\"}`;"
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "<div class=\"yr-kind\">National report</div>",
+  "new": "<div class=\"yr-kind\">전국 보고서</div>"
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "aria-label=\"Close report (Esc)\" title=\"Close (Esc)\"",
+  "new": "aria-label=\"보고서 닫기 (Esc)\" title=\"닫기 (Esc)\""
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "<div class=\"yr-src\">Source: ${esc(rep.source)}</div>",
+  "new": "<div class=\"yr-src\">출처: ${esc(rep.source)}</div>"
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "<h3>Leaderboards</h3>",
+  "new": "<h3>순위표</h3>"
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "aria-label=\"Areas\"",
+  "new": "aria-label=\"지역\""
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "${hasStates ? \"\" : \"disabled\"}>States</button>",
+  "new": "${hasStates ? \"\" : \"disabled\"}>시도</button>"
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "${hasMetros ? \"\" : \"disabled\"}>Metros</button>",
+  "new": "${hasMetros ? \"\" : \"disabled\"}>도시</button>"
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "aria-label=\"Ranking\"",
+  "new": "aria-label=\"순위 기준\""
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "<p class=\"yr-note yr-lens-note\">Related measure, not this total: ",
+  "new": "<p class=\"yr-note yr-lens-note\">이 합계가 아니라 관련 지표입니다: "
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "Related map: ${esc(rep.lens.name)} lens</button>",
+  "new": "관련 지도: ${esc(rep.lens.name)} 렌즈</button>"
+ },
+ {
+  "file": "js/ui/yieldReport.js",
+  "old": "title=\"Open the ${esc(a.label.replace(/ \\(.*\\)$/, \"\"))} advisor: charts, tables and the map linked together\">${icon(\"g-people\", \"👥\", { size: 14 })}Open advisor: ${esc(a.label)}</button>",
+  "new": "title=\"${esc(a.label.replace(/ \\(.*\\)$/, \"\"))} 고문 열기: 차트, 표, 지도가 서로 연결됩니다\">${icon(\"g-people\", \"👥\", { size: 14 })}고문 열기: ${esc(a.label)}</button>"
+ },
+ {
+  "file": "js/ui/pedia.js",
+  "old": "const CATEGORY = { energy: \"Energy\", mineral: \"Minerals\", agri: \"Agriculture\" };",
+  "new": "const CATEGORY = { energy: \"에너지\", mineral: \"광물\", agri: \"농업\" };\n// Page names stay the keys (pedia.open(\"Yields\") elsewhere); these are the labels shown in the nav.\nconst PAGE_LABEL = { \"About this map\": \"이 지도에 대해\", Yields: \"산출\", States: \"시도\", Terrain: \"지형\", Lenses: \"렌즈\", Resources: \"자원\", Sources: \"출처\" };"
+ },
+ {
+  "file": "js/ui/pedia.js",
+  "old": "${h2(\"pedia\", \"📖\", \"About this map\")}",
+  "new": "${h2(\"pedia\", \"📖\", \"이 지도에 대해\")}"
+ },
+ {
+  "file": "js/ui/pedia.js",
+  "old": "넣었습니다. Nothing is invented: every tile, city and\n      number comes from public data, listed under <i>Sources</i>.</p>\n      <h4>How it's built</h4>",
+  "new": "넣었습니다. 지어낸 것은 없습니다. 모든 타일, 도시,\n      수치는 공개 데이터에서 왔으며 <i>출처</i> 페이지에 정리돼 있습니다.</p>\n      <h4>만든 방법</h4>"
+ },
+ {
+  "file": "js/ui/pedia.js",
+  "old": "축척 조정) and cut into ${data.world.grid.cols}",
+  "new": "축척 조정) ${data.world.grid.cols}"
+ },
+ {
+  "file": "js/ui/pedia.js",
+  "old": "      Terrain comes from elevation samples inside each hex.</p>",
+  "new": "      지형은 각 헥스 안의 고도 표본으로 정합니다.</p>"
+ },
+ {
+  "file": "js/ui/pedia.js",
+  "old": "      <p><b>Cities</b> are the metropolitan and micropolitan areas published in the ACS 1-year estimates (the Census Bureau\n      includes areas of roughly 65,000+ people, so a few now fall slightly below that), placed at their principal city. Their numbers cover the whole metro area, not just the city proper.</p>\n      <h4>Controls</h4>\n      <p>Drag or arrow keys / WASD to pan · scroll, +/– or double-click to zoom · click a city or a state to open it ·\n      / or ⌘K to search · L to cycle lenses · R to show or hide resources · ? for all shortcuts · Esc to close.</p>\n      <p>The address bar always holds a link to what you're looking at (lens, selection and view); use <i>Share</i> to copy it\n      or to download a picture.</p>`,",
+  "new": "      <p><b>도시</b>는 GeoNames에 실린 인구 5만 명 이상의 장소를 시·군 단위로 묶은 것입니다. 시·군마다 인구가 가장 많은\n      장소의 위치와 인구를 씁니다.</p>\n      <h4>조작법</h4>\n      <p>드래그 또는 화살표 키 / WASD로 이동 · 스크롤, +/– 또는 더블클릭으로 확대·축소 · 도시나 시도를 클릭해 열기 ·\n      / 또는 ⌘K로 검색 · L로 렌즈 바꾸기 · R로 자원 보이기/숨기기 · ?로 전체 단축키 보기 · Esc로 닫기.</p>\n      <p>주소창에는 언제나 지금 보고 있는 화면(렌즈, 선택, 시점)의 링크가 들어 있습니다. <i>공유</i>로 링크를 복사하거나\n      그림을 내려받을 수 있습니다.</p>`,"
+ },
+ {
+  "file": "js/ui/pedia.js",
+  "old": "      ${h2(\"y-production\", \"⚙️\", \"Yields\")}\n      <p>Civilization's yields mapped onto real measures. Job-based yields count <i>residents</i> employed in an industry\n      (where workers live, not where they work). <b>Gold is GDP</b>: output per year, counted where the work is done.</p>",
+  "new": "      ${h2(\"y-production\", \"⚙️\", \"산출\")}\n      <p>문명 게임의 산출을 실제 지표에 대응시켰습니다. 일자리 기반 산출은 해당 산업에 종사하는 <i>주민</i> 수입니다\n      (일하는 곳이 아니라 사는 곳 기준). <b>금은 GDP</b>로, 일한 곳 기준으로 센 연간 생산액입니다.</p>"
+ },
+ {
+  "file": "js/ui/pedia.js",
+  "old": "      <h4>Amenities &amp; housing</h4>\n      <p>Unemployment = unemployed ÷ civilian labour force (B23025). Rent ÷ income = median gross rent × 12 ÷ median household\n      income: a rough affordability signal, not a household-level burden rate.</p>`,",
+  "new": "      <h4>생활·주거</h4>\n      <p>실업률 = 실업자 ÷ 경제활동인구. 임대료 ÷ 소득 = 월 임대료 중앙값 × 12 ÷ 가구 소득 중앙값으로, 대략적인\n      주거비 부담 신호이며 가구 단위 부담률은 아닙니다.</p>`,"
+ },
+ {
+  "file": "js/ui/pedia.js",
+  "old": "      ${h2(\"terrain\", \"🗺️\", \"States\")}\n      <p>Click any land hex without a city to open its state. A state's numbers are the state totals and medians from the\n      same tables as the cities (${esc(data.nation.vintage)}${data.nation.gdp_vintage ? `; GDP from ${esc(data.nation.gdp_vintage)}` : \"\"}),\n      not the sum of its cities, so rural areas count too.</p>",
+  "new": "      ${h2(\"terrain\", \"🗺️\", \"시도\")}\n      <p>도시가 없는 육지 헥스를 클릭하면 그 시도가 열립니다. 시도의 수치는 도시와 같은 출처(${esc(data.nation.vintage)}${data.nation.gdp_vintage ? `; GDP: ${esc(data.nation.gdp_vintage)}` : \"\"})의\n      시도 전체 값입니다. 도시들의 합이 아니므로 농촌 지역도 들어갑니다.</p>"
+ },
+ {
+  "file": "js/ui/pedia.js",
+  "old": "      <p>Metro areas that cross state lines (New York–Newark, Kansas City, Philadelphia…) are listed under every state they\n      touch, with their whole-metro numbers.</p>\n      ${data.states ? \"\" : `<p class=\"muted\">This data build has no states.json, so state panels show names and cities only.</p>`}`,",
+  "new": "      <p>여러 시도에 걸친 도시는 걸친 시도마다 표시하며, 도시 전체의 수치를 씁니다.</p>\n      ${data.states ? \"\" : `<p class=\"muted\">이 데이터 빌드에는 states.json이 없어 시도 패널에 이름과 도시만 나옵니다.</p>`}`,"
+ },
+ {
+  "file": "js/ui/pedia.js",
+  "old": "      ${h2(\"terrain\", \"🗺️\", \"Terrain\")}",
+  "new": "      ${h2(\"terrain\", \"🗺️\", \"지형\")}"
+ },
+ {
+  "file": "js/ui/pedia.js",
+  "old": "평균입니다. Relief comes from the mean elevation and roughness\n      (standard deviation) of those samples; shading comes from elevation differences with neighbouring hexes, lit from the\n      north-west.</p>\n      <h4>${icon(\"l-forest\", \"🌲\", { size: 16 })} Land cover</h4>",
+  "new": "평균입니다. 기복은 그 표본들의 거칠기(고도 표준편차)로\n      정하며 기준은 아래 표에 있습니다. 음영은 이웃 헥스와의 고도 차이로 정하고, 빛은 북서쪽에서\n      비춥니다.</p>\n      <h4>${icon(\"l-forest\", \"🌲\", { size: 16 })} 토지 피복</h4>"
+ },
+ {
+  "file": "js/ui/pedia.js",
+  "old": "        ? `<p>The base colour of each hex is its dominant land-cover group: the largest group among the land samples inside it.\n           Small symbols show the mix: trees scale with the forest share, and fields, reeds, shrubs and grass tufts mark farmland,\n           wetland, scrub and grassland.</p>",
+  "new": "        ? `<p>각 헥스의 바탕색은 주된 토지 피복 분류, 곧 헥스 안 육지 표본에서 가장 많은 분류입니다.\n           작은 기호는 섞인 정도를 보여 줍니다. 나무는 숲 비율에 따라 많아지고, 밭·갈대·관목·풀포기는 각각 농경지,\n           습지, 관목지, 초지를 나타냅니다.</p>"
+ },
+ {
+  "file": "js/ui/pedia.js",
+  "old": ": `<p class=\"muted\">This data build has no land-cover layer yet; land is coloured by elevation.</p>`}\n      <h4>Relief</h4>",
+  "new": ": `<p class=\"muted\">이 데이터 빌드에는 아직 토지 피복 레이어가 없어 육지를 고도에 따라 칠합니다.</p>`}\n      <h4>기복</h4>"
+ },
+ {
+  "file": "js/ui/pedia.js",
+  "old": "{ size: 16 })} Water</h4>",
+  "new": "{ size: 16 })} 물</h4>"
+ },
+ {
+  "file": "js/ui/pedia.js",
+  "old": "      <h4>Beyond the borders</h4>\n      <p class=\"muted\">Foreign land (Canada, Mexico, and in the Caribbean Cuba and the Bahamas) is drawn under a light fog:\n      it is shown for context and not mapped in detail.</p>`;",
+  "new": "      <h4>국경 밖</h4>\n      <p class=\"muted\">대한민국 밖의 땅은 옅은 안개를 씌워 그립니다. 주변을 알아보기 쉽게 보여 줄 뿐 자세히 그리지는\n      않습니다.</p>`;"
+ },
+ {
+  "file": "js/ui/pedia.js",
+  "old": "      ${h2(\"layers\", \"▤\", \"Lenses\")}\n      <p>Lenses recolour the map by one measure, built from county data (${esc(data.lenses.vintage)}). Each hex is sampled\n      at 7 points. A county covering some of them is assumed to cover that share of the hex. Small dense counties that no\n      sample hits (Manhattan, Virginia's independent cities) are added to the hex containing their centre. Income and home\n      value are averaged over the counties in a hex, weighted by population.</p>\n      <p>The legend shows how many hexes fall at each value. Hover or drag on it to show only that range on the map.</p>",
+  "new": "      ${h2(\"layers\", \"▤\", \"렌즈\")}\n      <p>렌즈는 지도를 한 가지 지표로 다시 칠합니다${data.lenses.vintage ? ` (${esc(data.lenses.vintage)})` : \"\"}. 국토 렌즈(토지 피복, 고도)는\n      각 헥스 안의 표본에서 바로 계산합니다. 시군구 통계로 만든 렌즈는 헥스마다 7개 지점(중심 + 6)을 표본으로 삼아,\n      값이 있는 시군구 표본의 평균을 씁니다.</p>\n      <p>범례는 값마다 헥스가 몇 개인지 보여 줍니다. 범례 위에 마우스를 올리거나 드래그하면 그 범위만 지도에 표시합니다.</p>"
+ },
+ {
+  "file": "js/ui/pedia.js",
+  "old": "<span class=\"muted\">Scale: ${esc(l.scale)}, ",
+  "new": "<span class=\"muted\">척도: ${l.scale === \"log\" ? \"로그\" : l.scale === \"linear\" ? \"선형\" : esc(l.scale)}, "
+ },
+ {
+  "file": "js/ui/pedia.js",
+  "old": "l.higher_is === \"good\" ? \" · higher is better\" : l.higher_is === \"bad\" ? \" · higher is worse\" : \"\"",
+  "new": "l.higher_is === \"good\" ? \" · 높을수록 좋음\" : l.higher_is === \"bad\" ? \" · 높을수록 나쁨\" : \"\""
+ },
+ {
+  "file": "js/ui/pedia.js",
+  "old": "return `${h2(\"resources\", \"⛏️\", \"Resources\")}<p class=\"muted\">This data build has no resources layer.</p>`;",
+  "new": "return `${h2(\"resources\", \"⛏️\", \"자원\")}<p class=\"muted\">이 데이터 빌드에는 자원 레이어가 없습니다.</p>`;"
+ },
+ {
+  "file": "js/ui/pedia.js",
+  "old": "      ${h2(\"resources\", \"⛏️\", \"Resources\")}\n      <p>Resources mark the country's biggest power plants, mines and oil &amp; gas fields on the tiles where they are.\n      Only meaningful sites are shown: each type's threshold is in its description. When zoomed out, a hex shows its\n      highest-ranked resource; zoom in to see more. Press <b>R</b> to show or hide them.</p>",
+  "new": "      ${h2(\"resources\", \"⛏️\", \"자원\")}\n      <p>자원은 나라의 큰 발전소, 광산, 유전·가스전을 그 위치의 타일에 표시합니다.\n      의미 있는 곳만 보여 주며, 종류별 기준은 설명에 있습니다. 축소하면 헥스마다 순위가 가장 높은 자원 하나만 보이고,\n      확대하면 더 많이 보입니다. <b>R</b>을 누르면 보이거나 숨깁니다.</p>"
+ },
+ {
+  "file": "js/ui/pedia.js",
+  "old": "<tr><th></th><th>Type</th><th>What counts</th><th>Sites</th></tr>",
+  "new": "<tr><th></th><th>종류</th><th>기준</th><th>개수</th></tr>"
+ },
+ {
+  "file": "js/ui/pedia.js",
+  "old": "<br><span class=\"muted\">value in ${esc(t.unit)}</span>",
+  "new": "<br><span class=\"muted\">값 단위: ${esc(t.unit)}</span>"
+ },
+ {
+  "file": "js/ui/pedia.js",
+  "old": "<br><span class=\"muted\">Source: ${esc(srcName(t.source))}</span>",
+  "new": "<br><span class=\"muted\">출처: ${esc(srcName(t.source))}</span>"
+ },
+ {
+  "file": "js/ui/pedia.js",
+  "old": "${h2(\"pedia\", \"📖\", \"Sources\")}",
+  "new": "${h2(\"pedia\", \"📖\", \"출처\")}"
+ },
+ {
+  "file": "js/ui/pedia.js",
+  "old": "rel=\"noopener\">homepage</a>",
+  "new": "rel=\"noopener\">홈페이지</a>"
+ },
+ {
+  "file": "js/ui/pedia.js",
+  "old": "nav.innerHTML = `<div class=\"hd\">Almanac</div>` + Object.keys(pages).map((p) => `<button data-page=\"${esc(p)}\">${esc(p)}</button>`).join(\"\");",
+  "new": "nav.innerHTML = `<div class=\"hd\">연감</div>` + Object.keys(pages).map((p) => `<button data-page=\"${esc(p)}\">${esc(PAGE_LABEL[p] || p)}</button>`).join(\"\");"
+ },
+ {
+  "file": "js/app/help.js",
+  "old": "  [\"Move\", [\n    [[\"Drag\", \"←↑→↓\", \"WASD\"], \"Pan the map\"],\n    [[\"Scroll\", \"+\", \"–\"], \"Zoom in and out\"],\n    [[\"Double-click\"], \"Zoom in on a spot\"],\n    [[\"Two fingers\"], \"Pinch to zoom, drag to pan (touch)\"],\n    [[\"Minimap\"], \"Click or drag to jump\"],\n  ]],\n  [\"Explore\", [\n    [[\"Click city\"], \"Open the city screen\"],\n    [[\"Click land\"], \"Open that state\"],\n    [[\"/\", `${MOD} K`], \"Search cities and states\"],\n    [[\"L\", \"Shift L\"], \"Next / previous lens\"],\n    [[\"Legend\"], \"Hover or drag the scale to show only that range\"],\n    [[\"R\"], \"Show or hide resources\"],\n  ]],\n  [\"Panels\", [\n    [[\"?\"], \"This help\"],\n    [[\"Esc\"], \"Close help, search, Almanac, then the panel\"],\n  ]],",
+  "new": "  [\"이동\", [\n    [[\"드래그\", \"←↑→↓\", \"WASD\"], \"지도 이동\"],\n    [[\"스크롤\", \"+\", \"–\"], \"확대·축소\"],\n    [[\"더블클릭\"], \"그 지점 확대\"],\n    [[\"두 손가락\"], \"벌리거나 모아 확대·축소, 드래그로 이동 (터치)\"],\n    [[\"미니맵\"], \"클릭하거나 드래그해 그곳으로 이동\"],\n  ]],\n  [\"탐색\", [\n    [[\"도시 클릭\"], \"도시 화면 열기\"],\n    [[\"육지 클릭\"], \"그 시도 열기\"],\n    [[\"/\", `${MOD} K`], \"도시와 시도 검색\"],\n    [[\"L\", \"Shift L\"], \"다음 / 이전 렌즈\"],\n    [[\"범례\"], \"눈금 위에 마우스를 올리거나 드래그해 그 범위만 표시\"],\n    [[\"R\"], \"자원 보이기/숨기기\"],\n  ]],\n  [\"패널\", [\n    [[\"?\"], \"이 도움말\"],\n    [[\"Esc\"], \"도움말, 검색, 연감을 닫고, 그다음 패널 닫기\"],\n  ]],"
+ },
+ {
+  "file": "js/app/help.js",
+  "old": "aria-label=\"Close help\"",
+  "new": "aria-label=\"도움말 닫기\""
+ },
+ {
+  "file": "js/app/help.js",
+  "old": "<span>Controls</span></h2>",
+  "new": "<span>조작법</span></h2>"
+ },
+ {
+  "file": "js/app/help.js",
+  "old": "<p class=\"help-foot\">Every number traces back to public data: open the <b>Almanac</b> for sources.\n      The link in the address bar always reopens this exact view.\n      Source code: ",
+  "new": "<p class=\"help-foot\">모든 수치는 공개 데이터에서 왔습니다. 출처는 <b>연감</b>에서 볼 수 있습니다.\n      주소창의 링크를 열면 언제나 지금 이 화면이 그대로 다시 열립니다.\n      소스 코드: "
+ },
+ {
+  "file": "js/app/search.js",
+  "old": "(input.placeholder = narrow.matches ? \"Search\" : \"Search cities & states\")",
+  "new": "(input.placeholder = narrow.matches ? \"검색\" : \"도시·시도 검색\")"
+ },
+ {
+  "file": "js/app/search.js",
+  "old": "pop: s.population || 0, sub: \"State\", label: s.name });",
+  "new": "pop: s.population || 0, sub: \"시도\", label: s.name });"
+ },
+ {
+  "file": "js/app/search.js",
+  "old": "`<div class=\"sr-empty\">No city or state matches “${esc(input.value.trim())}”</div>`",
+  "new": "`<div class=\"sr-empty\">“${esc(input.value.trim())}”에 맞는 도시나 시도가 없습니다</div>`"
+ },
+ {
+  "file": "js/app/share.js",
+  "old": "const CREDIT = \"Data: Census ACS, BEA, NOAA, USGS/MRLC, EIA, Natural Earth\";",
+  "new": "const CREDIT = \"데이터: 통계청 SGIS, NOAA ETOPO, ESA WorldCover, OpenStreetMap, Natural Earth, GeoNames\";"
+ },
+ {
+  "file": "js/app/share.js",
+  "old": "ctx.fillText(\"A strategy-map atlas of the real economy\", 114, cy + 28);",
+  "new": "ctx.fillText(\"실제 국토를 전략 게임 지도로 그린 지도책\", 114, cy + 28);"
+ },
+ {
+  "file": "js/app/share.js",
+  "old": "ctx.fillText((lens ? lens.name : \"Terrain\").toUpperCase() + (lens ? \" LENS\" : \"\"), mx + 50, cy - 8);",
+  "new": "ctx.fillText((lens ? lens.name : \"지형\").toUpperCase() + (lens ? \" 렌즈\" : \"\"), mx + 50, cy - 8);"
+ },
+ {
+  "file": "js/app/share.js",
+  "old": "ctx.fillText(\"Land cover, relief, rivers and resources\", mx + 50, cy + 16);",
+  "new": "ctx.fillText(\"토지 피복, 기복, 하천, 자원\", mx + 50, cy + 16);"
+ },
+ {
+  "file": "js/app/share.js",
+  "old": "ctx.fillText(sel.kind === \"state\" ? \"STATE\" : \"CITY\", rx, cy - 30);",
+  "new": "ctx.fillText(sel.kind === \"state\" ? \"시도\" : \"도시\", rx, cy - 30);"
+ },
+ {
+  "file": "js/app/share.js",
+  "old": "<div class=\"sp-title\">Share this view</div>",
+  "new": "<div class=\"sp-title\">이 화면 공유</div>"
+ },
+ {
+  "file": "js/app/share.js",
+  "old": "<span>Copy link</span>",
+  "new": "<span>링크 복사</span>"
+ },
+ {
+  "file": "js/app/share.js",
+  "old": "<span>Download image <span class=\"muted\">1600×900 PNG</span></span>",
+  "new": "<span>이미지 내려받기 <span class=\"muted\">1600×900 PNG</span></span>"
+ },
+ {
+  "file": "js/app/share.js",
+  "old": "aria-label=\"Link to this view\"",
+  "new": "aria-label=\"이 화면의 링크\""
+ },
+ {
+  "file": "js/app/share.js",
+  "old": "status.textContent = \"Link copied to the clipboard\";",
+  "new": "status.textContent = \"링크를 클립보드에 복사했습니다\";"
+ },
+ {
+  "file": "js/app/share.js",
+  "old": "opts.onToast?.(\"Link copied\");",
+  "new": "opts.onToast?.(\"링크를 복사했습니다\");"
+ },
+ {
+  "file": "js/app/share.js",
+  "old": "status.textContent = \"Copy this link:\";",
+  "new": "status.textContent = \"이 링크를 복사하세요:\";"
+ },
+ {
+  "file": "js/app/share.js",
+  "old": "status.textContent = \"Drawing the map…\";",
+  "new": "status.textContent = \"지도를 그리는 중…\";"
+ },
+ {
+  "file": "js/app/share.js",
+  "old": "status.textContent = `Saved ${a.download}`;",
+  "new": "status.textContent = `${a.download} 저장됨`;"
+ },
+ {
+  "file": "js/app/share.js",
+  "old": "status.textContent = \"Could not create the image in this browser.\";",
+  "new": "status.textContent = \"이 브라우저에서는 이미지를 만들 수 없습니다.\";"
+ },
+ {
+  "file": "js/app/api.js",
+  "old": "btn.title = \"Map layers: roads, rail, military and more\";",
+  "new": "btn.title = \"지도 레이어: 도로, 철도, 군사 등\";"
+ },
+ {
+  "file": "js/app/api.js",
+  "old": "pop.setAttribute(\"aria-label\", \"Map layers\");",
+  "new": "pop.setAttribute(\"aria-label\", \"지도 레이어\");"
+ },
+ {
+  "file": "js/app/api.js",
+  "old": "btn.setAttribute(\"aria-label\", `Map layers (${nOn} of ${list.length} on)`);",
+  "new": "btn.setAttribute(\"aria-label\", `지도 레이어 (${list.length}개 중 ${nOn}개 켜짐)`);"
+ },
+ {
+  "file": "js/app/api.js",
+  "old": "<span>Map</span>${nOn ?",
+  "new": "<span>지도</span>${nOn ?"
+ },
+ {
+  "file": "js/app/api.js",
+  "old": "`<div class=\"ml-head\">Map layers</div>`",
+  "new": "`<div class=\"ml-head\">지도 레이어</div>`"
+ }
+]

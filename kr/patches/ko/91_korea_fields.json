@@ -1,0 +1,11 @@
+[
+ {"file": "js/ui/infoPanel.js",
+  "old": "    ${statRow(\"l-income\", \"💵\", \"가구 소득 중앙값\", o.median_income, n.median_income, dollars, true)}\n    ${statRow(\"l-home\", \"🏠\", \"주택 가격 중앙값\", o.home_value, n.home_value, dollars, null)}\n    ${statRow(\"l-homeownership\", \"🔑\", \"월 임대료 중앙값\", o.median_rent, n.median_rent, dollars, false)}\n    ${statRow(null, \"⚖️\", \"임대료 ÷ 소득\", o.rent_burden, n.rent_burden, (x) => pct(x), false)}`;",
+  "new": "    ${statRow(\"l-income\", \"💵\", \"근로자 1인당 급여\", o.wage, n.wage, dollars, true)}`;"},
+ {"file": "js/ui/infoPanel.js",
+  "old": "  const total = o.employed || 1;\n  const nTotal = n.employed || 1;",
+  "new": "  // Korean build: jobs are counted at the workplace (사업체노동실태현황), so shares are of their own total\n  const sumJobs = (j) => Object.values(j || {}).reduce((a, b) => a + (b || 0), 0);\n  const total = sumJobs(o.jobs) || o.employed || 1;\n  const nTotal = sumJobs(n.jobs) || n.employed || 1;"},
+ {"file": "js/ui/lenses.js",
+  "old": "  let s = formatLensValue(short, v);",
+  "new": "  let s = formatLensValue(short, v);\n  if (lens.format === \"usd\") s = s.replace(/ 원$/, \"\");"}
+]
