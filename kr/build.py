@@ -516,9 +516,10 @@ def tables():
         {"id": usw.PEAKS, "name": "고산", "rule": "한국에는 해당하는 고산이 없어 쓰지 않습니다."},
     ]
     notes = {
-        "water": "SGIS 행정동 경계와 Natural Earth 1:10m 경계가 휴전선을 따라 정확히 맞지 않습니다. 해수면보다 높고 주변이 "
-                 "육지로 둘러싸인 바다 헥스는 육지로 바꿉니다(usaciv의 틈새 규칙). 독도는 헥스보다 훨씬 작지만 예외로 육지 헥스로 넣었습니다.",
-        "relief": f"ETOPO 2022 15초 표본(약 450 m 간격, {HEX_REAL_KM:g} km 헥스마다 약 200개) 중 -100 m 이상인 것으로 계산합니다. "
+        "water": "SGIS 행정동 경계와 Natural Earth 1:10m 경계가 휴전선을 따라 정확히 맞지 않습니다. 평균 고도가 해수면보다 높고 "
+                 "해수면 아래 표본이 절반 미만인 바다 헥스 중, 이웃 육지가 4칸 이상이거나 한국 땅과 외국 땅에 함께 닿은 헥스는 "
+                 "이웃 육지에서 가장 많은 주인의 육지로 바꿉니다(usaciv의 틈새 규칙). 독도는 헥스보다 훨씬 작지만 예외로 육지 헥스로 넣었습니다.",
+        "relief": f"ETOPO 2022 15초 표본(약 450 m 간격, {HEX_REAL_KM:g} km 헥스마다 약 240개) 중 -100 m 이상인 것으로 계산합니다. "
                   "헥스가 작을수록 그 안의 고도 차가 작아서 usaciv의 기준(25 km 헥스에 85/260 m)보다 낮은 기준을 씁니다. "
                   "표본의 아래쪽 60%가 평탄한 저지대인 헥스는 한 단계 낮춥니다. 평야·산 20곳으로 기준을 검증했습니다.",
         "cover": f"ESA WorldCover 2021(10 m, 약 90 m로 읽음)을 각 헥스 안 {LATTICE_REAL_KM * 1000:g} m 간격 격자로 표본 추출합니다. "
@@ -703,7 +704,7 @@ TEXT_PATCHES = [
     ("js/ui/pedia.js", "The lower 48 states are projected (Albers equal-area)",
      "대한민국을 알베르스 정적 투영으로 펼친 뒤(헥스 하나가 약 8 km가 되도록 축척 조정)"),
     ("js/ui/pedia.js", "hexes, each ${data.world.grid.radius * 2} km corner to corner. Each hex belongs to the state and county under its centre.",
-     "개의 헥스로 나눴습니다. 각 헥스는 면적의 대부분을 차지하는 시도와 시군구에 속합니다. 독도는 헥스보다 훨씬 작지만 예외로 "
+     "개의 헥스로 나눴습니다. 각 헥스는 7곳 표본(가운데와 꼭짓점 쪽 6곳)의 다수결로 시도를 정하고, 시군구는 가운데 표본이 같은 시도면 그 시군구, 아니면 그 시도 표본 중 가장 많은 시군구로 정합니다. 독도는 헥스보다 훨씬 작지만 예외로 "
      "육지 헥스로 넣었습니다."),
     ("js/ui/pedia.js", "Each hex averages the ETOPO1 elevation samples inside it.",
      "각 헥스의 고도는 그 안에 있는 ETOPO 2022(15″) 고도 표본의 평균입니다."),
