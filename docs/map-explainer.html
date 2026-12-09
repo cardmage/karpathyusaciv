@@ -70,7 +70,7 @@ svg text{font-family:"IBM Plex Sans KR",system-ui,sans-serif}
 code{font-family:ui-monospace,Consolas,monospace;font-size:.92em;background:var(--panel);padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}
 ol.steps{padding-left:20px;margin:0}
 ol.steps li{margin:0 0 8px}
-#about th,#about td{text-align:left;white-space:normal}
+#about th,#about td,#coords th,#coords td{text-align:left;white-space:normal}
 @media(max-width:900px){.stage{grid-template-columns:minmax(0,1fr)}.cols{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.fig{min-height:340px}table{font-size:13px}th,td{padding:5px 4px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
@@ -91,39 +91,23 @@ ol.steps li{margin:0 0 8px}
 <section class="band alt" id="about">
   <div class="wrap">
     <h2>실제 공개 데이터를 전략 게임 지도처럼 그린 한국 지도</h2>
-    <p>이 지도는 Andrej Karpathy가 2026년 11월에 공개한 <a href="https://karpathy.ai/usaciv">usaciv</a>의 한국판입니다. usaciv는 미국을 문명(Civilization) 같은 턴제 전략 게임의 육각형 지도처럼 그리는 시각화 도구입니다. 지도에 나오는 값은 모두 누구나 받을 수 있는 공개 데이터에서 옵니다. 지형은 고도와 토지 피복 데이터로, 도시 배너(도시 위에 붙는 이름표)는 GDP와 일자리 수로, 렌즈(지역마다 통계 숫자를 색으로 칠해 보여 주는 보기)는 지역 통계로 그립니다. 게임처럼 생긴 지도 위에서 지역 데이터를 둘러보는 도구입니다.</p>
-    <h3>주목받는 이유</h3>
-    <ul>
-      <li><b>AI 코딩 에이전트로 만든 결과물입니다.</b> <a href="https://lifeboat.com/blog/2026/11/the-united-states-as-a-strategy-game-map">보도</a>에 따르면 Claude Code 데스크톱(Opus 5.5)으로 약 7시간 동안 코드 약 4.5만 줄을 만들었고, 공공 데이터 출처 31개를 엮었습니다.</li>
-      <li><b>소스가 MIT 라이선스로 공개되어 있습니다.</b> 데이터 파이프라인과 웹 코드 전체를 내려받아 다른 나라 데이터로 바꿔 넣을 수 있습니다. 한국판도 이 소스를 바탕으로 합니다.</li>
-      <li><b>구조가 단순합니다.</b> 웹은 ES 모듈과 Canvas 2D만으로 된 정적 사이트라 파일을 그대로 내주면 동작합니다. 데이터는 파이썬 파이프라인이 공개 다운로드 자료로 미리 만들어 JSON 파일로 둡니다. 서버는 파일만 내주면 됩니다.</li>
-    </ul>
-    <h3>한국판의 컨셉</h3>
-    <p>usaciv의 화면 코드(렌더러)와 칸 판정 규칙을 그대로 쓰고, 데이터와 축척을 한국에 맞춥니다. 한국은 미국보다 훨씬 작으므로 칸의 실제 반지름을 4 km로 줄이고(원본은 25 km), 그만큼 촘촘한 원본 데이터를 씁니다. 렌더러는 칸 반지름 25 단위에 맞춰져 있으므로, 지도 좌표에서는 1 km를 6.25 단위로 늘려 칸 반지름을 25 단위로 유지합니다.</p>
+    <p>Andrej Karpathy가 2026년 11월 공개한 <a href="https://karpathy.ai/usaciv">usaciv</a>(미국을 문명 같은 전략 게임 지도로 그린 시각화, MIT 소스 공개)의 한국판입니다. <a href="https://lifeboat.com/blog/2026/11/the-united-states-as-a-strategy-game-map">보도</a>에 따르면 원본은 Claude Code(Opus 5.5)로 약 7시간 만에 만들어졌습니다. 한국판은 원본의 렌더러와 칸 판정 규칙을 그대로 쓰고, 데이터와 축척만 한국에 맞춥니다. 렌즈는 지역마다 통계 숫자를 색으로 칠해 보여 주는 보기입니다.</p>
     <div class="scroll">
       <table>
         <tr><th></th><th>usaciv (미국)</th><th>한국판</th></tr>
-        <tr><td>범위</td><td>미국 본토 48개 주와 워싱턴 DC</td><td>한국 (시도 16개, 시군구 256개)</td></tr>
-        <tr><td>칸의 실제 반지름</td><td>25 km</td><td>4 km (칸 넓이 41.6 km²)</td></tr>
-        <tr><td>격자</td><td>117×90 = 10,530칸</td><td>103×114 = 11,742칸</td></tr>
-        <tr><td>행정 경계</td><td>Census 주·카운티 경계</td><td>행정동 경계 3,559개 (SGIS). 시군구·시도는 행정동을 묶어 만듦</td></tr>
-        <tr><td>고도</td><td>ETOPO1을 약 9 km 간격으로 추출</td><td>ETOPO 2022 15″ (약 450 m 간격)</td></tr>
-        <tr><td>토지 피복</td><td>NLCD 2021</td><td>ESA WorldCover 2021, 숲 종류는 Copernicus LC100</td></tr>
-        <tr><td>지역 통계</td><td>Census ACS, BEA 등</td><td>KOSIS (주민등록인구, GRDP, 고용 등)</td></tr>
-        <tr><td>도시</td><td>524곳</td><td>86곳 (GeoNames에서 인구 5만 이상인 곳, 시·광역시마다 하나. 표시 인구는 주민등록인구)</td></tr>
-        <tr><td>렌즈</td><td>19개</td><td>11개: 인구 밀도, 고령 인구, 인구 증감, 근로소득, 1인당 GRDP, 고용률, 실업률, 숲, 농경지, 시가지, 고도</td></tr>
-        <tr><td>데이터 출처</td><td>31개</td><td>8개</td></tr>
+        <tr><td>칸의 실제 반지름 · 격자</td><td>25 km · 117×90칸</td><td>4 km · 103×114 = 11,742칸</td></tr>
+        <tr><td>행정 경계</td><td>Census 주·카운티</td><td>행정동 3,559개 (SGIS) → 시도 16, 시군구 256</td></tr>
+        <tr><td>고도 · 토지 피복</td><td>ETOPO1 · NLCD 2021</td><td>ETOPO 2022 15″ · ESA WorldCover 2021</td></tr>
+        <tr><td>통계 · 도시 · 렌즈</td><td>Census·BEA 등 · 524곳 · 19개</td><td>KOSIS · 86곳 · 11개</td></tr>
       </table>
     </div>
-    <p class="note">한국판 데이터 파일은 <code>site_kr/data/</code>의 world·states·cities·lenses·nation·sources 6개이고, 지형·강·시도와 시군구 경계·도시·렌즈를 담습니다. 데이터는 <code>kr/build.py</code>가 원본 파이프라인의 격자 코드와 판정 규칙(상수·함수)을 불러 쓰고, 7곳 판정은 같은 규칙으로 shapely 위에서 계산해 만듭니다.</p>
-    <p>아래 절들은 이 지도를 만들고 화면에 그리는 과정을 순서대로 설명합니다.</p>
   </div>
 </section>
 
 <section class="band" id="coords">
   <div class="wrap">
     <h2>먼저 둥근 지구 위의 한국을 평평한 종이에 편다</h2>
-    <p>원본 데이터(행정동 경계, 고도, 강)의 위치는 모두 위도·경도로 되어 있습니다. 그런데 위도·경도를 그대로 가로·세로로 쓰면 칸 크기가 지역마다 달라집니다. 경도 1도의 실제 거리가 제주에서는 93 km, 휴전선 근처에서는 88 km로 다르기 때문입니다. 그래서 위치를 네 단계에 걸쳐 바꿉니다.</p>
+    <p>원본 데이터의 위치는 위도·경도입니다. 경도 1도의 실제 거리는 제주 93 km, 휴전선 근처 88 km로 달라서, 위도·경도를 그대로 가로·세로로 쓰면 칸 크기가 지역마다 달라집니다. 그래서 위치를 네 단계로 바꿉니다.</p>
     <div class="scroll">
       <svg class="dg" viewBox="0 0 1000 200" role="img" aria-label="서울시청 좌표가 경위도에서 투영 km, 지도 단위, 칸 번호로 차례로 바뀌는 흐름" style="min-width:760px">
         <defs><marker id="ahc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
@@ -140,20 +124,26 @@ ol.steps li{margin:0 0 8px}
         </g>
       </svg>
     </div>
+    <h3>서울시청으로 따라가 보기</h3>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>단계</th><th>계산</th><th>서울시청</th></tr></thead>
+        <tbody>
+          <tr><td>① 위도·경도</td><td>원본 데이터 값</td><td>126.978°E, 37.5665°N</td></tr>
+          <tr><td>② 평면 km</td><td>기준점(127.5°E, 36°N)에서 떨어진 거리. 경도 0.52° × 약 88 km 서쪽, 위도 1.57° × 약 111 km 북쪽</td><td>(−46.0, 174.4)</td></tr>
+          <tr><td>③ 지도 X</td><td>가장 서쪽 끝(백령도, x = −253.3 km)에서 동쪽으로 207.3 km + 여백 32 km = 239.3 km, × 6.25</td><td>1495.8</td></tr>
+          <tr><td>③ 지도 Y</td><td>가장 북쪽 끝(강원 고성, y = 291.4 km)에서 남쪽으로 117.0 km + 여백 32 km = 149.0 km, × 6.25</td><td>931.3</td></tr>
+          <tr><td>④ 칸 번호</td><td>931.3 ÷ 37.5 ≈ 24.8 → 25행(홀수 줄). 1495.8 ÷ 43.3 − 0.5 ≈ 34.0 → 34열. 25 × 103 + 34</td><td><b>2609</b></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">6.25는 렌더러의 칸 반지름 25 단위를 실제 4 km에 맞추는 배율(25 ÷ 4)입니다. ④에서 코드는 근처 칸 중심 중 가장 가까운 것을 고르고, 서울시청은 2609번 칸 중심 (1493.9, 937.5)에서 약 1 km 떨어져 있습니다.</p>
     <div class="cols" style="margin-top:20px">
       <div>
-        <h3>② 어떻게 펴나: 알베르스 정적(正積) 투영</h3>
-        <p>둥근 지구를 종이에 펴면 모양·넓이·거리 중 무언가는 조금 틀어집니다. 이 지도는 <b>넓이를 보존하는</b> 정적(正積) 투영을 씁니다. 그래서 칸 하나가 어디서나 실제 41.6 km²가 되고, 인구 밀도 같은 값을 칸끼리 비교할 수 있습니다.</p><p>원리는 지구에 고깔(원뿔)을 씌운 뒤 펼치는 것입니다. 고깔은 북위 34°와 38°에서 지구에 닿습니다. 한국 대부분이 그 사이에 있고, 바깥쪽인 제주와 강원 북단도 길이 오차가 0.07% 이내라 모양이 거의 그대로 유지됩니다.</p>
-                <div class="scroll">
-          <table>
-            <thead><tr><th>위도</th><th>33°</th><th>34°</th><th>36°</th><th>38°</th><th>39°</th></tr></thead>
-            <tbody><tr><td>동서 길이 배율</td><td>1.0007</td><td><b>1.0000</b></td><td>0.9994</td><td><b>1.0000</b></td><td>1.0008</td></tr></tbody>
-          </table>
-        </div>
-        <p class="note">동서 방향 길이 배율입니다. 남북 방향 배율은 그 역수라 넓이 배율은 어디서나 1입니다. 한국 범위(북위 33.1°–38.6°)에서 길이 배율은 1에서 0.07% 이내로 벗어나고, 가로세로 비는 0.13% 이내로 틀어집니다.</p>
-        <p>계산은 <code>kr/build.py</code>의 <code>KoreaAlbers</code>가 하고, 한국용으로 정의한 투영이며, 좌표 변환 라이브러리 PROJ의 투영 정의 문자열로 쓰면 아래와 같습니다.</p>
+        <h3>펴는 방법: 알베르스 정적(正積) 투영</h3>
+        <p>지구에 고깔(원뿔)을 씌워 펼치는 방식으로, <b>넓이를 보존</b>합니다. 그래서 칸 하나가 어디서나 실제 41.6 km²이고, 인구 밀도 같은 값을 칸끼리 비교할 수 있습니다. 고깔은 북위 34°와 38°에서 지구에 닿고, 한국 범위(33.1°–38.6°)에서 길이 오차는 0.07%, 가로세로 비 오차는 0.13% 이내입니다.</p>
+        <p>기준점 127.5°E·36°N은 코드(<code>kr/build.py</code>의 <code>KoreaAlbers</code>)에 정한 상수입니다. 127.5°E는 한국 본토 경도의 가운데(UTM-K의 중앙 경선과 같음)로, 지도에서 정확히 세로선이 됩니다. 36°N은 표준위선 34°·38°의 가운데이고, ③에서 끝점 기준으로 다시 잡으므로 결과에 영향을 주지 않습니다. 지도 (0, 0)은 전국 경계를 투영해 서쪽·북쪽 끝을 찾은 뒤에 정해지므로, 투영 공식의 출발점은 고정된 기준점을 씁니다.</p>
         <p><code>+proj=aea +lat_1=34 +lat_2=38 +lat_0=36 +lon_0=127.5 +R=6371008.8 +units=km</code></p>
-        <p class="note">원본 usaciv도 미국 지도에 알베르스 투영을 씁니다.</p>
       </div>
       <figure>
         <svg class="dg" viewBox="0 0 520 300" role="img" aria-label="왼쪽은 투영 km 좌표로 원점이 가운데이고 y가 위로 증가한다. 오른쪽은 지도 단위로 원점이 왼쪽 위이고 y가 아래로 증가한다">
@@ -179,19 +169,8 @@ ol.steps li{margin:0 0 8px}
           </g>
           <text x="260" y="290" font-size="12" fill="currentColor" text-anchor="middle">X = (x − 가장 서쪽 x)·6.25 + 200  ·  Y = (가장 북쪽 y − y)·6.25 + 200   (x, y는 km)</text>
         </svg>
-        <figcaption>화면 그림은 왼쪽 위가 (0, 0)이고 아래로 갈수록 숫자가 커집니다. 그래서 km 좌표를 6.25배 하고 위아래를 뒤집습니다.</figcaption>
+        <figcaption>평면 km는 위가 +, 지도 좌표는 왼쪽 위가 (0, 0)이고 아래가 +입니다. 그래서 ③에서 6.25배 하고 위아래를 뒤집습니다.</figcaption>
       </figure>
-    </div>
-    <div class="scroll" style="margin-top:14px">
-      <table>
-        <thead><tr><th>지점</th><th>① 위도·경도</th><th>② 평면 km</th><th>③ 지도 좌표</th></tr></thead>
-        <tbody>
-          <tr><td>평면 km의 (0, 0)</td><td>127.5°E, 36°N</td><td>(0, 0)</td><td>(1783.3, 2021.2)</td></tr>
-          <tr><td>서울시청</td><td>126.98°E, 37.57°N</td><td>(−46.0, 174.4)</td><td>(1495.8, 931.3) → 2609번 칸</td></tr>
-          <tr><td>독도</td><td>131.8672°E, 37.2410°N</td><td>(386.3, 146.7)</td><td>(4197.8, 1104.2)</td></tr>
-          <tr><td>마라도</td><td>126.2667°E, 33.1167°N</td><td>(−114.9, −319.9)</td><td>(1065.0, 4020.9)</td></tr>
-        </tbody>
-      </table>
     </div>
   </div>
 </section>
@@ -218,13 +197,11 @@ ol.steps li{margin:0 0 8px}
     <div>
       <h2>첫 칸은 한국 땅을 다 담는 사각형의 왼쪽 위 모서리에 놓는다</h2>
       <ol class="steps">
-        <li>한국 행정동 경계 전체를 평면에 펴고, 가장 서쪽 끝(서해 5도)과 가장 북쪽 끝(강원 고성)으로 시작점을, 동쪽·남쪽 끝까지 포함해 지도 크기를 정합니다.</li>
-        <li>거기서 사방으로 32 km씩 여유를 더한 사각형을 지도로 정합니다. 이 사각형의 왼쪽 위 모서리가 지도 좌표 (0, 0)입니다.</li>
-        <li><b>0번 칸의 한가운데를 (0, 0)에 놓고</b>, 오른쪽으로 43.3씩, 아래로 37.5씩 간격을 두고 칸을 깝니다. 홀수 줄은 반 칸 오른쪽으로 밀어 벌집 모양을 만듭니다.</li>
-        <li>사각형(가로 4,400 × 세로 4,224)을 끝까지 덮도록 깔면 가로 <b>103칸</b>, 세로 <b>114칸</b>이 됩니다.</li>
+        <li>행정동 경계 전체를 평면에 펴서 동서남북 끝을 찾고, 사방으로 32 km씩 여백을 더한 사각형(가로 4,400 × 세로 4,224 단위)을 지도로 정합니다. 왼쪽 위 모서리가 지도 좌표 (0, 0)입니다.</li>
+        <li><b>0번 칸의 한가운데를 (0, 0)에 놓고</b> 오른쪽으로 43.3, 아래로 37.5 간격으로 칸을 깝니다. 홀수 줄은 반 칸 오른쪽으로 밉니다.</li>
+        <li>사각형을 다 덮으면 가로 <b>103칸</b>, 세로 <b>114칸</b>입니다.</li>
       </ol>
-      <p>시작점은 경계 데이터의 범위로 정해지므로, 경계 데이터가 바뀌면 시작점과 칸 번호가 함께 바뀝니다. 가장자리 칸은 한국 땅에서 32 km 이상 떨어져 있어 바다이거나 이웃 나라 땅(북한·일본)입니다.</p>
-      <p class="note">코드: 원본 usaciv의 <code>pipeline/core/hexgrid.py</code>를 그대로 씁니다.</p>
+      <p class="note">가장자리 칸은 한국 땅에서 32 km 이상 떨어진 바다나 이웃 나라 땅입니다. 경계 데이터가 바뀌면 시작점과 칸 번호도 바뀝니다. 코드는 원본 usaciv의 <code>pipeline/core/hexgrid.py</code>입니다.</p>
     </div>
   </div>
 </section>
@@ -233,14 +210,13 @@ ol.steps li{margin:0 0 8px}
   <div class="wrap cols">
     <figure>
       <svg class="dg" id="hexdg" viewBox="0 0 520 330" role="img" aria-label="홀수 행이 반 칸 오른쪽으로 밀린 pointy-top 헥스 격자. 칸 번호는 행×열수+열이고, 가운데 칸의 여섯 이웃에 방향 번호 0부터 5가 붙어 있다"></svg>
-      <figcaption>칸 번호 = 행 × (한 줄의 칸 수) + 열. 이 그림은 한 줄에 6칸입니다. 홀수 줄은 반 칸 오른쪽으로 밀려 있습니다. 파란 동그라미 0–5는 가운데 칸의 이웃 6개에 붙인 방향 번호입니다(0 동쪽부터 시계 방향: 1 남동, 2 남서, 3 서, 4 북서, 5 북동).</figcaption>
+      <figcaption>칸 번호 = 행 × (한 줄의 칸 수) + 열. 그림은 한 줄 6칸입니다. 파란 0–5는 이웃 방향 번호입니다(0 동쪽부터 시계 방향).</figcaption>
     </figure>
     <div>
       <h2>칸 번호만 알면 그 칸이 어디 있는지 계산된다</h2>
-      <p>칸 배치는 설정 한 줄로 정해집니다: 칸 반지름 25, 가로 103칸, 세로 114칸(<code>grid: {radius: 25, cols: 103, rows: 114}</code>). 그래서 칸은 모두 103 × 114 = 11,742개이고, 반지름 25는 실제 4 km입니다.</p>
-      <p>칸 위치(x, y)는 칸 번호에서 계산합니다. 칸 번호를 103으로 나눈 몫이 행, 나머지가 열입니다.</p>
-      <p><code>가로 위치 = 43.3 × (열 + 홀수 줄이면 0.5)</code><br><code>세로 위치 = 37.5 × 행</code></p><p>예: 2609번 → 2609 ÷ 103 = 25 나머지 34 → 25행 34열 → 위치 (1493.9, 937.5).</p>
-      <p>같은 규칙으로 반대 계산도 합니다. 마우스가 가리키는 위치에서 칸 번호를 구하고, 어떤 칸의 이웃 6칸 번호를 구합니다. 홀수 줄이 반 칸 밀려 있어서 이웃을 찾는 규칙만 짝수 줄과 홀수 줄이 조금 다릅니다(<code>hex.js</code>).</p>
+      <p>칸 배치는 설정 한 줄(<code>grid: {radius: 25, cols: 103, rows: 114}</code>)로 정해지고, 칸은 모두 11,742개입니다. 칸 번호를 103으로 나눈 몫이 행, 나머지가 열입니다.</p>
+      <p><code>가로 위치 = 43.3 × (열 + 홀수 줄이면 0.5)</code><br><code>세로 위치 = 37.5 × 행</code></p>
+      <p>예: 2609 ÷ 103 = 25 나머지 34 → 25행 34열 → (1493.9, 937.5). 반대로 마우스 위치에서 칸 번호를, 칸 번호에서 이웃 6칸을 구합니다(<code>hex.js</code>).</p>
     </div>
   </div>
 </section>
@@ -248,11 +224,11 @@ ol.steps li{margin:0 0 8px}
 <section class="band alt" id="sample">
   <div class="wrap">
     <h2>칸마다 7곳의 주소를 확인해 육지인지, 어느 시도인지 정한다</h2>
-    <p>칸 하나는 실제 41.6 km²라서 여러 구에 걸치기도 하고 바다에 반쯤 걸치기도 합니다. 그런데 칸에는 시도 하나, 시군구 하나만 적을 수 있습니다. 그래서 칸 안에서 7곳을 골라 각 위치가 어느 동네인지 행정동 경계 지도에서 찾아보고(STRtree로 검색, 아래 설명), 그 결과로 정합니다. 이 계산은 지도를 만들 때 미리 해 두고(<code>kr/build.py</code>), 화면에서는 결과만 읽습니다.</p>
+    <p>칸 하나(41.6 km²)는 여러 구나 바다에 걸치지만, 칸에는 시도·시군구를 하나씩만 적습니다. 그래서 칸 안 7곳이 어느 행정동에 있는지 찾아 정합니다. 이 계산은 지도를 만들 때 미리 하고(<code>kr/build.py</code>), 화면은 결과만 읽습니다.</p>
     <div class="cols">
       <figure>
         <svg class="dg" viewBox="0 0 520 420" role="img" aria-label="2609번 칸에 찍은 점 7개. 중심은 중구 회현동이고 주변 6점은 중구, 용산구 두 곳, 마포구, 서대문구, 종로구에 떨어진다" id="sampledg"></svg>
-        <figcaption>2609번 칸(서울 도심)의 실제 결과입니다. 가운데 1곳과, 가운데에서 각 꼭짓점 쪽으로 약 2.4 km 간 6곳을 확인합니다.</figcaption>
+        <figcaption>2609번 칸(서울 도심). 가운데 1곳과, 각 꼭짓점 쪽으로 약 2.4 km 간 6곳입니다.</figcaption>
       </figure>
       <div>
         <div class="scroll">
@@ -269,16 +245,15 @@ ol.steps li{margin:0 0 8px}
             </tbody>
           </table>
         </div>
-        <h3>이 결과로 세 가지를 정합니다</h3>
         <ol class="steps">
-          <li><b>육지인가?</b> 7곳 중 4곳 이상이 땅이면 육지입니다. 이 칸은 7곳 모두 땅이라 육지입니다.</li>
-          <li><b>어느 시도인가?</b> 먼저 한국 땅 위치 수와 외국 땅 위치 수를 비교합니다. 한국 쪽이 많거나, 같고 가운데 위치가 외국 땅이 아니면 한국 칸이고, 아니면 외국 칸입니다. 한국 칸이면 한국 땅 위치들 중 가장 많이 나온 시도가 주인입니다. 바다인 곳은 세지 않고, 동점이면 가운데 위치의 시도로 합니다(가운데가 동점 후보가 아니면 7곳 순서에서 먼저 나온 시도). 이 칸은 7곳 모두 서울입니다.</li>
-          <li><b>어느 시군구인가?</b> 가운데 위치의 시군구를 씁니다. 이 칸은 가운데가 중구라 중구입니다. 용산구도 2곳이지만 가운데 위치가 우선합니다. (가운데가 바다이거나 다른 시도면, 같은 시도에서 가장 많이 나온 시군구)</li>
+          <li><b>육지:</b> 7곳 중 4곳 이상이 땅이면 육지입니다.</li>
+          <li><b>시도:</b> 한국 땅 위치가 외국 땅 위치보다 많으면(같을 때는 가운데가 외국 땅이 아니면) 한국 칸이고, 한국 땅 위치에서 가장 많이 나온 시도가 주인입니다. 동점이면 가운데 위치의 시도(가운데가 후보가 아니면 7곳 순서상 먼저 나온 시도)입니다.</li>
+          <li><b>시군구:</b> 가운데 위치의 시군구입니다. 가운데가 바다이거나 다른 시도면 같은 시도에서 가장 많이 나온 시군구입니다.</li>
         </ol>
+        <p>이 칸은 7곳 모두 서울 땅이고 가운데가 중구라 서울 중구입니다.</p>
       </div>
     </div>
-    <h3>주소는 어떻게 찾나: 동 경계 다각형 + STRtree</h3>
-    <p>행정동 경계 파일(<code>admdong.geojson</code>)에는 전국 행정동 3,559개가 동마다 <b>경계선 꼭짓점 목록</b>으로 들어 있습니다. 예를 들어 중구 회현동은 꼭짓점 59개를 이은 다각형입니다. 7곳 각각이 어느 동의 다각형 안에 들어가는지 찾으면 그게 주소입니다.</p>
+    <h3>주소 찾기: 동 경계 다각형 + STRtree</h3>
     <div class="cols">
       <figure>
         <svg class="dg" viewBox="0 0 520 250" role="img" aria-label="점에서 오른쪽으로 선을 그었을 때 경계를 한 번 건너면 안, 두 번 건너면 밖">
@@ -293,28 +268,26 @@ ol.steps li{margin:0 0 8px}
           <text x="420" y="162" font-size="12" text-anchor="middle" fill="currentColor">2번 건넘 → 밖</text>
           <text x="260" y="240" font-size="12" text-anchor="middle" fill="currentColor">점에서 한쪽으로 선을 그어 경계를 홀수 번 건너면 다각형 안</text>
         </svg>
-        <figcaption>안/밖 판정(반직선 방식). ① 가운데 점(126.975, 37.558)은 회현동 다각형 안에 있습니다.</figcaption>
+        <figcaption>안/밖 판정(반직선 방식). ① 가운데 점은 회현동 다각형(꼭짓점 59개) 안에 있습니다.</figcaption>
       </figure>
       <div>
-        <p>점은 칸 11,742개 × 7곳 = 약 8만 2천 개입니다. 점마다 동 3,559개를 전부 비교하면 느리므로 <b>STRtree</b>(R-tree의 한 종류)로 두 단계에 나눠 찾습니다.</p>
+        <p>행정동 경계 파일에는 동 3,559개가 꼭짓점 목록(다각형)으로 들어 있습니다. 점 약 8만 2천 개(11,742칸 × 7곳)를 빨리 찾으려고 <b>STRtree</b>(R-tree의 한 종류)를 씁니다.</p>
         <ol class="steps">
-          <li><b>사각형으로 거르기:</b> 동마다 자기를 감싸는 사각형을 만들어 STRtree에 넣어 둡니다. 점이 들어가는 사각형을 가진 동만 후보로 뽑습니다.</li>
-          <li><b>정밀 판정:</b> 후보 동에 대해서만 위 그림의 안/밖 판정을 합니다.</li>
+          <li><b>사각형으로 거르기:</b> 동마다 감싸는 사각형을 트리에 넣어 두고, 점이 든 사각형의 동만 후보로 뽑습니다.</li>
+          <li><b>정밀 판정:</b> 후보 동에만 안/밖 판정을 합니다.</li>
         </ol>
-        <p>STR(Sort-Tile-Recursive)은 모든 사각형을 미리 정렬해 한 번에 꽉 찬 트리를 만드는 방식입니다. 만든 뒤에는 추가·삭제를 못 하지만 검색이 빠릅니다. 행정동은 빌드 중에 바뀌지 않으니 잘 맞습니다.</p>
-        <p class="note">코드(<code>kr/build.py</code>): 파이썬 도형 라이브러리 shapely의 <code>shapely.STRtree</code>(내부는 GEOS 구현). 행정동·외국 땅·호수마다 트리를 하나씩 만들고 <code>tree.query(점들, predicate="within")</code> 한 번으로 8만 개 점을 처리합니다. 실제로는 동 경계와 점을 모두 평면 지도 좌표로 바꾼 뒤 판정합니다.</p>
+        <p class="note">코드: shapely의 <code>STRtree</code>. 행정동·외국 땅·호수마다 트리를 만들고 <code>tree.query(점들, predicate="within")</code> 한 번으로 전부 판정합니다. 경계와 점은 모두 지도 좌표로 바꾼 뒤 판정합니다.</p>
       </div>
     </div>
-    <h3>다른 칸의 예</h3>
     <div class="scroll"><svg class="dg" viewBox="0 0 960 230" role="img" aria-label="세 칸의 점 투표 예시: 서울 4대 경기 3이면 서울, 바다 2개는 빼고 인천 3대 경기 2면 인천, 서울 3대 경기 3 동점이면 중심점이 서울이라 서울" style="min-width:720px" id="votedg"></svg></div>
     <h3>예외</h3>
     <ul>
-      <li><b>갯벌·만:</b> 행정동 경계가 갯벌이나 바다 일부까지 포함하는 곳이 있습니다. 그래서 가운데 위치가 바다이고, 칸의 평균 고도가 0 m 이하이거나 고도 표본 절반 이상이 해수면 아래면, 땅이 4곳 이상이어도 물로 둡니다.</li>
-      <li><b>휴전선:</b> 남한 경계 데이터와 북한 경계 데이터가 딱 맞물리지 않아 사이에 빈 띠가 생깁니다. 그래서 바다로 판정된 칸 중 평균 고도가 0 m보다 높고 해수면 아래 표본이 절반 미만이면서, 이웃 6칸 중 땅이 4칸 이상이거나 한국 땅과 외국 땅에 함께 닿은 칸은 이웃 땅에서 가장 많은 주인의 땅으로 메웁니다. 이 규칙은 전국에 똑같이 적용되고, 휴전선의 빈 띠는 "한국 땅과 외국 땅에 함께 닿은" 조건으로 메워집니다.</li>
-      <li><b>독도:</b> 너무 작아서(0.19 km²) 7곳에 걸리지 않으므로 좌표로 지정한 육지 칸(경북 울릉군)입니다.</li>
-      <li><b>물 칸 종류:</b> 호수, 연안(육지 바로 옆이거나 수심 200 m보다 얕은 바다), 대양(나머지) 세 가지로 나눕니다.</li>
+      <li><b>갯벌·만:</b> 가운데가 바다이고 칸 평균 고도가 0 m 이하이거나 표본 절반 이상이 해수면 아래면, 땅이 4곳 이상이어도 물입니다.</li>
+      <li><b>경계 틈(휴전선):</b> 평균 고도가 0 m보다 높고 해수면 아래 표본이 절반 미만인 바다 칸 중, 이웃 땅이 4칸 이상이거나 한국 땅과 외국 땅에 함께 닿은 칸은 이웃 땅에서 가장 많은 주인의 땅이 됩니다. 남북 경계 데이터 사이의 빈 띠가 이 규칙으로 메워집니다.</li>
+      <li><b>독도:</b> 0.19 km²라 7곳에 걸리지 않아, 좌표로 지정한 육지 칸(경북 울릉군)입니다.</li>
+      <li><b>물 칸 종류:</b> 호수, 연안(육지 옆이거나 수심 200 m보다 얕음), 대양.</li>
     </ul>
-    <p class="note">그래서 경계는 칸 크기(4 km) 단위로만 정확합니다. 실제 경계와 2–4 km쯤 어긋날 수 있고, 칸보다 작은 섬·반도·만은 사라지거나 뭉개집니다. 사용한 데이터: 행정동 경계 SGIS(vuski/admdongkor), 외국 땅·호수 Natural Earth, 고도 ETOPO 2022.</p>
+    <p class="note">경계는 칸 크기(4 km) 단위로 정확하고, 칸보다 작은 섬·반도·만은 사라지거나 뭉개집니다. 데이터: 행정동 SGIS(vuski/admdongkor), 외국 땅·호수 Natural Earth, 고도 ETOPO 2022.</p>
   </div>
 </section>
 
@@ -324,28 +297,16 @@ ol.steps li{margin:0 0 8px}
     <div class="cols">
       <figure>
         <svg class="dg" id="elevdg" viewBox="0 0 520 470" role="img" aria-label="2609번 칸 안에 떨어진 고도 표본 244개를 높이에 따라 색칠한 그림. 평균 55 m, 최고 227 m"></svg>
-        <figcaption>2609번 칸(서울 중구)에 떨어진 ETOPO 2022 표본 244개. 색이 진할수록 높습니다. 왼쪽 위 최고점은 인왕산 동쪽 사면, 오른쪽 아래 진한 무리는 남산입니다.</figcaption>
+        <figcaption>2609번 칸에 떨어진 ETOPO 2022 표본 244개. 진할수록 높습니다. 왼쪽 위 최고점은 인왕산 동쪽 사면, 오른쪽 아래 진한 무리는 남산입니다.</figcaption>
       </figure>
       <div>
-        <h3>정하는 순서 (<code>kr/build.py</code> <code>build_world</code>)</h3>
         <ol class="steps">
-          <li><b>표본:</b> ETOPO 2022 15초 격자(약 450 m 간격)의 고도 값을 씁니다. 격자점마다 위치를 지도 좌표로 바꾸고, 그 점이 떨어지는 칸에 배정합니다. 칸 하나에 약 240개가 들어갑니다.</li>
-          <li><b>육지 칸:</b> −100 m 이상인 표본의 평균을 반올림한 값이 <code>elev</code>, 가장 높은 표본이 <code>elev_max</code>입니다. −100 m 미만 표본은 해안 칸에 섞인 바다 바닥이라 계산에서 뺍니다.</li>
-          <li><b>물 칸:</b> 해수면 아래 표본의 평균, 즉 수심이 <code>elev</code>입니다(음수). 호수 칸은 전체 표본 평균을 0 이하로 맞춘 값입니다.</li>
-          <li><b>독도:</b> 해수면 위 표본의 평균을 씁니다.</li>
+          <li><b>표본:</b> ETOPO 2022 15초 격자(약 450 m 간격)의 점마다 지도 좌표를 구해, 그 점이 떨어지는 칸에 넣습니다. 칸당 약 240개입니다.</li>
+          <li><b>육지 칸:</b> −100 m 이상 표본의 평균이 <code>elev</code>, 최고값이 <code>elev_max</code>입니다(−100 m 미만은 해안 칸에 섞인 바다 바닥).</li>
+          <li><b>물 칸:</b> 해수면 아래 표본의 평균(수심, 음수)입니다. 독도는 해수면 위 표본의 평균입니다.</li>
         </ol>
-        <h3>2609번 칸</h3>
-        <div class="scroll">
-          <table>
-            <thead><tr><th>값</th><th>계산</th><th>결과</th></tr></thead>
-            <tbody>
-              <tr><td>표본 수</td><td style="text-align:left">칸에 떨어진 ETOPO 격자점</td><td>244개</td></tr>
-              <tr><td><code>elev</code></td><td style="text-align:left">244개 평균 54.96 m → 반올림</td><td><b>55</b></td></tr>
-              <tr><td><code>elev_max</code></td><td style="text-align:left">가장 높은 표본 227.48 m → 반올림</td><td><b>227</b></td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="note">같은 표본으로 기복(<code>relief</code>)도 정합니다. 표본의 표준편차가 45 m 이상이면 언덕, 120 m 이상이면 산입니다. 표본의 아래쪽 60%가 평탄한 저지대(고도 차 60 m 이내, 400 m 미만)인 칸은 한 단계 낮춥니다.</p>
+        <p>2609번 칸: 표본 244개, 평균 54.96 m → <code>elev</code> <b>55</b>, 최고 227.48 m → <code>elev_max</code> <b>227</b>.</p>
+        <p class="note">같은 표본의 표준편차로 기복(<code>relief</code>)을 정합니다: 45 m 이상 언덕, 120 m 이상 산. 표본의 아래쪽 60%가 평탄한 저지대(고도 차 60 m 이내, 400 m 미만)인 칸은 한 단계 낮춥니다.</p>
       </div>
     </div>
   </div>
@@ -354,13 +315,11 @@ ol.steps li{margin:0 0 8px}
 <section class="band alt" id="files">
   <div class="wrap">
     <h2>칸 정보는 "칸 번호 순서로 늘어선 목록" 여러 개로 저장한다</h2>
-    <p>칸은 114줄 × 103칸으로 배치되고, 파일에는 0번 줄의 103칸, 1번 줄의 103칸… 순서로 <b>이어 붙인 1차원 목록</b>(길이 11,742)으로 저장됩니다. 목록의 n번째 값이 n번 칸의 값이고, 행·열은 칸 번호를 103으로 나눠 구합니다(4번 섹션).</p>
+    <p>칸 114줄 × 103칸을 줄 순서대로 <b>이어 붙인 1차원 목록</b>(길이 11,742)으로 저장합니다. 목록의 n번째 값이 n번 칸의 값입니다.</p>
     <figure style="margin:14px 0 18px">
       <div class="scroll"><svg class="dg" viewBox="0 0 980 230" role="img" aria-label="세 줄 네 칸의 격자를 줄 순서대로 한 줄로 이어 붙이면 0번부터 11번까지의 1차원 목록이 된다" style="min-width:720px" id="flatdg"></svg></div>
-      <figcaption>예: 한 줄에 4칸인 작은 격자. 실제 지도는 한 줄에 103칸, 114줄입니다.</figcaption>
+      <figcaption>예: 한 줄에 4칸인 작은 격자. 실제 지도는 한 줄 103칸, 114줄입니다.</figcaption>
     </figure>
-    <p>이런 목록이 항목마다 하나씩 있습니다: 시도 목록(<code>owner</code>), 시군구 목록, 고도 목록, 땅 종류 목록… 모두 길이가 같아서, 같은 자리의 값끼리 같은 칸의 정보입니다. 도시 파일(cities.json)은 "서울은 2609번 칸"처럼 칸 번호로 위치를 적고, 렌즈 파일(lenses.json, 렌즈는 인구 밀도처럼 칸마다 숫자를 색으로 보여 주는 보기)도 같은 길이의 목록을 가집니다.</p>
-    <h3>world.json의 실제 구조</h3>
     <div class="cols">
       <pre style="margin:0;padding:14px 16px;background:var(--panel);border:1px solid var(--rule);border-radius:8px;overflow-x:auto;font:13.5px/1.6 ui-monospace,Consolas,monospace">{
   "grid":     {"radius": 25, "cols": 103, "rows": 114},
@@ -375,17 +334,14 @@ ol.steps li{margin:0 0 8px}
   "tables": {…}, "states": [16개], "counties": [256개], "rivers": [91개]
 }</pre>
       <div>
-        <p>world.json은 항목 이름(owner, county, elev…)을 키로, 길이 11,742의 1차원 목록을 값으로 가진 객체입니다.</p>
-        <p>"칸 11,742개 × 항목 14개(owner~cover 7개 + pct 7개)" 표를 항목(세로 줄)별로 나눠 저장한 형태이고, 2609번 칸 정보는 각 목록의 2609번째 값입니다.</p>
-        <p><code>world["owner"][2609]</code> = 0 (서울), <code>world["county"][2609]</code> = 1 (중구), <code>world["elev"][2609]</code> = 55 m</p>
-        <p class="note">지도 위치(줄·칸)는 칸 번호 하나로, 정보 종류는 JSON 키 이름으로 구분합니다(항목별 저장, 이른바 컬럼형 저장). 화면은 렌즈를 칠할 때처럼 한 항목을 통째로 읽습니다. 나머지 키: <code>version</code>은 형식 버전, <code>width</code>·<code>height</code>는 지도 사각형 크기(4400.1×4224.2 단위), <code>margin</code>은 여백(200 단위), <code>grid</code>는 칸 배치 설정, <code>tables</code>는 숫자의 이름·색, <code>states</code>·<code>counties</code>는 시도 16개·시군구 256개 목록, <code>rivers</code>는 강 선 91개(OSM 강 90개에서 나옴)의 좌표입니다.</p>
+        <p>world.json은 항목 이름을 키로, 길이 11,742의 목록을 값으로 가진 객체입니다. "칸 × 항목 14개" 표를 항목별로 나눠 저장한 형태(컬럼형 저장)이고, 2609번 칸 정보는 각 목록의 2609번째 값입니다.</p>
+        <p><code>world["owner"][2609]</code> = 0 (서울), <code>world["county"][2609]</code> = 1 (중구), <code>world["elev"][2609]</code> = 55</p>
+        <p class="note">cities.json은 "서울은 2609번 칸"처럼 칸 번호로 위치를 적고, lenses.json도 같은 길이의 목록을 가집니다. 그 밖의 키: <code>version</code>, 지도 크기 <code>width</code>·<code>height</code>(4400.1×4224.2), <code>margin</code>(200), 숫자의 이름·색 <code>tables</code>, 강 선 91개 <code>rivers</code>.</p>
       </div>
     </div>
-    <p style="margin-top:16px">아래는 실제 한국 데이터의 2609번 칸 주변입니다.</p>
-    <div class="scroll">
+    <div class="scroll" style="margin-top:16px">
       <svg class="dg" viewBox="0 0 980 380" role="img" aria-label="world.json 배열들과 lenses.json 값 배열이 칸 번호 열로 정렬되어 있고, cities.json의 서울 레코드가 cell 2609로 그 열을 가리킨다" style="min-width:760px" id="filedg"></svg>
     </div>
-    <h3>목록에 든 숫자의 뜻</h3>
     <div class="scroll">
       <table class="codes">
         <thead><tr><th>목록</th><th>숫자의 뜻</th><th>이름·색이 적힌 곳</th></tr></thead>
@@ -396,11 +352,10 @@ ol.steps li{margin:0 0 8px}
           <tr><td>relief</td><td style="text-align:left;white-space:normal">0 평지, 1 언덕, 2 산, 3 고산</td><td style="text-align:left">tables.relief</td></tr>
           <tr><td>cover</td><td style="text-align:left;white-space:normal">1 활엽수림, 2 침엽·상록수림, 3 혼효림, 7 농경지, 9 시가지 …</td><td style="text-align:left">tables.cover</td></tr>
           <tr><td>elev, elev_max</td><td style="text-align:left;white-space:normal">평균·최고 고도 m (바다는 음수)</td><td style="text-align:left">—</td></tr>
-          <tr><td>pct.forest … developed</td><td style="text-align:left;white-space:normal">칸 안 피복 비율 0–100, 7개 배열</td><td style="text-align:left">—</td></tr>
+          <tr><td>pct.*</td><td style="text-align:left;white-space:normal">칸 안 피복 비율 0–100, 7개</td><td style="text-align:left">—</td></tr>
         </tbody>
       </table>
     </div>
-    <p class="note" style="margin-top:10px">숫자의 이름과 색은 같은 파일의 표(tables)에 따로 적혀 있습니다. 그래서 다른 나라 지도도 코드를 거의 안 고치고 데이터만 바꿔 만들 수 있습니다. 도시·시도 파일에는 인구, 산업별 종사자 수, 게임식 산출(식량·생산·금·과학·문화) 같은 통계가 들어 있습니다.</p>
   </div>
 </section>
 
@@ -408,16 +363,15 @@ ol.steps li{margin:0 0 8px}
   <div class="wrap">
     <div>
       <h2>칸 색은 다섯 단계를 거쳐 정한다</h2>
-      <p>지도를 처음 열 때 모든 칸의 색을 한 번 계산해 둡니다(<code>prepareWorld</code>).</p>
+      <p>지도를 열 때 모든 칸의 색을 한 번 계산합니다(<code>prepareWorld</code>).</p>
       <ol class="steps">
-        <li>땅 종류의 기본색 (숲은 초록, 논밭은 노랑, 시가지는 회색)</li>
-        <li>칸 안 땅 종류 비율(pct)로 평균한 색을 30% 섞음 (숲이 섞인 논밭은 조금 더 푸르게)</li>
-        <li>높은 곳일수록(300 m 이상) 흙빛을 섞음</li>
+        <li>땅 종류의 기본색 (숲 초록, 논밭 노랑, 시가지 회색)</li>
+        <li>칸 안 피복 비율(pct)로 평균한 색을 30% 섞음</li>
+        <li>300 m 이상은 높을수록 흙빛을 섞음</li>
         <li>산은 갈색, 아주 높은 산은 회색, 언덕은 조금 어둡게</li>
-        <li>칸마다 약간의 얼룩 + 그늘 (이웃 칸과의 높이 차로 "북서쪽에서 빛이 비친다"고 보고 계산)</li>
+        <li>칸마다 약간의 얼룩 + 북서쪽 빛을 가정한 그늘</li>
       </ol>
-      <p>위 다섯 단계는 육지 칸의 색입니다. 물 칸은 깊을수록 어둡게, 외국 땅은 흐리고 어둡게 칠합니다.</p>
-      <p>렌즈(예: 인구 밀도)를 켜면 땅 색 대신 숫자를 색으로 바꿉니다. 렌즈마다 정한 6색 사이를 값에 따라 이어 칠하고, 그늘만 다시 살짝 입힙니다. 대부분의 렌즈는 값이 낮으면 어둡고 높으면 밝으며, 인구 증감 렌즈는 감소가 빨강, 0이 흰색, 증가가 파랑입니다. 어느 쪽이든 결과는 "칸 번호별 색 목록" 하나이고, 그리는 단계는 이 목록만 봅니다.</p>
+      <p>물 칸은 깊을수록 어둡게, 외국 땅은 흐리고 어둡게 칠합니다. 렌즈를 켜면 렌즈마다 정한 6색 사이를 값에 따라 칠합니다(대부분 낮으면 어둡고 높으면 밝음, 인구 증감은 감소 빨강 · 0 흰색 · 증가 파랑). 결과는 "칸 번호별 색 목록" 하나이고, 그리는 단계는 이 목록만 봅니다.</p>
     </div>
   </div>
 </section>
@@ -425,37 +379,22 @@ ol.steps li{margin:0 0 8px}
 <section class="band alt" id="shore">
   <div class="wrap">
     <h2>해안선은 칸 테두리를 이은 뒤 모서리를 둥글게 깎아 만든다</h2>
-    <p>해안선은 칸의 땅/물 구분(<code>water</code>)으로 화면에서 만듭니다(<code>render/art/water.js</code>). 아래 그림은 실제 코드와 같은 방식을 작은 지도에 돌린 결과입니다.</p>
+    <p>해안선은 칸의 땅/물 구분(<code>water</code>)으로 화면에서 만듭니다(<code>render/art/water.js</code>). 그림은 같은 방식을 작은 지도에 돌린 결과입니다.</p>
     <div class="scroll"><svg class="dg" viewBox="0 0 990 300" role="img" aria-label="세 단계: 1 물 칸과 육지 칸 사이 변을 이은 계단 고리, 2 변 중점에서 시작해 Chaikin을 세 번 적용한 곡선, 3 곡선으로 색 영역을 다시 자르고 물 쪽에 여러 겹 선을 그은 결과" style="min-width:760px" id="shoredg"></svg></div>
-    <div class="cols" style="margin-top:14px">
-      <ol class="steps">
-        <li><b>테두리 찾기:</b> 물 칸과 땅 칸이 맞닿은 변을 모두 찾습니다.</li>
-        <li><b>잇기:</b> 변의 끝과 다음 변의 시작을 이어 한 바퀴 도는 선을 만듭니다. 본토, 섬, 호수마다 하나씩 생깁니다. 이때는 육각형 모양 그대로라 계단처럼 울퉁불퉁합니다.</li>
-        <li><b>둥글게 깎기:</b> 각 변의 가운데 점(그림 ②의 검은 점)을 이은 뒤, 모서리를 잘라 내는 작업(Chaikin 방식)을 3번 반복합니다. 매끈한 곡선이 됩니다.</li>
-      </ol>
-      <ol class="steps" start="4">
-        <li><b>색 맞추기:</b> 칸 색은 여전히 육각형이라 곡선과 어긋난 틈이 생깁니다. 곡선 안쪽은 땅색, 바깥쪽은 물색으로 덧칠해 메웁니다.</li>
-        <li><b>물가 꾸미기:</b> 곡선을 따라 바다 쪽에 연한 청록 띠(얕은 바다), 흰 거품, 또렷한 물가선을 겹쳐 긋습니다. 확대하면 점선 파도도 더합니다.</li>
-        <li class="note">칸 반지름이 화면에서 4 px보다 작으면 4단계(색 맞추기)를 건너뛰고, 칸 테두리를 따라 옅은 해안선을 한 줄 더 긋습니다.</li>
-      </ol>
-    </div>
+    <ol class="steps" style="margin-top:14px">
+      <li><b>테두리 찾기·잇기:</b> 물 칸과 땅 칸이 맞닿은 변을 찾아 본토·섬·호수마다 한 바퀴 도는 선으로 잇습니다.</li>
+      <li><b>둥글게 깎기:</b> 변의 가운데 점을 이은 뒤 모서리를 잘라 내는 작업(Chaikin)을 3번 반복합니다.</li>
+      <li><b>색 맞추기:</b> 곡선 안쪽은 땅색, 바깥쪽은 물색으로 덧칠해 육각형 칸과의 틈을 메웁니다.</li>
+      <li><b>물가 꾸미기:</b> 청록 띠(얕은 바다), 흰 거품, 물가선을 겹쳐 긋고, 확대하면 점선 파도를 더합니다.</li>
+    </ol>
+    <p class="note">칸 반지름이 화면에서 4 px보다 작으면 색 맞추기를 건너뛰고 칸 테두리를 따라 옅은 해안선을 긋습니다.</p>
     <h3 style="margin-top:22px">시도 경계와 국경은 육각형 테두리를 따라 긋는다</h3>
     <div class="cols">
       <figure>
         <svg class="dg" viewBox="0 0 480 260" role="img" aria-label="두 시도의 칸 사이 변은 육각형 변 그대로 짙은 선으로 긋고, 각 시도 칸 가장자리에 안쪽 16% 폭의 시도색 띠를 칠한다" id="borderdg"></svg>
-        <figcaption>옆 칸과 시도가 다르면 그 변에 짙은 선을 긋고, 칸 안쪽 가장자리를 시도 색 띠로 칠합니다. 실제 띠는 더 가늘고, 그림은 잘 보이게 넓혔습니다.</figcaption>
+        <figcaption>옆 칸과 시도가 다르면 그 변에 짙은 선을 긋고, 칸 안쪽 가장자리를 시도 색 띠로 칠합니다(그림은 띠를 넓혀 그림).</figcaption>
       </figure>
-      <div class="scroll">
-        <table>
-          <thead><tr><th></th><th>해안선</th><th>시도선·국경</th><th>시군구</th></tr></thead>
-          <tbody>
-            <tr><td>어떻게 정하나</td><td>7곳 다수결</td><td>7곳 다수결</td><td>가운데 위치 기준</td></tr>
-            <tr><td>선 모양</td><td>둥근 곡선</td><td>육각형 테두리 그대로</td><td>—</td></tr>
-            <tr><td>추가 표현</td><td>청록 띠·거품·파도</td><td>시도 색 띠, 국경은 더 굵은 밝은 금색</td><td>마우스를 올리면 이름 표시</td></tr>
-            <tr><td>코드</td><td>water.js</td><td>world.js prepareWorld(선분 준비), render/map.js(그리기)</td><td>—</td></tr>
-          </tbody>
-        </table>
-      </div>
+      <p>국경은 더 굵은 밝은 금색 선입니다. 선분은 <code>world.js</code>의 <code>prepareWorld</code>가 준비하고 <code>render/map.js</code>가 그립니다. 시군구 이름은 마우스를 올리면 보입니다.</p>
     </div>
   </div>
 </section>
@@ -500,18 +439,16 @@ ol.steps li{margin:0 0 8px}
         <figcaption>렌즈, 화면 크기, 선택한 도시, 켜 둔 그림 층 중 하나라도 바뀌면 새로 그립니다.</figcaption>
       </figure>
       <div>
-        <h3>지도를 칠하는 순서 (render/map.js)</h3>
+        <h3>칠하는 순서 (render/map.js)</h3>
         <ol class="steps">
-          <li>물 칸 칠하기, 물결 무늬</li>
-          <li>땅 칸 칠하기 (칸 사이 틈이 안 보이게 살짝 크게)</li>
-          <li>칸 테두리 선 (어느 정도 확대했을 때만)</li>
-          <li>나무·밭·산 그림 (뒤쪽부터 앞쪽으로)</li>
-          <li>둥근 해안선, 강(하류로 갈수록 굵게), 시도 경계선·국경선</li>
+          <li>물 칸과 물결, 땅 칸 (틈이 안 보이게 살짝 크게)</li>
+          <li>칸 테두리 선 (확대했을 때만)</li>
+          <li>나무·밭·산 그림 (뒤쪽부터)</li>
+          <li>해안선, 강(하류일수록 굵게), 시도 경계·국경</li>
           <li>도시 (인구가 많을수록 큰 건물, 수도는 궁궐)</li>
-          <li>지도 가장자리 안개</li>
-          <li>시도 이름 (글자가 큰 것부터, 겹치면 생략). 자원 아이콘 단계는 자원 데이터 파일(<code>resources.json</code>)이 있을 때만 그리고, 한국판 데이터 파일은 world·states·cities·lenses·nation·sources 6개입니다.</li>
+          <li>가장자리 안개, 시도 이름 (큰 글자부터, 겹치면 생략)</li>
         </ol>
-        <p>얼마나 자세히 그릴지는 화면에서 칸이 몇 픽셀로 보이는지로 정합니다. 칸 반지름 10/22/44 px를 경계로 네 단계(멀리·중간·가까이·아주 가까이)를 나누고, 단계가 오를수록 간단한 그림 → 모든 그림 → 건물·밭 이랑을 더합니다. 지형 그림(7 px부터)과 칸 테두리(11 px부터)처럼 자기 기준을 따로 쓰는 그림도 있습니다.</p>
+        <p>자세히 그릴 정도는 화면에서 칸 반지름이 몇 px인지로 정합니다. 10/22/44 px를 경계로 네 단계를 나누고, 지형 그림은 7 px부터, 칸 테두리는 11 px부터 그립니다.</p>
       </div>
     </div>
   </div>
